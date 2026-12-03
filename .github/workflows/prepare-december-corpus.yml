@@ -298,9 +298,10 @@ jobs:
               return number
 
           if __name__ == '__main__':
-              with ProcessPoolExecutor(max_workers=4, max_tasks_per_child=6) as pool:
-                  for index, number in enumerate(pool.map(collect, map(int, Path('/tmp/cert-list').read_text().split())), 1):
-                      if index % 20 == 0:
+              numbers = list(map(int, Path('/tmp/cert-list').read_text().split()))
+              with ProcessPoolExecutor(max_workers=4) as pool:
+                  for index, number in enumerate(pool.map(collect, numbers), 1):
+                      if index % 10 == 0:
                           print(f'{index} records checked through #{number}', flush=True)
           PYTHON
           command -v pdftotext || (sudo apt-get update -qq && sudo apt-get install -y poppler-utils)
