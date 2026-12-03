@@ -244,10 +244,10 @@
    "median_services": 0.0,
    "device_class_dist": {
     "Software / Library": 468,
-    "Other Hardware": 232,
+    "Other Hardware": 231,
     "Chip / Secure Element": 60,
     "Network Appliance": 45,
-    "HSM": 28,
+    "HSM": 29,
     "Firmware": 21
    }
   },
@@ -255,10 +255,10 @@
    "dist": {
     "Software crypto library": 461,
     "Other": 162,
-    "Secure element/SoC": 66,
+    "Secure element/SoC": 65,
     "Network appliance": 47,
     "OS/kernel crypto": 39,
-    "HSM/accelerator": 31,
+    "HSM/accelerator": 32,
     "Cloud/virtual appliance": 27,
     "Storage/data-at-rest": 20,
     "Firmware/boot": 1
@@ -285,10 +285,10 @@
      }
     },
     "Secure element/SoC": {
-     "n": 66,
+     "n": 65,
      "impact_prior": "High",
      "pct_never_updated": 95.0,
-     "median_months_stale": 14.5,
+     "median_months_stale": 15,
      "reachability_mix": {
       "low": 16
      }
@@ -313,10 +313,10 @@
      }
     },
     "HSM/accelerator": {
-     "n": 31,
+     "n": 32,
      "impact_prior": "High",
-     "pct_never_updated": 68.0,
-     "median_months_stale": 6,
+     "pct_never_updated": 69.0,
+     "median_months_stale": 6.0,
      "reachability_mix": {
       "low": 4
      }
@@ -1317,11 +1317,11 @@
      "median_interfaces": 0.0
     },
     "Secure element/SoC": {
-     "n": 66,
-     "median_algos": 16.0,
-     "median_services": 0.0,
-     "median_ssps": 0.0,
-     "median_interfaces": 0.0
+     "n": 65,
+     "median_algos": 16,
+     "median_services": 0,
+     "median_ssps": 0,
+     "median_interfaces": 0
     },
     "Network appliance": {
      "n": 47,
@@ -1338,11 +1338,11 @@
      "median_interfaces": 0
     },
     "HSM/accelerator": {
-     "n": 31,
-     "median_algos": 55,
-     "median_services": 0,
-     "median_ssps": 0,
-     "median_interfaces": 0
+     "n": 32,
+     "median_algos": 55.0,
+     "median_services": 0.0,
+     "median_ssps": 0.0,
+     "median_interfaces": 0.0
     },
     "Cloud/virtual appliance": {
      "n": 27,
@@ -1469,12 +1469,12 @@
     "median_algos": 62.0
    },
    "Other Hardware": {
-    "n": 232,
+    "n": 231,
     "grade": 7.3,
-    "exposure_window_mo": 60,
+    "exposure_window_mo": 60.0,
     "pct_re_validated": 16.0,
-    "pqc_pct": 2.0,
-    "median_algos": 16.0
+    "pqc_pct": 1.0,
+    "median_algos": 16
    },
    "Chip / Secure Element": {
     "n": 60,
@@ -1493,12 +1493,12 @@
     "median_algos": 29
    },
    "HSM": {
-    "n": 28,
-    "grade": 13.0,
-    "exposure_window_mo": 60,
-    "pct_re_validated": 36.0,
-    "pqc_pct": 21.0,
-    "median_algos": 57.0
+    "n": 29,
+    "grade": 12.6,
+    "exposure_window_mo": 60.0,
+    "pct_re_validated": 34.0,
+    "pqc_pct": 24.0,
+    "median_algos": 59
    },
    "Firmware": {
     "n": 21,
@@ -131957,8 +131957,8 @@
    "module": "TASS Crypto Engine",
    "level": 3,
    "type": "Hardware",
-   "device_class": "Other Hardware",
-   "archetype": "Secure element/SoC",
+   "device_class": "HSM",
+   "archetype": "HSM/accelerator",
    "assurance": "Full (5-yr)",
    "reachability": "low",
    "cve_pressure": null,
@@ -131996,7 +131996,7 @@
    },
    "drivers": [
     "no CMVP validation update",
-    "high-impact archetype (Secure element/SoC)"
+    "high-impact archetype (HSM/accelerator)"
    ],
    "reducers": [
     "no service-level reachability evidence",

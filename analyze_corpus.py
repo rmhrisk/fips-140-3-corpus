@@ -180,10 +180,13 @@ def classify_device(cert, sp):
     vendor = ((cert.get("vendor") or {}).get("name") or "").lower()
     typ = cert.get("moduleType") or ""
     emb = (cert.get("embodiment") or "").lower()
+    description = cert.get("description") or ""
+    if typ == "Hardware" and re.search(r"\bis (?:an? |the )(?:[\w,-]+ ){0,5}hardware security module\b", description, re.I):
+        return "HSM"
     blob = name + " | " + vendor
     def has(*ws): return any(w in blob for w in ws)
     if has("hsm", "hardware security module", "luna", "nshield", "payshield", "cloudhsm",
-           "key management module", "keyper", "vectera", "qasm cryptographic module"):
+           "key management module", "keyper", "vectera"):
         return "HSM"
     if has("secure element", "smartmx", "javacard", "java card", "applet", "smart card",
            "se050", "se05", "p71", " tpm", "trusted platform", "secure enclave", "nxp") \

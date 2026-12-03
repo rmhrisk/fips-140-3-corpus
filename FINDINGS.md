@@ -107,10 +107,10 @@ Coarse taxonomy (name + vendor + type + embodiment).
 | class | n | doc grade | active window | ≥1 update | PQC | median algos |
 |---|--:|--:|--:|--:|--:|--:|
 | Software / Library | 468 | 13.5 | 53.0 mo | 22% | 6% | 62.0 |
-| Other Hardware | 232 | 7.3 | 60 mo | 16% | 2% | 16.0 |
+| Other Hardware | 231 | 7.3 | 60.0 mo | 16% | 1% | 16 |
 | Chip / Secure Element | 60 | 25.6 | 60 mo | 3% | 0% | 16.0 |
 | Network Appliance | 45 | 23.4 | 60 mo | 7% | 2% | 29 |
-| HSM | 28 | 13.0 | 60 mo | 36% | 21% | 57.0 |
+| HSM | 29 | 12.6 | 60.0 mo | 34% | 24% | 59 |
 | Firmware | 21 | 12.5 | 60.0 mo | 19% | 0% | 29 |
 
 - **Chips / secure elements** are highest-risk for stale exposure: unpatchable silicon, re-validated least, fewest algorithms, certified state frozen for the life of the part.
@@ -190,10 +190,10 @@ Device *embodiment* (hardware/software/firmware) is too coarse for risk. **Opera
 |---|--:|--:|--:|
 | Software crypto library | 461 | Medium | 78% |
 | Other | 162 | Medium | 81% |
-| Secure element/SoC | 66 | High | 95% |
+| Secure element/SoC | 65 | High | 95% |
 | Network appliance | 47 | High | 91% |
 | OS/kernel crypto | 39 | High | 92% |
-| HSM/accelerator | 31 | High | 68% |
+| HSM/accelerator | 32 | High | 69% |
 | Cloud/virtual appliance | 27 | High | 93% |
 | Storage/data-at-rest | 20 | High | 80% |
 | Firmware/boot | 1 | High | 0% |
@@ -262,10 +262,10 @@ What the corpus **can** offer is **complexity proxies for review burden** — ca
 |---|--:|--:|--:|--:|--:|
 | Software crypto library | 461 | 56 | – | – | – |
 | Other | 162 | 18.5 | – | – | – |
-| Secure element/SoC | 66 | 16.0 | – | – | – |
+| Secure element/SoC | 65 | 16 | – | – | – |
 | Network appliance | 47 | 29 | – | – | – |
 | OS/kernel crypto | 39 | 37 | – | – | – |
-| HSM/accelerator | 31 | 55 | – | – | – |
+| HSM/accelerator | 32 | 55.0 | – | – | – |
 | Cloud/virtual appliance | 27 | 37 | – | – | – |
 | Storage/data-at-rest | 20 | 10.5 | – | – | – |
 | Firmware/boot | 1 | 2 | – | – | – |
