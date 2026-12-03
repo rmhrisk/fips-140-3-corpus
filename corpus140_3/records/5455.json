@@ -1,0 +1,1390 @@
+{
+ "certNumber": 5455,
+ "schemaVersion": "1.0-metadata",
+ "source": {
+  "certificateUrl": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5455",
+  "securityPolicyUrl": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5455.pdf",
+  "securityPolicyPdfSha256": "69712b350008cab12d6bbde9e3bf2ff19fc862709948bd765e0f454dc156a2eb"
+ },
+ "certificate": {
+  "approvedAlgorithms": [
+   {
+    "name": "AES-XTS Testing Revision 2.0",
+    "acvpValidationId": 38647,
+    "acvpCert": "A6037"
+   }
+  ],
+  "moduleName": "Non-Volatile Memory express (NVMe) Data Path Security Cluster (DPSC) Module",
+  "standard": "FIPS 140-3",
+  "status": "Active",
+  "sunsetDate": "7/29/2031",
+  "caveat": "No assurance of minimum security of SSPs (e.g., keys, bit strings) that are externally loaded, or of SSPs established with externally loaded SSPs.",
+  "moduleType": "Hardware",
+  "embodiment": "SingleChip",
+  "description": "The Data Path Security Cluster is a hardware IP providing XTS-AES encryption to NVMe data in transit over the network. The cryptographic module accepts from its outside and stores cryptographic keys for multiple NVMe connections. Depending on the content of received data, the module shall or shall not apply cryptographic processing to the data. The DPSC contains 4 identical XTS-AES-256 decrypt engines, 4 identical XTS-AES-256 encrypt engines, key cache arbiter and key cache SRAM which is zeroized on reset. The data interfaces exposed to the NVMe Protocol Layer (NPL) within the NVMe Protocol Initiator (NPI) are read and write DMA interfaces. XTS keys are written to the module\u2019s SRAM via Control/Status Register (CSR) writes from the Integrated Management Complex (IMC) located outside of the module boundary. On-demand self- tests may be initiated from the NPI using an on-demand self-test trigger over a wire interface.",
+  "overallLevel": 1,
+  "testedConfigurations": [],
+  "vendor": {
+   "name": "Google, LLC",
+   "addressLines": [
+    "1600 Amphitheatre Parkway",
+    "Mountain View, CA 94043",
+    "USA"
+   ]
+  },
+  "validationHistory": [
+   {
+    "date": "7/30/2026",
+    "type": "Initial",
+    "lab": "Acumen Security"
+   }
+  ],
+  "hardwareVersions": [],
+  "firmwareVersions": [],
+  "softwareVersions": [],
+  "allowedAlgorithms": [],
+  "securityLevelExceptions": []
+ },
+ "securityPolicy": {
+  "standard": "FIPS 140-3",
+  "pageCount": 21,
+  "sections": [],
+  "tables": [
+   {
+    "page": 5,
+    "index": 0,
+    "rows": [
+     [
+      "",
+      "Section",
+      "",
+      "",
+      "Title",
+      "",
+      "",
+      "Security Level",
+      ""
+     ],
+     [
+      "1",
+      "",
+      "",
+      "General",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "2",
+      "",
+      "",
+      "Cryptographic module specification",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "3",
+      "",
+      "",
+      "Cryptographic module interfaces",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "4",
+      "",
+      "",
+      "Roles, services, and authentication",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "5",
+      "",
+      "",
+      "Software/Firmware security",
+      "",
+      "",
+      "N/A",
+      "",
+      ""
+     ],
+     [
+      "6",
+      "",
+      "",
+      "Operational environment",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "7",
+      "",
+      "",
+      "Physical security",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "8",
+      "",
+      "",
+      "Non-invasive security",
+      "",
+      "",
+      "N/A",
+      "",
+      ""
+     ],
+     [
+      "9",
+      "",
+      "",
+      "Sensitive security parameter management",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "10",
+      "",
+      "",
+      "Self-tests",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "11",
+      "",
+      "",
+      "Life-cycle assurance",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "12",
+      "",
+      "",
+      "Mitigation of other attacks",
+      "",
+      "",
+      "N/A",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "Overall Level",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 14,
+    "nCols": 9
+   },
+   {
+    "page": 7,
+    "index": 1,
+    "rows": [
+     [
+      "",
+      "Model and/or",
+      "",
+      "",
+      "Hardware",
+      "",
+      "Firmware Version",
+      "",
+      "Processors",
+      "Features"
+     ],
+     [
+      "",
+      "Part Number",
+      "",
+      "",
+      "Version",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "IN763 A0 SoC",
+      "",
+      "",
+      "2.4.27",
+      "",
+      "",
+      "N/A",
+      "",
+      "N/A",
+      "N/A"
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 10
+   },
+   {
+    "page": 8,
+    "index": 2,
+    "rows": [
+     [
+      "",
+      "Mode",
+      "",
+      "Description",
+      "Type",
+      "Status Indicator"
+     ],
+     [
+      "",
+      "Name",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Approved Mode",
+      "",
+      "",
+      "No configuration of the module or installation steps are required from the operator as stated in Section 11.1; When the module is powered on its self-tests are executed without any operator intervention; The module enters the Approved mode of operation automatically if the self-tests at boot complete successfully",
+      "Approved",
+      "The successful completion of self-tests indicates operation of the module in the Approved mode, bit[2] of the self_test_status register is set to 0"
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 6
+   },
+   {
+    "page": 8,
+    "index": 3,
+    "rows": [
+     [
+      "",
+      "Algorithm",
+      "",
+      "",
+      "CAVP Cert",
+      "",
+      "",
+      "Properties",
+      "",
+      "",
+      "Reference",
+      ""
+     ],
+     [
+      "AES-XTS Testing Revision 2.0",
+      "",
+      "",
+      "A6037",
+      "",
+      "",
+      "Direction - Decrypt, Encrypt Key Length - 256",
+      "",
+      "",
+      "SP 800-38E",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 2,
+    "nCols": 12
+   },
+   {
+    "page": 9,
+    "index": 4,
+    "rows": [
+     [
+      "",
+      "Name",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "Description",
+      "",
+      "",
+      "Properties",
+      "",
+      "",
+      "Algorithms",
+      ""
+     ],
+     [
+      "XTS",
+      "",
+      "",
+      "BC-UnAuth BC- UnAuthDecrypt BC- UnAuthEncrypt",
+      "",
+      "",
+      "XTS encryption and decryption of data written into functional blocks before being offloaded to another subsystem",
+      "",
+      "",
+      "Direction:Encrypt, Decrypt",
+      "",
+      "",
+      "AES-XTS Testing Revision 2.0: (A6037)",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 2,
+    "nCols": 15
+   },
+   {
+    "page": 10,
+    "index": 5,
+    "rows": [
+     [
+      "Physical Port",
+      "",
+      "Logical",
+      "",
+      "Data That Passes"
+     ],
+     [
+      "",
+      "",
+      "Interface(s)",
+      "",
+      ""
+     ],
+     [
+      "WrDMA0, WrDMA1",
+      "Data Input",
+      "",
+      "",
+      "DMA writes"
+     ],
+     [
+      "Control/Status Register (CSR)",
+      "Data Input Control Input Status Output",
+      "",
+      "",
+      "Key cache writes, On-demand self-test trigger and status bit in return"
+     ],
+     [
+      "RdDMA0, RdDMA1",
+      "Data Output",
+      "",
+      "",
+      "DMA read"
+     ],
+     [
+      "Physical power connector",
+      "Power",
+      "",
+      "",
+      "Power provided to the module"
+     ],
+     [
+      "SRAM test interface for Keycache SRAM, data input FIFO SRAM, and data output FIFO SRAM",
+      "None",
+      "",
+      "",
+      "Not active while the module is operational"
+     ],
+     [
+      "Error interrupt interface",
+      "Status Output",
+      "",
+      "",
+      "Self-test error reporting"
+     ]
+    ],
+    "nRows": 8,
+    "nCols": 5
+   },
+   {
+    "page": 11,
+    "index": 6,
+    "rows": [
+     [
+      "",
+      "Name",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "Operator Type",
+      "",
+      "",
+      "Authentication Methods",
+      ""
+     ],
+     [
+      "CO",
+      "",
+      "",
+      "Role",
+      "",
+      "",
+      "Crypto Officer",
+      "",
+      "",
+      "None",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 2,
+    "nCols": 12
+   },
+   {
+    "page": 11,
+    "index": 7,
+    "rows": [
+     [
+      "Name",
+      "Description",
+      "Indicator",
+      "Inputs",
+      "Outputs",
+      "",
+      "Security",
+      "",
+      "SSP Access"
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Functio",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "ns",
+      "",
+      ""
+     ],
+     [
+      "Encryptio n",
+      "Supply an NVMe Protocol Data Unit (PDU) for encryption",
+      "Approve d mode indicator and successf ul completi on of the service",
+      "NVMe Protocol Data Unit (PDU)",
+      "Encrypted NVMe Protocol Data Unit (PDU)",
+      "XTS",
+      "",
+      "",
+      "CO - Key1: W,E - Key2: W,E"
+     ],
+     [
+      "Decryptio n",
+      "Supply an NVMe PDU for decryption",
+      "Approve d mode indicator and successf ul completi on of the service",
+      "Encrypted NVMe Protocol Data Unit (PDU)",
+      "NVMe Protocol Data Unit (PDU)",
+      "XTS",
+      "",
+      "",
+      "CO - Key1: W,E - Key2: W,E - Optimize d Decrypti on Key: W,E"
+     ],
+     [
+      "Perform self-tests",
+      "On demand self-test execution on rebooting the module or restarting the module on-demand by using the self-test trigger from",
+      "Approve d mode indicator and successf ul completi on of the service",
+      "Power cycle, self-test trigger from external software",
+      "Status",
+      "None",
+      "",
+      "",
+      "CO"
+     ]
+    ],
+    "nRows": 6,
+    "nCols": 9
+   },
+   {
+    "page": 12,
+    "index": 8,
+    "rows": [
+     [
+      "Name",
+      "Description",
+      "Indicator",
+      "Inputs",
+      "Outputs",
+      "",
+      "Security",
+      "",
+      "SSP Access"
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Functio",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "ns",
+      "",
+      ""
+     ],
+     [
+      "",
+      "external software",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Initializati on",
+      "Module initialization",
+      "Approve d mode indicator and successf ul completi on of the service",
+      "Power",
+      "Status",
+      "None",
+      "",
+      "",
+      "CO"
+     ],
+     [
+      "Perform zeroisatio n",
+      "Reboot/pow er-cycle of the module zeroises all SSPs as they are stored ephemerally in the SRAM",
+      "Approve d mode indicator and successf ul completi on of the service",
+      "Power cycle/reboot",
+      "N/A",
+      "None",
+      "",
+      "",
+      "CO - Key1: Z - Key2: Z - Optimize d Decrypti on Key: Z"
+     ],
+     [
+      "Show Status",
+      "Approved mode status provided by the module",
+      "Approve d mode indicator and successf ul completi on of the service",
+      "Execution of self- tests/services returns status",
+      "Status (successful completion of self-tests indicates operation of the module in the Approved mode, bit[2] of the self_test_stat us register is set to 0 and in case of an error, this bit is set to 1; Also, the key1_eq_key 2 Interrupt Status register field is set to 1 in case of a failure in the AES-XTS conditional self-test)",
+      "None",
+      "",
+      "",
+      "CO"
+     ]
+    ],
+    "nRows": 7,
+    "nCols": 9
+   },
+   {
+    "page": 13,
+    "index": 9,
+    "rows": [
+     [
+      "Name",
+      "Description",
+      "Indicator",
+      "Inputs",
+      "Outputs",
+      "",
+      "Security",
+      "",
+      "SSP Access"
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Functio",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "ns",
+      "",
+      ""
+     ],
+     [
+      "Show module's versioning informatio n",
+      "Retrieval of the module ID and hardware version",
+      "Approve d mode indicator and successf ul completi on of the service",
+      "The module identifier can be obtained by reading the memory location 0x2021d0014 4 (devmem 0x2021d0014 4); The hardware version can be obtained by reading the memory location 0x2021D0015 0 (devmem 0x2021D0015 0)",
+      "Module identifier: 0x44505300 (ASCII value is \"DPS\"); Hardware version: 0x02040027 (Decimal value is 2.4.27)",
+      "None",
+      "",
+      "",
+      "CO"
+     ]
+    ],
+    "nRows": 4,
+    "nCols": 9
+   },
+   {
+    "page": 15,
+    "index": 10,
+    "rows": [
+     [
+      "Mechanism",
+      "",
+      "Inspection",
+      "",
+      "Inspection Guidance",
+      ""
+     ],
+     [
+      "",
+      "",
+      "Frequency",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Standard passivation applied on the IN763 SoC; The SOC/single chip is commercial grade in regard to power and voltage ranges, temperature, reliability, and shock and vibration",
+      "None",
+      "",
+      "",
+      "None",
+      ""
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 6
+   },
+   {
+    "page": 15,
+    "index": 11,
+    "rows": [
+     [
+      "",
+      "Storage Area",
+      "Description",
+      "",
+      "Persistence",
+      ""
+     ],
+     [
+      "",
+      "Name",
+      "",
+      "",
+      "Type",
+      ""
+     ],
+     [
+      "Key cache SRAM",
+      "",
+      "Temporary/ephemeral storage",
+      "Dynamic",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 6
+   },
+   {
+    "page": 15,
+    "index": 12,
+    "rows": [
+     [
+      "Name",
+      "From",
+      "To",
+      "",
+      "Format",
+      "",
+      "",
+      "Distribution",
+      "",
+      "",
+      "Entry Type",
+      "",
+      "SFI or",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "",
+      "",
+      "Algorithm",
+      ""
+     ],
+     [
+      "Input via direct CSR interface",
+      "External endpoint",
+      "Key cache SRAM",
+      "Plaintext",
+      "",
+      "",
+      "Manual",
+      "",
+      "",
+      "Electronic",
+      "",
+      "",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 14
+   },
+   {
+    "page": 16,
+    "index": 13,
+    "rows": [
+     [
+      "",
+      "Zeroization Method",
+      "Description",
+      "Rationale",
+      "",
+      "Operator",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Initiation",
+      ""
+     ],
+     [
+      "Zeroised on reset",
+      "",
+      "SSPs stored in key cache SRAM",
+      "Temporarily/ephemerally stored SSPs zeroised on reset",
+      "Operator Initiated",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 7
+   },
+   {
+    "page": 16,
+    "index": 14,
+    "rows": [
+     [
+      "Name",
+      "Description",
+      "",
+      "Size -",
+      "",
+      "",
+      "Type -",
+      "",
+      "",
+      "Generated",
+      "",
+      "",
+      "Established",
+      "",
+      "",
+      "Used",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "Strength",
+      "",
+      "",
+      "Category",
+      "",
+      "",
+      "By",
+      "",
+      "",
+      "By",
+      "",
+      "",
+      "By",
+      ""
+     ],
+     [
+      "Key1",
+      "Bulk encryption Key",
+      "256 bits - 256 bits",
+      "",
+      "",
+      "Symmetric Key - CSP",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "XTS",
+      "",
+      ""
+     ],
+     [
+      "Key2",
+      "Tweak Key",
+      "256 bits - 256 bits",
+      "",
+      "",
+      "Symmetric Key - CSP",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "XTS",
+      "",
+      ""
+     ],
+     [
+      "Optimized Decryption Key",
+      "Decryption key",
+      "256 bits - 256 bits",
+      "",
+      "",
+      "Symmetric Key - CSP",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "XTS",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 5,
+    "nCols": 17
+   },
+   {
+    "page": 16,
+    "index": 15,
+    "rows": [
+     [
+      "Name",
+      "Input - Output",
+      "",
+      "Storage",
+      "",
+      "Storage",
+      "",
+      "Zeroization",
+      "Related SSPs"
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Duration",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Key1",
+      "Input via direct CSR interface",
+      "",
+      "Key cache SRAM:Plaintext",
+      "Until reset",
+      "",
+      "",
+      "Zeroised on reset",
+      "Key2:Paired With"
+     ],
+     [
+      "Key2",
+      "Input via direct CSR interface",
+      "",
+      "Key cache SRAM:Plaintext",
+      "Until reset",
+      "",
+      "",
+      "Zeroised on reset",
+      "Key1:Paired With"
+     ],
+     [
+      "Optimized Decryption Key",
+      "Input via direct CSR interface",
+      "",
+      "Key cache SRAM:Plaintext",
+      "Until reset",
+      "",
+      "",
+      "Zeroised on reset",
+      "Key1:Derived From"
+     ]
+    ],
+    "nRows": 5,
+    "nCols": 9
+   },
+   {
+    "page": 17,
+    "index": 16,
+    "rows": [
+     [
+      "",
+      "Algorithm",
+      "",
+      "",
+      "Test",
+      "",
+      "",
+      "Test",
+      "",
+      "",
+      "Test",
+      "",
+      "Indicator",
+      "Details"
+     ],
+     [
+      "",
+      "or Test",
+      "",
+      "",
+      "Properties",
+      "",
+      "",
+      "Method",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      ""
+     ],
+     [
+      "AES-XTS - Encrypt",
+      "",
+      "",
+      "256 bits; Encrypt",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "SW/FW Integrity",
+      "",
+      "",
+      "bit[2] of the self_test_status register field is set to 0",
+      "AES-XTS 256 encryption (forward cipher function) performed per boot"
+     ],
+     [
+      "AES-XTS - Decrypt",
+      "",
+      "",
+      "256 bits; Decrypt",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "SW/FW Integrity",
+      "",
+      "",
+      "bit[2] of the self_test_status register field is set to 0",
+      "AES-XTS 256 decryption (inverse cipher function) performed per boot"
+     ]
+    ],
+    "nRows": 4,
+    "nCols": 14
+   },
+   {
+    "page": 17,
+    "index": 17,
+    "rows": [
+     [
+      "Algorithm or Test",
+      "",
+      "Test",
+      "",
+      "Test Method",
+      "Test Type",
+      "Indicator",
+      "Details",
+      "Condition s"
+     ],
+     [
+      "",
+      "",
+      "Propertie",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "s",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "AES-XTS Encrypt",
+      "256 bits; Encrypt",
+      "",
+      "",
+      "KAT",
+      "CAS T",
+      "bit[2] of the self_test_statu s register field is set to 0",
+      "AES-XTS 256 encryption (forward cipher function) performed per boot",
+      "On every boot"
+     ],
+     [
+      "AES-XTS Decrypt",
+      "256 bits; Decrypt",
+      "",
+      "",
+      "KAT",
+      "CAS T",
+      "bit[2] of the self_test_statu s register field is set to 0",
+      "AES-XTS 256 encryption (inverse cipher function) performed per boot",
+      "On every boot"
+     ],
+     [
+      "AES-XTS Key1!=Key 2 check",
+      "256 bits, check for Key1 != Key2 per",
+      "",
+      "",
+      "Comparisio n of Key1 and Key2",
+      "CAS T",
+      "key1_eq_key2 Interrupt Status register",
+      "Prior to use of an XTS key, the module",
+      "Prior to use of an XTS key"
+     ]
+    ],
+    "nRows": 6,
+    "nCols": 9
+   },
+   {
+    "page": 18,
+    "index": 18,
+    "rows": [
+     [
+      "Algorithm or Test",
+      "",
+      "Test",
+      "",
+      "Test Method",
+      "Test Type",
+      "Indicator",
+      "Details",
+      "Condition s"
+     ],
+     [
+      "",
+      "",
+      "Propertie",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "s",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "",
+      "FIPS 140- 3 IG C.I",
+      "",
+      "",
+      "",
+      "",
+      "field is set to '0' (0x0)",
+      "verifies that Key1!=Key 2 and the key is present in the keycache",
+      ""
+     ]
+    ],
+    "nRows": 4,
+    "nCols": 9
+   },
+   {
+    "page": 18,
+    "index": 19,
+    "rows": [
+     [
+      "",
+      "Algorithm or",
+      "",
+      "Test Method",
+      "Test Type",
+      "Period",
+      "Periodic Method"
+     ],
+     [
+      "",
+      "Test",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "AES-XTS - Encrypt",
+      "",
+      "",
+      "KAT",
+      "SW/FW Integrity",
+      "On every boot, On demand",
+      "Programmatically, Manually via reboot"
+     ],
+     [
+      "AES-XTS - Decrypt",
+      "",
+      "",
+      "KAT",
+      "SW/FW Integrity",
+      "On every boot, On demand",
+      "Programmatically, Manually via reboot"
+     ]
+    ],
+    "nRows": 4,
+    "nCols": 7
+   },
+   {
+    "page": 18,
+    "index": 20,
+    "rows": [
+     [
+      "",
+      "Algorithm or",
+      "",
+      "Test Method",
+      "Test Type",
+      "Period",
+      "Periodic Method"
+     ],
+     [
+      "",
+      "Test",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "AES-XTS Encrypt",
+      "",
+      "",
+      "KAT",
+      "CAST",
+      "On every boot, On demand",
+      "Programmatically, Manually via reboot"
+     ],
+     [
+      "AES-XTS Decrypt",
+      "",
+      "",
+      "KAT",
+      "CAST",
+      "On every boot, On demand",
+      "Programmatically, Manually via reboot"
+     ],
+     [
+      "AES-XTS Key1!=Key2 check",
+      "",
+      "",
+      "Comparision of Key1 and Key2",
+      "CAST",
+      "Prior to use of an XTS key, On demand",
+      "Programmatically, Manually via reboot followed by invoking either the Encryption/Decryption service"
+     ]
+    ],
+    "nRows": 5,
+    "nCols": 7
+   },
+   {
+    "page": 18,
+    "index": 21,
+    "rows": [
+     [
+      "Name",
+      "Description",
+      "Conditions",
+      "",
+      "Recovery",
+      "",
+      "Indicator"
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "Method",
+      "",
+      ""
+     ],
+     [
+      "Hard Error state",
+      "Failure of the AES-XTS Cryptographic Algorithm Self-Tests causes the",
+      "Failure of Cryptographic Algorithm Self-",
+      "An operator can attempt to reset the state",
+      "",
+      "",
+      "bit[2] of the self_test_status"
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 7
+   },
+   {
+    "page": 19,
+    "index": 22,
+    "rows": [
+     [
+      "Name",
+      "Description",
+      "Conditions",
+      "",
+      "Recovery",
+      "",
+      "Indicator"
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "Method",
+      "",
+      ""
+     ],
+     [
+      "",
+      "module to enter this state, where no functions can be executed; If any of the tests fail, the module will not initialize, and any output of the XTS engines will be driven to 0 (including the contents of the key cache)",
+      "Tests (including the Pre- operational self- tests)",
+      "by cycling the power; However, the repeated failure of a self-test may require the module to be replaced",
+      "",
+      "",
+      "register field is set to 1"
+     ],
+     [
+      "Soft Error state",
+      "Failure of the AES-XTS Key1!=Key2 check per IG C.I causes the module to enter this state; The output of the module will be driven to 0 for a given payload; The encryption/decryption request will fail as a result of failure of this test",
+      "Failure of AES- XTS check for Key1!=Key2",
+      "The module will continue to process payload encryption and decryption operations if the subsequent keys are valid and not equal",
+      "",
+      "",
+      "key1_eq_key2 Interrupt Status register field is set to '1' (0x1)"
+     ]
+    ],
+    "nRows": 4,
+    "nCols": 7
+   }
+  ],
+  "services": [],
+  "portsAndInterfaces": [],
+  "approvedAlgorithmsDetailed": [],
+  "sensitiveSecurityParameters": [],
+  "securityLevels": [],
+  "revisionHistory": [],
+  "figures": [],
+  "tableProfiles": [],
+  "pdfTablesSha256": "69712b350008cab12d6bbde9e3bf2ff19fc862709948bd765e0f454dc156a2eb"
+ },
+ "extraction": {
+  "level": "metadata+text",
+  "tables": false
+ }
+}

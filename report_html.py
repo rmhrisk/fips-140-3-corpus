@@ -45,7 +45,7 @@ def main():
         kpi("modules analyzed", s["n"], esc(cov['cert_number_span'])),
         kpi("median active window", f"{win['median']:.0f} mo", "listed-valid: validation → sunset"),
         kpi("no recorded update", f"{100-rc['pct_with_updates']:.0f}%", f"{s['n']-rc['modules_with_updates']} of {s['n']} certificates"),
-        kpi("lattice PQC present", f"{pq['by_kind_pct'].get('ML-KEM (FIPS 203)',0):.0f}%", "ML-KEM / ML-DSA / SLH-DSA"),
+        kpi("FIPS 203–205 present", f"{100 * len(pq['modern_lattice_modules']) / s['n']:.1f}%", "ML-KEM / ML-DSA / SLH-DSA"),
         kpi("carry a legacy primitive", f"{al['modules_with_any_legacy_pct']:.0f}%", "SHA-1 / ECB / 3DES"),
     ])
     mast = (
@@ -131,7 +131,7 @@ def main():
              f"<p class='big'>~{sub['median']:.0f} mo</p><p class='muted'>where the SP ships a dated revision table (small sample — anecdote, "
              f"not a corpus statistic). Consistent with a published <i>external</i> industry estimate (~19 mo post-submission / ~24–36 mo end-to-end; provided, not corpus-derived).</p></div>")
     P.append("</div>")
-    P.append("<p class='muted'>Volume context <i>(external input, provided \u2014 not corpus-derived)</i>: active 140-3 certs by year run 2022:6 · 2023:6 · 2024:176 · 2025:163 · 2026-YTD:265 \u2014 a "
+    P.append("<p class='muted'>July 2026 volume context <i>(external input, provided \u2014 not corpus-derived)</i>: active 140-3 certs by year run 2022:6 · 2023:6 · 2024:176 · 2025:163 · 2026-YTD:265 \u2014 a "
              "transition-driven surge (~500/yr). The population skews to very recent certificates, so the freeze/exposure patterns are "
              "structural and will bite as the 2024–26 cohort ages inside its window without updates.</p>")
     asr = s["assurance"]
@@ -185,10 +185,11 @@ def main():
     P.append("</div>")
 
     P.append("<h2>4 · Post-quantum readiness</h2>")
-    P.append(f"<p class='muted'>{pq['modules_with_pqc']}/{s['n']} ({pq['pct']:.0f}%) list any PQC algorithm — but composition matters: "
-             f"it is almost entirely <b>stateful hash-based signatures (LMS/HSS, SP 800-208)</b> for firmware signing. Adoption of the new "
-             f"lattice standards <b>ML-KEM/ML-DSA (FIPS 203/204) and SLH-DSA (FIPS 205) is effectively zero</b> "
-             f"(lattice module(s): {esc(pq['modern_lattice_modules']) or 'none'}, under the pre-standard 'Kyber' name).</p>")
+    P.append(f"<p class='muted'>{pq['modules_with_pqc']}/{s['n']} modules list a post-quantum algorithm. "
+             f"{len(pq['modern_lattice_modules'])} list at least one of ML-KEM, ML-DSA or SLH-DSA. "
+             "The family breakdown separates those standards from stateful hash-based signatures and pre-standard names. "
+             "For key-size guidance and migration deadlines by jurisdiction, see "
+             "<a href='https://keylength.goodkey.co/'>Key Length and PQC Transition</a>.</p>")
     P.append("<div class='cols'>")
     P.append(f"<div class='card'><h3>PQC by NIST family (% of modules)</h3>{bars(pq['by_kind_pct'],'%',100)}</div>")
     P.append(f"<div class='card'><h3>Specific PQC algorithms</h3>{bars(pq['specific_algo_freq'],' mod')}</div>")
@@ -288,7 +289,7 @@ def main():
         P.append(f"<div class='card'><h3>Crypto-library modules, by upstream CVE drift since validation</h3><table><thead><tr><th>cert</th><th>module</th>"
                  f"<th>upstream</th><th>validated</th><th>updates</th><th>upstream CVEs since initial validation</th></tr></thead>"
                  f"<tbody>{drows}</tbody></table>"
-                 f"<p class='muted'>Source: NVD CVE API v2 (CPE virtualMatchString), quarterly counts, as of {esc(cov['reference_date'])}.</p></div>")
+                 f"<p class='muted'>Source: NVD CVE API v2 (CPE virtualMatchString), quarterly counts from the archived NVD cache.</p></div>")
         if kern:
             kc = sorted(m["cves_in_component_since_cert"] for m in kern)
             P.append(f"<p class='muted'><b>Linux-kernel modules ({len(kern)}):</b> upstream CVE counts since cert range "
@@ -534,7 +535,7 @@ def main():
     P.append("<ul class='muted'>")
     P.append("<li>Corpus is a swept sample of the recent CMVP certificate-number range, filtered to FIPS 140-3 — not the full population.</li>")
     P.append("<li>Validation-history timing (windows, cadence, staleness) has ~100% coverage; SP-revision development-span only where the SP ships a dated revision table (a minority).</li>")
-    P.append("<li>Component/version-exact CVE counts are upstream <i>pressure</i> indicators, not module-vulnerability counts; distro back-ports are not reflected in the version string, so version-exact is an upper bound. NVD data as of the reference date.</li>")
+    P.append("<li>Component/version-exact CVE counts are upstream <i>pressure</i> indicators, not module-vulnerability counts; distro back-ports are not reflected in the version string, so version-exact is an upper bound. The CMVP refresh reuses the archived NVD observations.</li>")
     P.append("<li>The risk-triage lens and review-priority are <i>attack-path hypotheses requiring confirmation</i>, not confirmed vulnerabilities; L5 (confirmed exposure) is never reached from public CMVP+NVD data alone. Impact is an expert prior; thresholds are not yet calibrated against expert labels.</li>")
     P.append("<li>Document grades reflect extraction-friendliness + completeness, not authoring or security quality.</li>")
     P.append("<li><b>Terms:</b> CMVP = the FIPS 140-3 validation program/certificate; CSTL = accredited test lab; Security Policy = the per-vendor module PDF; SSP/CSP = protected keys/parameters; OE = operational environment; sunset = certificate end-of-active-window.</li></ul>")

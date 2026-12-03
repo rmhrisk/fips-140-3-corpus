@@ -14,7 +14,9 @@ with **pure Python standard library** (Python 3.8+). No network and no
 third-party packages are needed to rebuild any artifact; `make all` regenerates
 every output byte-for-byte.
 
-## At a glance (reference date 2026-07, n = 415 modules, a near-census of certs #4650 to #5159)
+The [current report](https://rmhrisk.github.io/fips-140-3-corpus/report.html) gives the refreshed counts.
+
+## Original snapshot (reference date 2026-07, n = 415 modules, a near-census of certs #4650 to #5159)
 
 Lifecycle / archetype / algorithm figures use all **415** modules, and every
 module renders its Security-Policy tables as tables; the deeper typed-structure
@@ -188,10 +190,11 @@ from the new records.
 ## Data provenance
 
 - **Modules and Security Policies**: NIST CMVP validated-module list and the
-  per-module Security Policy PDFs, swept over certificate range #4650 to #5159,
-  reference date 2026-07. The fetched, normalized records are provided under
-  `corpus140_3/records/`. The upstream fetch and PDF-extraction toolchain is not
-  shipped here; the corpus it produced is.
+  per-module Security Policy PDFs. The December 3, 2026 refresh extends the original
+  certificate window through #5605. It adds records to the July snapshot using
+  `fetch_cmvp.py` and `extract_tables.py`. Existing records retain their original
+  extraction date. NIST lists #4987, #5501 and #5590 without a module or vendor name,
+  so they are excluded. NVD joins reuse the repository’s separate cached observations.
 - **Security-Policy text**: the per-page text of each module's Security Policy,
   extracted once from the source PDFs with `pdftotext` and committed under
   `sp_text/` (12 MB of text, versus 207 MB of PDFs). This is what lets the full

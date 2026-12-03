@@ -676,7 +676,8 @@ def render(record: dict, page_texts=None) -> str:
                   "</tr></thead><tbody>" + "".join(arows) + "</tbody></table>")
         parts.append(f"<section class='card'><h2>Approved Algorithms "
                      f"<span class='muted'>({len(algos)})</span></h2>"
-                     + atable + "</section>")
+                     + atable + "<p><a href='https://keylength.goodkey.co/'>Compare key sizes and PQC "
+                     "transition dates</a> for your jurisdiction and protection horizon.</p></section>")
     if sp.get("securityLevels"):
         parts.append("<section class='card'><h2>Security Levels (Table 1)</h2>"
                      + html_table(["Requirement area", "Level"],

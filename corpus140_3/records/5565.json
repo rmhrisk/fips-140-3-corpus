@@ -1,0 +1,2055 @@
+{
+ "certNumber": 5565,
+ "schemaVersion": "1.0-metadata",
+ "source": {
+  "certificateUrl": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5565",
+  "securityPolicyUrl": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5565.pdf",
+  "securityPolicyPdfSha256": "f3968b6d7a9a6c159dbf87ab1da83cfb83551ed569468933b204e568b4d7a56d"
+ },
+ "certificate": {
+  "approvedAlgorithms": [
+   {
+    "name": "AES-CMAC",
+    "acvpValidationId": 40237,
+    "acvpCert": "A7627"
+   },
+   {
+    "name": "AES-GCM",
+    "acvpValidationId": 40237,
+    "acvpCert": "A7627"
+   },
+   {
+    "name": "AES-GCM",
+    "acvpValidationId": 40238,
+    "acvpCert": "A7628"
+   },
+   {
+    "name": "AES-GCM",
+    "acvpValidationId": 40239,
+    "acvpCert": "A7629"
+   },
+   {
+    "name": "AES-GMAC",
+    "acvpValidationId": 40237,
+    "acvpCert": "A7627"
+   },
+   {
+    "name": "AES-GMAC",
+    "acvpValidationId": 40238,
+    "acvpCert": "A7628"
+   },
+   {
+    "name": "KDF SP800-108",
+    "acvpValidationId": 40237,
+    "acvpCert": "A7627"
+   }
+  ],
+  "moduleName": "Inline Crypto Engine (ICE)",
+  "standard": "FIPS 140-3",
+  "status": "Active",
+  "sunsetDate": "10/29/2031",
+  "caveat": "No assurance of minimum security of SSPs (e.g., keys, bit strings) that are externally loaded, or of SSPs established with externally loaded SSPs.",
+  "moduleType": "Hardware",
+  "embodiment": "SingleChip",
+  "description": "The Inline Crypto Engine (ICE) module is comprised of a sub-chip cryptographic subsystem in the Google IN762 SoC. The module provides a cryptographic engine supporting cryptographic offload for IPsec and PSP protocols. The ICE module processes network infrastructure packets in both the Ingress and Egress directions. In addition to providing the cryptographic primitives for the security protocols it also provides packet integrity authentication and anti-replay protection.",
+  "overallLevel": 1,
+  "testedConfigurations": [],
+  "vendor": {
+   "name": "Google, LLC",
+   "addressLines": [
+    "1600 Amphitheatre Parkway",
+    "Mountain View, CA 94043",
+    "USA"
+   ]
+  },
+  "validationHistory": [
+   {
+    "date": "10/30/2026",
+    "type": "Initial",
+    "lab": "Acumen Security"
+   },
+   {
+    "date": "11/30/2026",
+    "type": "Update",
+    "lab": "Acumen Security"
+   }
+  ],
+  "hardwareVersions": [],
+  "firmwareVersions": [],
+  "softwareVersions": [],
+  "allowedAlgorithms": [],
+  "securityLevelExceptions": []
+ },
+ "securityPolicy": {
+  "standard": "FIPS 140-3",
+  "pageCount": 29,
+  "sections": [],
+  "tables": [
+   {
+    "page": 5,
+    "index": 0,
+    "rows": [
+     [
+      "",
+      "Section",
+      "",
+      "",
+      "Title",
+      "",
+      "",
+      "Security Level",
+      ""
+     ],
+     [
+      "1",
+      "",
+      "",
+      "General",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "2",
+      "",
+      "",
+      "Cryptographic module specification",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "3",
+      "",
+      "",
+      "Cryptographic module interfaces",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "4",
+      "",
+      "",
+      "Roles, services, and authentication",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "5",
+      "",
+      "",
+      "Software/Firmware security",
+      "",
+      "",
+      "N/A",
+      "",
+      ""
+     ],
+     [
+      "6",
+      "",
+      "",
+      "Operational environment",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "7",
+      "",
+      "",
+      "Physical security",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "8",
+      "",
+      "",
+      "Non-invasive security",
+      "",
+      "",
+      "N/A",
+      "",
+      ""
+     ],
+     [
+      "9",
+      "",
+      "",
+      "Sensitive security parameter management",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "10",
+      "",
+      "",
+      "Self-tests",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "11",
+      "",
+      "",
+      "Life-cycle assurance",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "12",
+      "",
+      "",
+      "Mitigation of other attacks",
+      "",
+      "",
+      "N/A",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "Overall Level",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 14,
+    "nCols": 9
+   },
+   {
+    "page": 8,
+    "index": 1,
+    "rows": [
+     [
+      "",
+      "Model and/or Part",
+      "",
+      "",
+      "Hardware",
+      "",
+      "",
+      "Firmware",
+      "",
+      "Processors",
+      "Features"
+     ],
+     [
+      "",
+      "Number",
+      "",
+      "",
+      "Version",
+      "",
+      "",
+      "Version",
+      "",
+      "",
+      ""
+     ],
+     [
+      "IN762 B1, C1 SoC",
+      "",
+      "",
+      "0",
+      "",
+      "",
+      "N/A",
+      "",
+      "",
+      "N/A",
+      "None"
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 11
+   },
+   {
+    "page": 8,
+    "index": 2,
+    "rows": [
+     [
+      "",
+      "Mode",
+      "",
+      "Description",
+      "",
+      "Types of",
+      "",
+      "Status Indicator"
+     ],
+     [
+      "",
+      "Name",
+      "",
+      "",
+      "",
+      "Services",
+      "",
+      ""
+     ],
+     [
+      "Approved Mode",
+      "",
+      "",
+      "The module only supports an Approved mode of operation; No configuration of the module or installation steps are required from the operator as stated in Section 11.1; When the module is powered on its cryptographic algorithm self-tests are executed without any operator intervention; The module's cryptographic functions will only be available after all self-tests",
+      "Approved",
+      "",
+      "",
+      "Successful completion of the self- tests (register ICM_FATAL_ECR0.kat_fail set to 0 implies that the module is operational in the Approved mode)"
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 8
+   },
+   {
+    "page": 9,
+    "index": 3,
+    "rows": [
+     [
+      "",
+      "Mode",
+      "",
+      "Description",
+      "",
+      "Types of",
+      "",
+      "Status Indicator"
+     ],
+     [
+      "",
+      "Name",
+      "",
+      "",
+      "",
+      "Services",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "have passed successfully; If any of the self-tests fail, the module will transition to an error state",
+      "",
+      "",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 8
+   },
+   {
+    "page": 9,
+    "index": 4,
+    "rows": [
+     [
+      "Algorithm",
+      "",
+      "CAVP",
+      "",
+      "Properties",
+      "Reference"
+     ],
+     [
+      "",
+      "",
+      "Cert",
+      "",
+      "",
+      ""
+     ],
+     [
+      "AES-CMAC",
+      "A7627",
+      "",
+      "",
+      "Direction - Generation Key Length - 256",
+      "SP 800-38B"
+     ],
+     [
+      "AES-GCM",
+      "A7627",
+      "",
+      "",
+      "Direction - Decrypt IV Generation - External IV Generation Mode - 8.2.1 Key Length - 128, 256",
+      "SP 800-38D"
+     ],
+     [
+      "AES-GCM",
+      "A7628",
+      "",
+      "",
+      "Direction - Encrypt IV Generation - External IV Generation Mode - 8.2.1 Key Length - 128, 256",
+      "SP 800-38D"
+     ],
+     [
+      "AES-GCM",
+      "A7629",
+      "",
+      "",
+      "Direction - Decrypt, Encrypt IV Generation - External IV Generation Mode - 8.2.1 Key Length - 256",
+      "SP 800-38D"
+     ],
+     [
+      "AES-GMAC",
+      "A7627",
+      "",
+      "",
+      "Direction - Decrypt IV Generation - External IV Generation Mode - 8.2.1 Key Length - 128, 256",
+      "SP 800-38D"
+     ],
+     [
+      "AES-GMAC",
+      "A7628",
+      "",
+      "",
+      "Direction - Encrypt IV Generation - External IV Generation Mode - 8.2.1 Key Length - 128, 256",
+      "SP 800-38D"
+     ],
+     [
+      "KDF SP800- 108",
+      "A7627",
+      "",
+      "",
+      "KDF Mode - Counter Supported Lengths - Supported Lengths: 128- 256 Increment 128",
+      "SP 800-108 Rev. 1"
+     ]
+    ],
+    "nRows": 9,
+    "nCols": 6
+   },
+   {
+    "page": 10,
+    "index": 5,
+    "rows": [
+     [
+      "",
+      "Name",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "Description",
+      "",
+      "",
+      "Properties",
+      "",
+      "",
+      "Algorithms",
+      ""
+     ],
+     [
+      "Ingress Authenticated Block Cipher",
+      "",
+      "",
+      "BC- Auth",
+      "",
+      "",
+      "Used for packet data decryption",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "AES-GCM: (A7627)",
+      "",
+      ""
+     ],
+     [
+      "Ingress Message Authentication",
+      "",
+      "",
+      "MAC",
+      "",
+      "",
+      "Used for data authentication",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "AES-GMAC: (A7627)",
+      "",
+      ""
+     ],
+     [
+      "Key Derivation",
+      "",
+      "",
+      "KBKDF",
+      "",
+      "",
+      "Used to derive PSP encryption keys",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "AES-CMAC: (A7627) KDF SP800- 108: (A7627)",
+      "",
+      ""
+     ],
+     [
+      "Egress Authenticated Block Ciper",
+      "",
+      "",
+      "BC- Auth",
+      "",
+      "",
+      "Used for packet data encryption",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "AES-GCM: (A7628)",
+      "",
+      ""
+     ],
+     [
+      "Egress Mesage Authentication",
+      "",
+      "",
+      "MAC",
+      "",
+      "",
+      "Used for data authentication",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "AES-GMAC: (A7628)",
+      "",
+      ""
+     ],
+     [
+      "KTS-1",
+      "",
+      "",
+      "KTS- Unwrap KTS- Wrap",
+      "",
+      "",
+      "SADB Block Cipher: Used for key encryption and decryption (i.e. wrapping and unwrapping respectively)",
+      "",
+      "",
+      "Standard:SP 800- 38F IG D.G:approved method from IG D.G Caveat:Key establishment methodology provides 256 bits of security strength",
+      "",
+      "",
+      "AES-GCM: (A7629)",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 7,
+    "nCols": 15
+   },
+   {
+    "page": 11,
+    "index": 6,
+    "rows": [
+     [
+      "",
+      "Name",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "Description",
+      "",
+      "",
+      "Properties",
+      "",
+      "",
+      "Algorithms",
+      ""
+     ],
+     [
+      "AES GCM IV Construction",
+      "",
+      "",
+      "UNK",
+      "",
+      "",
+      "Constructed deterministically per Section 8.2.1 of NIST SP 800-38D and IG C.H Scenario 4 or 5 (based on the IV construction method) details of the construction for the three different use cases are in Section 2.7 (IG C.H) of this document",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "AES-GCM: (A7627, A7628, A7629)",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 2,
+    "nCols": 15
+   },
+   {
+    "page": 14,
+    "index": 7,
+    "rows": [
+     [
+      "",
+      "Physical",
+      "",
+      "",
+      "Logical",
+      "",
+      "Data That Passes"
+     ],
+     [
+      "",
+      "Port",
+      "",
+      "",
+      "Interface(s)",
+      "",
+      ""
+     ],
+     [
+      "AMBA (On- chip system bus)",
+      "",
+      "",
+      "Data Input",
+      "",
+      "",
+      "Inbound AXI4-Stream Packet data and config packets; Inbound SA entries from DRAM; AXI CSR writes from NMF containing PSP Master Key and Secure SADB Key"
+     ],
+     [
+      "AMBA (On- chip system bus)",
+      "",
+      "",
+      "Data Output",
+      "",
+      "",
+      "Outbound SA entries to DRAM"
+     ],
+     [
+      "AMBA (On- chip system bus)",
+      "",
+      "",
+      "Control Input",
+      "",
+      "",
+      "AXI CSR writes from the NMF; Control bits in Ingress packet metadata (PMD) from CXP (crypto packet processor); Control bits in Egress packet metadata (PMD) from FXP (flexible packet processor)"
+     ],
+     [
+      "AMBA (On- chip system bus)",
+      "",
+      "",
+      "Status Output",
+      "",
+      "",
+      "AXI CSR status output to NMF; Status bits in packet metadata (PMD)"
+     ],
+     [
+      "Power",
+      "",
+      "",
+      "Power",
+      "",
+      "",
+      "Provides power to the module"
+     ]
+    ],
+    "nRows": 7,
+    "nCols": 7
+   },
+   {
+    "page": 14,
+    "index": 8,
+    "rows": [
+     [
+      "",
+      "Name",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "Operator Type",
+      "",
+      "",
+      "Authentication Methods",
+      ""
+     ],
+     [
+      "Crypto Officer",
+      "",
+      "",
+      "Role",
+      "",
+      "",
+      "Crypto Officer",
+      "",
+      "",
+      "None",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 2,
+    "nCols": 12
+   },
+   {
+    "page": 15,
+    "index": 9,
+    "rows": [
+     [
+      "Name",
+      "Descri ption",
+      "Indicator",
+      "Input s",
+      "Outputs",
+      "",
+      "Security",
+      "",
+      "SSP Access"
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Functio",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "ns",
+      "",
+      ""
+     ],
+     [
+      "Payload encryption",
+      "Egress packet payload encrypti on for ESP and PSP",
+      "Approved mode indicator and successful completion of service",
+      "Plaint ext payloa d",
+      "Ciphertext",
+      "Egress Authenti cated Block Ciper Egress Mesage Authenti cation AES GCM IV Construc tion",
+      "",
+      "",
+      "Crypto Officer - ESP Encrypti on Key: W,E - PSP Encrypti on Key: W,E - ESP Authenti cation Key: W,E - AES GCM IV: G,E"
+     ],
+     [
+      "Payload decryption",
+      "Ingress packet payload decrypti on for ESP and PSP",
+      "Approved mode indicator and successful completion of service",
+      "Cipher text payloa d",
+      "Plaintext",
+      "Ingress Authenti cated Block Cipher Ingress Message Authenti cation AES GCM IV Construc tion",
+      "",
+      "",
+      "Crypto Officer - ESP Decrypti on Key: W,E - PSP Decrypti on Key: W,E - ESP Authenti cation Key: W,E - AES GCM IV: G,E"
+     ]
+    ],
+    "nRows": 5,
+    "nCols": 9
+   },
+   {
+    "page": 16,
+    "index": 10,
+    "rows": [
+     [
+      "Name",
+      "Descri ption",
+      "Indicator",
+      "Input s",
+      "Outputs",
+      "",
+      "Security",
+      "",
+      "SSP Access"
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Functio",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "ns",
+      "",
+      ""
+     ],
+     [
+      "PSP and ESP Key encryption",
+      "Encrypt PSP and ESP keys",
+      "Approved mode indicator and successful completion of service",
+      "Keys to be encry pted",
+      "Encrypted keys",
+      "KTS-1 AES GCM IV Construc tion",
+      "",
+      "",
+      "Crypto Officer - Secure SADB Key: W,E - ESP Encrypti on Key: W,E - PSP Encrypti on Key: W,E - AES GCM IV: G,E"
+     ],
+     [
+      "PSP Key Derivation",
+      "Derive PSP encrypti on key",
+      "Approved mode indicator and successful completion of service",
+      "PSP Maste r Key",
+      "PSP Encryption Key",
+      "Key Derivatio n",
+      "",
+      "",
+      "Crypto Officer - PSP Master Key: W,E - PSP Encrypti on Key: G"
+     ],
+     [
+      "Show Status",
+      "Show the current status of the module",
+      "Approved mode indicator and successful completion of service; register ICM_FATAL_EC R0.kat_fail set to 0 = Approved mode and register ICM_FATAL_EC R0.kat_fail set to 1 = Hard Error state",
+      "N/A",
+      "Status (register ICM_FATAL_EC R0.kat_fail set to 0 or register ICM_FATAL_EC R0.kat_fail set to 1 to signify that the module is in the Approved mode and in the Hard Error state respectively)",
+      "None",
+      "",
+      "",
+      "Crypto Officer"
+     ],
+     [
+      "Show module's versioning informatio n",
+      "Show module ID and version (identifi er to be",
+      "Approved mode indicator and successful completion of service",
+      "N/A",
+      "Hardware version: 0x0000 (decimal: 0); Module ID: 0x494345 (ASCII: ICE)",
+      "None",
+      "",
+      "",
+      "Crypto Officer"
+     ]
+    ],
+    "nRows": 7,
+    "nCols": 9
+   },
+   {
+    "page": 17,
+    "index": 11,
+    "rows": [
+     [
+      "Name",
+      "Descri ption",
+      "Indicator",
+      "Input s",
+      "Outputs",
+      "",
+      "Security",
+      "",
+      "SSP Access"
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Functio",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "ns",
+      "",
+      ""
+     ],
+     [
+      "",
+      "correlat ed to name)",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Perform Self-Tests",
+      "Perform the pre- operatio nal and conditio nal self- tests",
+      "Approved mode indicator and successful completion of service; register ICM_FATAL_EC R0.kat_fail set to 0 = success and register ICM_FATAL_EC R0.kat_fail set to 1 = failure",
+      "N/A",
+      "KAT indicators",
+      "None",
+      "",
+      "",
+      "Crypto Officer"
+     ],
+     [
+      "Perform zeroisatio n",
+      "Zeroise; Clear all SSPs via module reset",
+      "Approved mode indicator and successful completion of service; KAT flags not set to 0 = operational; KAT bits set to 0 = Hard Error",
+      "Reset signal",
+      "Status",
+      "None",
+      "",
+      "",
+      "Crypto Officer - Secure SADB Key: Z - ESP Encrypti on Key: Z - ESP Authenti cation Key: Z - PSP Encrypti on Key: Z - PSP Master Key: Z - ESP Decrypti on Key: Z - PSP Decrypti on Key: Z - AES GCM IV: Z"
+     ]
+    ],
+    "nRows": 6,
+    "nCols": 9
+   },
+   {
+    "page": 18,
+    "index": 12,
+    "rows": [
+     [
+      "Name",
+      "Descri ption",
+      "Indicator",
+      "Input s",
+      "Outputs",
+      "",
+      "Security",
+      "",
+      "SSP Access"
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Functio",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "ns",
+      "",
+      ""
+     ],
+     [
+      "Initializatio n",
+      "Module initializa tion",
+      "Approved mode indicator and successful completion of service",
+      "Reset signal",
+      "Status of self-test execution at boot, indicator",
+      "None",
+      "",
+      "",
+      "Crypto Officer"
+     ],
+     [
+      "Diagnostic functions",
+      "Diagosti c function s perform ed by the module",
+      "Approved mode indicator and successful completion of service",
+      "-",
+      "Diagnosis/results",
+      "None",
+      "",
+      "",
+      "Crypto Officer"
+     ],
+     [
+      "Transmit/r eceive plaintext data plane packet",
+      "Plaintex t transmi ssion of packets through the module",
+      "Approved mode indicator and successful completion of service",
+      "Packe ts",
+      "Packets",
+      "None",
+      "",
+      "",
+      "Crypto Officer"
+     ]
+    ],
+    "nRows": 6,
+    "nCols": 9
+   },
+   {
+    "page": 20,
+    "index": 13,
+    "rows": [
+     [
+      "Mechanism",
+      "",
+      "Inspection",
+      "",
+      "",
+      "Inspection",
+      ""
+     ],
+     [
+      "",
+      "",
+      "Frequency",
+      "",
+      "",
+      "Guidance",
+      ""
+     ],
+     [
+      "Standard passivation applied on the IN762 SoC; The SOC/single chip is commercial grade in regard to power and voltage ranges, temperature, reliability, and shock and vibration",
+      "None",
+      "",
+      "",
+      "None",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 7
+   },
+   {
+    "page": 20,
+    "index": 14,
+    "rows": [
+     [
+      "Storage Area Name",
+      "Description",
+      "",
+      "Persistence",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "Type",
+      ""
+     ],
+     [
+      "Internal memory (registers, register files, FIFO buffers, SRAM)",
+      "Ephemeral storage in the module's internal memory",
+      "Dynamic",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 5
+   },
+   {
+    "page": 20,
+    "index": 15,
+    "rows": [
+     [
+      "Name",
+      "From",
+      "To",
+      "",
+      "Format",
+      "",
+      "",
+      "Distribution",
+      "",
+      "",
+      "Entry",
+      "",
+      "",
+      "SFI or",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "Algorithm",
+      ""
+     ],
+     [
+      "Output to external DRAM",
+      "Internal memory (registers, register files, FIFO buffers, SRAM)",
+      "SADB in external DRAM",
+      "Encrypted",
+      "",
+      "",
+      "Manual",
+      "",
+      "",
+      "Electronic",
+      "",
+      "",
+      "KTS-1",
+      "",
+      ""
+     ],
+     [
+      "Input from",
+      "SADB in external",
+      "Internal memory",
+      "Encrypted",
+      "",
+      "",
+      "Automated",
+      "",
+      "",
+      "Electronic",
+      "",
+      "",
+      "KTS-1",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 4,
+    "nCols": 15
+   },
+   {
+    "page": 21,
+    "index": 16,
+    "rows": [
+     [
+      "Name",
+      "From",
+      "To",
+      "",
+      "Format",
+      "",
+      "",
+      "Distribution",
+      "",
+      "",
+      "Entry",
+      "",
+      "",
+      "SFI or",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "Algorithm",
+      ""
+     ],
+     [
+      "SADB in external DRAM",
+      "DRAM during data plane operations",
+      "(registers, register files, FIFO buffers, SRAM)",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Input from on- chip SRAM",
+      "On-chip SRAM",
+      "Internal memory (registers, register files, FIFO buffers, SRAM)",
+      "Encrypted",
+      "",
+      "",
+      "Automated",
+      "",
+      "",
+      "Electronic",
+      "",
+      "",
+      "KTS-1",
+      "",
+      ""
+     ],
+     [
+      "Output to on-chip SRAM",
+      "Internal memory (registers, register files, FIFO buffers, SRAM)",
+      "On-chip SRAM",
+      "Encrypted",
+      "",
+      "",
+      "Automated",
+      "",
+      "",
+      "Electronic",
+      "",
+      "",
+      "KTS-1",
+      "",
+      ""
+     ],
+     [
+      "Input via CSR write",
+      "Within the SoC, outside the module via a direct internal CSR write",
+      "Internal memory (registers, register files, FIFO buffers, SRAM)",
+      "Plaintext",
+      "",
+      "",
+      "Manual",
+      "",
+      "",
+      "Electronic",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 6,
+    "nCols": 15
+   },
+   {
+    "page": 21,
+    "index": 17,
+    "rows": [
+     [
+      "",
+      "Zeroization",
+      "",
+      "Description",
+      "Rationale",
+      "",
+      "Operator",
+      ""
+     ],
+     [
+      "",
+      "Method",
+      "",
+      "",
+      "",
+      "",
+      "Initiation",
+      ""
+     ],
+     [
+      "Reset",
+      "",
+      "",
+      "All storage points (SRAMs, RFs, Flop) are reset on core reset",
+      "Memory is cleared on reset",
+      "Operator Initiation",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 8
+   },
+   {
+    "page": 22,
+    "index": 18,
+    "rows": [
+     [
+      "Name",
+      "Description",
+      "",
+      "Size -",
+      "",
+      "Type - Category",
+      "Generated By",
+      "Establish ed By",
+      "Used By"
+     ],
+     [
+      "",
+      "",
+      "",
+      "Strengt",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "h",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Secure SADB Key",
+      "Used to encrypt/decry pt PSP and ESP encryption keys in DRAM",
+      "256 - 256",
+      "",
+      "",
+      "Symmetri c - CSP",
+      "",
+      "",
+      "KTS-1"
+     ],
+     [
+      "ESP Encryption Key",
+      "Used to encrypt packet payload (Egress)",
+      "128, 256 - 128, 256",
+      "",
+      "",
+      "Symmetri c - CSP",
+      "",
+      "",
+      "Egress Authenticate d Block Ciper"
+     ],
+     [
+      "ESP Authenticati on Key",
+      "Used to authenticate packet payload",
+      "128, 256 - 128, 256",
+      "",
+      "",
+      "Symmetri c - CSP",
+      "",
+      "",
+      "Egress Mesage Authenticati on"
+     ],
+     [
+      "PSP Encryption Key",
+      "Used to encrypt packet payload (Egress)",
+      "128, 256 - 128, 256",
+      "",
+      "",
+      "Symmetri c - CSP",
+      "Key Derivation",
+      "",
+      "Egress Authenticate d Block Ciper"
+     ],
+     [
+      "PSP Master Key",
+      "Key derivation key for PSP keys",
+      "256 - 256",
+      "",
+      "",
+      "Symmetri c - CSP",
+      "",
+      "",
+      "Key Derivation"
+     ],
+     [
+      "ESP Decryption Key",
+      "Used to decrypt packet payload (Ingress)",
+      "128, 256 - 128, 256",
+      "",
+      "",
+      "Symmetri c - CSP",
+      "",
+      "",
+      "Ingress Authenticate d Block Cipher"
+     ],
+     [
+      "PSP Decryption Key",
+      "Used to decrypt packet payload (Ingress)",
+      "128, 256 - 128, 256",
+      "",
+      "",
+      "Symmetri c - CSP",
+      "Key Derivation",
+      "",
+      "Ingress Authenticate d Block Cipher"
+     ],
+     [
+      "AES GCM IV",
+      "AES GCM IV",
+      "96 bits - N/A",
+      "",
+      "",
+      "Initializati on Vector - PSP",
+      "AES GCM IV Constructi on",
+      "",
+      "Ingress Authenticate d Block Cipher Egress Authenticate d Block Ciper KTS-1"
+     ]
+    ],
+    "nRows": 11,
+    "nCols": 9
+   },
+   {
+    "page": 23,
+    "index": 19,
+    "rows": [
+     [
+      "Name",
+      "",
+      "Input -",
+      "",
+      "Storage",
+      "",
+      "Storage",
+      "",
+      "Zeroization",
+      "Related SSPs"
+     ],
+     [
+      "",
+      "",
+      "Output",
+      "",
+      "",
+      "",
+      "Duration",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Secure SADB Key",
+      "Input via CSR write",
+      "",
+      "",
+      "Internal memory (registers, register files, FIFO buffers, SRAM):Plaintext",
+      "Until ICE reset",
+      "",
+      "",
+      "Reset",
+      "ESP Encryption Key:Encrypts PSP Encryption Key:Encrypts ESP Encryption Key:Decrypts PSP Encryption Key:Decrypts"
+     ],
+     [
+      "ESP Encryption Key",
+      "Output to external DRAM Input from SADB in external DRAM Input from on- chip SRAM Output to on-chip SRAM",
+      "",
+      "",
+      "Internal memory (registers, register files, FIFO buffers, SRAM):Plaintext",
+      "Until ICE reset",
+      "",
+      "",
+      "Reset",
+      ""
+     ],
+     [
+      "ESP Authentication Key",
+      "Output to external DRAM Input from SADB in external DRAM Input from on- chip SRAM Output to on-chip SRAM",
+      "",
+      "",
+      "Internal memory (registers, register files, FIFO buffers, SRAM):Plaintext",
+      "Until ICE reset",
+      "",
+      "",
+      "Reset",
+      ""
+     ],
+     [
+      "PSP Encryption Key",
+      "Output to external DRAM Input from",
+      "",
+      "",
+      "Internal memory (registers, register files, FIFO buffers, SRAM):Plaintext",
+      "Until ICE reset",
+      "",
+      "",
+      "Reset",
+      "PSP Master Key:Derived From"
+     ]
+    ],
+    "nRows": 6,
+    "nCols": 10
+   },
+   {
+    "page": 24,
+    "index": 20,
+    "rows": [
+     [
+      "Name",
+      "",
+      "Input -",
+      "",
+      "Storage",
+      "",
+      "Storage",
+      "",
+      "Zeroization",
+      "Related SSPs"
+     ],
+     [
+      "",
+      "",
+      "Output",
+      "",
+      "",
+      "",
+      "Duration",
+      "",
+      "",
+      ""
+     ],
+     [
+      "",
+      "SADB in external DRAM",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "PSP Master Key",
+      "Input via CSR write",
+      "",
+      "",
+      "Internal memory (registers, register files, FIFO buffers, SRAM):Plaintext",
+      "Until ICE reset",
+      "",
+      "",
+      "Reset",
+      "PSP Encryption Key:Used to derive PSP Decryption Key:Used to derive"
+     ],
+     [
+      "ESP Decryption Key",
+      "Output to external DRAM Input from SADB in external DRAM Input from on- chip SRAM Output to on-chip SRAM",
+      "",
+      "",
+      "Internal memory (registers, register files, FIFO buffers, SRAM):Plaintext",
+      "Until ICE reset",
+      "",
+      "",
+      "Reset",
+      ""
+     ],
+     [
+      "PSP Decryption Key",
+      "Output to external DRAM Input from SADB in external DRAM Input from on- chip SRAM Output to on-chip SRAM",
+      "",
+      "",
+      "Internal memory (registers, register files, FIFO buffers, SRAM):Plaintext",
+      "Until ICE reset",
+      "",
+      "",
+      "Reset",
+      "PSP Master Key:Derived From"
+     ],
+     [
+      "AES GCM IV",
+      "",
+      "",
+      "",
+      "Internal memory (registers, register files, FIFO buffers, SRAM):Plaintext",
+      "Until ICE reset",
+      "",
+      "",
+      "Reset",
+      "Secure SADB Key:Used With ESP Encryption Key:Used With PSP Encryption"
+     ]
+    ],
+    "nRows": 7,
+    "nCols": 10
+   },
+   {
+    "page": 25,
+    "index": 21,
+    "rows": [
+     [
+      "Name",
+      "",
+      "Input -",
+      "",
+      "Storage",
+      "",
+      "Storage",
+      "",
+      "Zeroization",
+      "Related SSPs"
+     ],
+     [
+      "",
+      "",
+      "Output",
+      "",
+      "",
+      "",
+      "Duration",
+      "",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Key:Used With ESP Decryption Key:Used With PSP Decryption Key:Used With"
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 10
+   },
+   {
+    "page": 25,
+    "index": 22,
+    "rows": [
+     [
+      "",
+      "Algorithm",
+      "",
+      "",
+      "Test",
+      "",
+      "",
+      "Test",
+      "",
+      "Test",
+      "",
+      "Indicator",
+      "Details"
+     ],
+     [
+      "",
+      "or Test",
+      "",
+      "",
+      "Properties",
+      "",
+      "",
+      "Method",
+      "",
+      "Type",
+      "",
+      "",
+      ""
+     ],
+     [
+      "AES-GCM (CAVP Certs. #A7627, #A7628 and A7629) and KDF SP800- 108 (CAVP Cert. A7627) CASTs",
+      "",
+      "",
+      "256-bits",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "SW/FW Integrity",
+      "",
+      "register ICM_FATAL_ECR0.kat_fail set to 0",
+      "AES-GCM and KDF SP800-108 CASTs performed in lieu of the pre- operational firmware integrity test in accordance with AS10.19"
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 13
+   },
+   {
+    "page": 25,
+    "index": 23,
+    "rows": [
+     [
+      "",
+      "Algorith",
+      "",
+      "",
+      "Test",
+      "",
+      "",
+      "Test",
+      "",
+      "Test Type",
+      "Test",
+      "Indicator",
+      "Details",
+      "Conditio ns"
+     ],
+     [
+      "",
+      "m or",
+      "",
+      "",
+      "Properti",
+      "",
+      "",
+      "Metho",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      ""
+     ],
+     [
+      "",
+      "Test",
+      "",
+      "",
+      "es",
+      "",
+      "",
+      "d",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "AES- GCM (A7627)",
+      "",
+      "",
+      "256-bit",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAS T",
+      "",
+      "register ICM_FATAL_ECR0.kat _fail set to 0",
+      "Decrypt",
+      "On module boot"
+     ]
+    ],
+    "nRows": 4,
+    "nCols": 14
+   },
+   {
+    "page": 26,
+    "index": 24,
+    "rows": [
+     [
+      "",
+      "Algorith",
+      "",
+      "",
+      "Test",
+      "",
+      "Test",
+      "",
+      "Test",
+      "Indicator",
+      "Indicator",
+      "Details",
+      "Conditio ns"
+     ],
+     [
+      "",
+      "m or",
+      "",
+      "",
+      "Properti",
+      "",
+      "Metho",
+      "",
+      "Type",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "",
+      "Test",
+      "",
+      "",
+      "es",
+      "",
+      "d",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "KDF SP800- 108 (A7627)",
+      "",
+      "",
+      "CMAC 256-bit, Counter mode",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAS T",
+      "register ICM_FATAL_ECR0.kat _fail set to 0",
+      "",
+      "Generate/Ver ify",
+      "On module boot"
+     ],
+     [
+      "AES- GCM (A7628)",
+      "",
+      "",
+      "256-bit",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAS T",
+      "register ICM_FATAL_ECR0.kat _fail set to 0",
+      "",
+      "Encrypt",
+      "On module boot"
+     ],
+     [
+      "AES- GCM (A7629) - Encrypt",
+      "",
+      "",
+      "256-bit",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAS T",
+      "register ICM_FATAL_ECR0.kat _fail set to 0",
+      "",
+      "Encrypt",
+      "On module boot"
+     ],
+     [
+      "AES- GCM (A7629) - Decrypt",
+      "",
+      "",
+      "256-bit",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAS T",
+      "register ICM_FATAL_ECR0.kat _fail set to 0",
+      "",
+      "Decrypt",
+      "On module boot"
+     ]
+    ],
+    "nRows": 7,
+    "nCols": 13
+   },
+   {
+    "page": 26,
+    "index": 25,
+    "rows": [
+     [
+      "Algorithm or Test",
+      "Test",
+      "",
+      "",
+      "Test",
+      "",
+      "Period",
+      "Periodic Method"
+     ],
+     [
+      "",
+      "Method",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      ""
+     ],
+     [
+      "AES-GCM (CAVP Certs. #A7627, #A7628 and A7629) and KDF SP800-108 (CAVP Cert. A7627) CASTs",
+      "CAST",
+      "",
+      "SW/FW Integrity",
+      "",
+      "",
+      "On every boot, On demand",
+      "Programmatically, Manually via reboot"
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 8
+   },
+   {
+    "page": 26,
+    "index": 26,
+    "rows": [
+     [
+      "Algorithm or Test",
+      "Test",
+      "",
+      "Test",
+      "",
+      "Period",
+      "Periodic Method"
+     ],
+     [
+      "",
+      "Method",
+      "",
+      "Type",
+      "",
+      "",
+      ""
+     ],
+     [
+      "AES-GCM (A7627)",
+      "KAT",
+      "CAST",
+      "",
+      "",
+      "On every boot, On demand",
+      "Programmatically, Manually via reboot"
+     ],
+     [
+      "KDF SP800-108 (A7627)",
+      "KAT",
+      "CAST",
+      "",
+      "",
+      "On every boot, On demand",
+      "Programmatically, Manually via reboot"
+     ],
+     [
+      "AES-GCM (A7628)",
+      "KAT",
+      "CAST",
+      "",
+      "",
+      "On every boot, On demand",
+      "Programmatically, Manually via reboot"
+     ],
+     [
+      "AES-GCM (A7629) - Encrypt",
+      "KAT",
+      "CAST",
+      "",
+      "",
+      "On every boot, On demand",
+      "Programmatically, Manually via reboot"
+     ],
+     [
+      "AES-GCM (A7629) - Decrypt",
+      "KAT",
+      "CAST",
+      "",
+      "",
+      "On every boot, On demand",
+      "Programmatically, Manually via reboot"
+     ]
+    ],
+    "nRows": 7,
+    "nCols": 7
+   },
+   {
+    "page": 27,
+    "index": 27,
+    "rows": [
+     [
+      "Name",
+      "Description",
+      "Conditions",
+      "",
+      "Recovery",
+      "",
+      "Indicator"
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "Method",
+      "",
+      ""
+     ],
+     [
+      "Hard Error",
+      "If any of the conditional self- tests fail, the module will return an error code and transition to an error state where no functions can be executed",
+      "Conditional Cryptographic Algorithm Self- Test (CAST) failure (covers the Pre-Operational Firmware Integrity Test failure)",
+      "An operator can attempt to reset the state by cycling the power; However, the failure of a self-test may require the module to be replaced",
+      "",
+      "",
+      "register ICM_FATAL_ECR0.kat_fail set to 1"
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 7
+   }
+  ],
+  "services": [],
+  "portsAndInterfaces": [],
+  "approvedAlgorithmsDetailed": [],
+  "sensitiveSecurityParameters": [],
+  "securityLevels": [],
+  "revisionHistory": [],
+  "figures": [],
+  "tableProfiles": [],
+  "pdfTablesSha256": "f3968b6d7a9a6c159dbf87ab1da83cfb83551ed569468933b204e568b4d7a56d"
+ },
+ "extraction": {
+  "level": "metadata+text",
+  "tables": false
+ }
+}

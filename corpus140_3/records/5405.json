@@ -1,0 +1,3799 @@
+{
+ "certNumber": 5405,
+ "schemaVersion": "1.0-metadata",
+ "source": {
+  "certificateUrl": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5405",
+  "securityPolicyUrl": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5405.pdf",
+  "securityPolicyPdfSha256": "328d4acf26046633a257c74c22b401c1d4b22f40126049c2a3d15bd5d4d4907c"
+ },
+ "certificate": {
+  "approvedAlgorithms": [
+   {
+    "name": "AES-CBC",
+    "acvpValidationId": 36618,
+    "acvpCert": "A4008"
+   },
+   {
+    "name": "AES-CBC",
+    "acvpValidationId": 36619,
+    "acvpCert": "A4009"
+   },
+   {
+    "name": "AES-CCM",
+    "acvpValidationId": 36618,
+    "acvpCert": "A4008"
+   },
+   {
+    "name": "AES-CCM",
+    "acvpValidationId": 36619,
+    "acvpCert": "A4009"
+   },
+   {
+    "name": "AES-GCM",
+    "acvpValidationId": 36618,
+    "acvpCert": "A4008"
+   },
+   {
+    "name": "AES-GCM",
+    "acvpValidationId": 36619,
+    "acvpCert": "A4009"
+   },
+   {
+    "name": "AES-XTS Testing Revision 2.0",
+    "acvpValidationId": 36618,
+    "acvpCert": "A4008"
+   },
+   {
+    "name": "AES-XTS Testing Revision 2.0",
+    "acvpValidationId": 36619,
+    "acvpCert": "A4009"
+   },
+   {
+    "name": "Counter DRBG",
+    "acvpValidationId": 36618,
+    "acvpCert": "A4008"
+   },
+   {
+    "name": "Counter DRBG",
+    "acvpValidationId": 36619,
+    "acvpCert": "A4009"
+   },
+   {
+    "name": "RSA SigVer (FIPS186-4)",
+    "acvpValidationId": 36377,
+    "acvpCert": "A3767"
+   },
+   {
+    "name": "RSA SigVer (FIPS186-4)",
+    "acvpValidationId": 36378,
+    "acvpCert": "A3768"
+   },
+   {
+    "name": "SHA-1",
+    "acvpValidationId": 36618,
+    "acvpCert": "A4008"
+   },
+   {
+    "name": "SHA-1",
+    "acvpValidationId": 36619,
+    "acvpCert": "A4009"
+   },
+   {
+    "name": "SHA2-256",
+    "acvpValidationId": 36618,
+    "acvpCert": "A4008"
+   },
+   {
+    "name": "SHA2-256",
+    "acvpValidationId": 36619,
+    "acvpCert": "A4009"
+   },
+   {
+    "name": "SHA2-384",
+    "acvpValidationId": 36618,
+    "acvpCert": "A4008"
+   },
+   {
+    "name": "SHA2-384",
+    "acvpValidationId": 36619,
+    "acvpCert": "A4009"
+   },
+   {
+    "name": "SHA2-512",
+    "acvpValidationId": 36618,
+    "acvpCert": "A4008"
+   },
+   {
+    "name": "SHA2-512",
+    "acvpValidationId": 36619,
+    "acvpCert": "A4009"
+   }
+  ],
+  "moduleName": "Windows OS Loader",
+  "standard": "FIPS 140-3",
+  "status": "Active",
+  "sunsetDate": "8/30/2031",
+  "caveat": "When installed, initialized and configured as specified in Section 11.1 of the Security Policy. When operated in approved mode with module Boot Manager validated to FIPS 140-3 under Cert. #5404 operating in approved mode. No assurance of minimum security of SSPs (e.g., keys, bit strings) that are externally loaded, or of SSPs established with externally loaded SSPs. No assurance of FIPS 140-3 requirements met for the components of the RBG construct that are external to the module boundary (e.g., DRBG, ESV) except for SP 800-90C compliance and security strength of the provided random bits",
+  "moduleType": "Software-hybrid",
+  "embodiment": "MultiChipStand",
+  "description": "The Windows OS Loader (the \"module\") is the component that loads the operating system kernel (ntoskrnl.exe) and other boot stage binary image files. The module is a part of BitLocker Drive Encryption, which is a data protection feature of the Windows operating system that encrypts data on a storage volume.",
+  "overallLevel": 1,
+  "testedConfigurations": [],
+  "vendor": {
+   "name": "Microsoft Corporation",
+   "addressLines": [
+    "One Microsoft Way",
+    "Redmond, WA 98052-6399",
+    "USA"
+   ]
+  },
+  "validationHistory": [
+   {
+    "date": "8/31/2026",
+    "type": "Initial",
+    "lab": "Leidos Accredited Testing & Evaluation (AT&E) Lab"
+   }
+  ],
+  "hardwareVersions": [],
+  "firmwareVersions": [],
+  "softwareVersions": [],
+  "allowedAlgorithms": [],
+  "securityLevelExceptions": []
+ },
+ "securityPolicy": {
+  "standard": "FIPS 140-3",
+  "pageCount": 47,
+  "sections": [],
+  "tables": [
+   {
+    "page": 1,
+    "index": 0,
+    "rows": [
+     [
+      "Prepared By",
+      "",
+      "",
+      "Microsoft Corporation One Microsoft Way Redmond, WA 98052-6399"
+     ],
+     [
+      "",
+      "Document Version Number",
+      "",
+      "1.0"
+     ],
+     [
+      "",
+      "Updated On",
+      "",
+      "May 4, 2026"
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 4
+   },
+   {
+    "page": 6,
+    "index": 1,
+    "rows": [
+     [
+      "",
+      "Section",
+      "",
+      "",
+      "Title",
+      "",
+      "",
+      "Security Level",
+      ""
+     ],
+     [
+      "1",
+      "",
+      "",
+      "General",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "2",
+      "",
+      "",
+      "Cryptographic module specification",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "3",
+      "",
+      "",
+      "Cryptographic module interfaces",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "4",
+      "",
+      "",
+      "Roles, services, and authentication",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "5",
+      "",
+      "",
+      "Software/Firmware security",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "6",
+      "",
+      "",
+      "Operational environment",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "7",
+      "",
+      "",
+      "Physical security",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "8",
+      "",
+      "",
+      "Non-invasive security",
+      "",
+      "",
+      "N/A",
+      "",
+      ""
+     ],
+     [
+      "9",
+      "",
+      "",
+      "Sensitive security parameter management",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "10",
+      "",
+      "",
+      "Self-tests",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "11",
+      "",
+      "",
+      "Life-cycle assurance",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "12",
+      "",
+      "",
+      "Mitigation of other attacks",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "Overall Level",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 14,
+    "nCols": 9
+   },
+   {
+    "page": 7,
+    "index": 2,
+    "rows": [
+     [
+      "",
+      "Software Component",
+      "",
+      "",
+      "Description",
+      ""
+     ],
+     [
+      "WINLOAD.EFI",
+      "",
+      "",
+      "Binary file that contains the module.",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 2,
+    "nCols": 6
+   },
+   {
+    "page": 8,
+    "index": 3,
+    "rows": [
+     [
+      "",
+      "CPU",
+      "",
+      "",
+      "Photograph(s)",
+      ""
+     ],
+     [
+      "12th Gen Intel Core i7-1265U (Microsoft Surface Laptop 5)",
+      "12th Gen Intel Core i7-1265U",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "11th Gen Intel Core i5-11500H (HP ZBook Power G8)",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "11th Gen Intel Core i7-1185G7 (Dell Latitude 7420)",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 4,
+    "nCols": 6
+   },
+   {
+    "page": 9,
+    "index": 4,
+    "rows": [
+     [
+      "",
+      "CPU",
+      "",
+      "",
+      "Photograph(s)",
+      ""
+     ],
+     [
+      "Intel Xeon Gold 6130 (Dell PowerEdge R640)",
+      "Intel Xeon Gold 6130 (Dell PowerEdge R640)",
+      "",
+      "",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 2,
+    "nCols": 6
+   },
+   {
+    "page": 9,
+    "index": 5,
+    "rows": [
+     [
+      "",
+      "Windows Product",
+      "",
+      "",
+      "Build",
+      "",
+      "",
+      "Edition(s) in Scope",
+      ""
+     ],
+     [
+      "Windows 11 version 22H2",
+      "",
+      "",
+      "10.0.22621.1",
+      "",
+      "",
+      "",
+      "Enterprise Edition",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Home Edition",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "IoT Enterprise Edition",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Pro Edition",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Education Edition",
+      ""
+     ],
+     [
+      "Windows Server 2022",
+      "",
+      "",
+      "10.0.20348.1668 (including the March 2023 updates)",
+      "",
+      "",
+      "",
+      "Standard Edition",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Datacenter Edition",
+      ""
+     ]
+    ],
+    "nRows": 8,
+    "nCols": 9
+   },
+   {
+    "page": 10,
+    "index": 6,
+    "rows": [
+     [
+      "Package or File Name",
+      "Package or File Name",
+      "",
+      "Software/ Firmware",
+      "",
+      "Features",
+      "Integrity Test"
+     ],
+     [
+      "",
+      "",
+      "",
+      "Version",
+      "",
+      "",
+      ""
+     ],
+     [
+      "WINLOAD.EFI (Windows 11 version 22H2)",
+      "",
+      "Windows 11 version 22H2, build 10.0.22621.1",
+      "",
+      "",
+      "N/A",
+      "Yes"
+     ],
+     [
+      "WINLOAD.EFI (Windows Server 2022)",
+      "",
+      "Windows Server 2022, build 10.0.20348.1668",
+      "",
+      "",
+      "N/A",
+      "Yes"
+     ]
+    ],
+    "nRows": 4,
+    "nCols": 7
+   },
+   {
+    "page": 10,
+    "index": 7,
+    "rows": [
+     [
+      "",
+      "Model and/or Part Number",
+      "Hardware Version",
+      "",
+      "Firmware",
+      "",
+      "Processors",
+      "Features"
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "Version",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Microsoft Surface Laptop 5",
+      "",
+      "12th Gen Intel Core i7-1265U",
+      "N/A",
+      "",
+      "",
+      "12th Gen Intel Core i7-1265U",
+      "N/A"
+     ],
+     [
+      "HP ZBook Power G8",
+      "",
+      "11th Gen Intel Core i5- 11500H",
+      "N/A",
+      "",
+      "",
+      "11th Gen Intel Core i5- 11500H",
+      "N/A"
+     ],
+     [
+      "Dell Latitude 7420",
+      "",
+      "11th Gen Intel Core i7- 1185G7",
+      "N/A",
+      "",
+      "",
+      "11th Gen Intel Core i7- 1185G7",
+      "N/A"
+     ],
+     [
+      "Dell PowerEdge R640",
+      "",
+      "Intel Xeon Gold 6130",
+      "N/A",
+      "",
+      "",
+      "Intel Xeon Gold 6130",
+      "N/A"
+     ]
+    ],
+    "nRows": 6,
+    "nCols": 8
+   },
+   {
+    "page": 10,
+    "index": 8,
+    "rows": [
+     [
+      "Operating System",
+      "Hardware Platform",
+      "",
+      "Processors",
+      "PAA/PAI",
+      "",
+      "Hypervisor",
+      "",
+      "Version(s)"
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "or Host OS",
+      "",
+      ""
+     ],
+     [
+      "Windows 11 version 22H2, Enterprise Edition",
+      "Microsoft Surface Laptop 5",
+      "",
+      "12th Gen Intel Core i7-1265U",
+      "Yes",
+      "N/A",
+      "",
+      "",
+      "Windows 11 version 22H2, build 10.0.22621.1"
+     ],
+     [
+      "Windows 11 version 22H2, Home Edition",
+      "Microsoft Surface Laptop 5",
+      "",
+      "12th Gen Intel Core i7-1265U",
+      "Yes",
+      "N/A",
+      "",
+      "",
+      "Windows 11 version 22H2, build 10.0.22621.1"
+     ],
+     [
+      "Windows 11 version 22H2, IoT Enterprise Edition",
+      "Microsoft Surface Laptop 5",
+      "",
+      "12th Gen Intel Core i7-1265U",
+      "Yes",
+      "N/A",
+      "",
+      "",
+      "Windows 11 version 22H2, build 10.0.22621.1"
+     ],
+     [
+      "Windows 11 version 22H2, Pro Edition",
+      "HP ZBook Power G8",
+      "",
+      "11th Gen Intel Core i5-11500H",
+      "Yes",
+      "N/A",
+      "",
+      "",
+      "Windows 11 version 22H2, build 10.0.22621.1"
+     ],
+     [
+      "Windows 11 version 22H2, Education Edition",
+      "Dell Latitude 7420",
+      "",
+      "11th Gen Intel Core i7-1185G7",
+      "Yes",
+      "N/A",
+      "",
+      "",
+      "Windows 11 version 22H2, build 10.0.22621.1"
+     ],
+     [
+      "Windows Server 2022 Standard, including the March 2023 Updates",
+      "Dell PowerEdge R640",
+      "",
+      "Intel Xeon Gold 6130",
+      "Yes",
+      "N/A",
+      "",
+      "",
+      "Windows Server 2022, build 10.0.20348.1668"
+     ],
+     [
+      "Windows Server 2022 Datacenter, including the March 2023 Updates",
+      "Dell PowerEdge R640",
+      "",
+      "Intel Xeon Gold 6130",
+      "Yes",
+      "N/A",
+      "",
+      "",
+      "Windows Server 2022, build 10.0.20348.1668"
+     ]
+    ],
+    "nRows": 9,
+    "nCols": 9
+   },
+   {
+    "page": 11,
+    "index": 9,
+    "rows": [
+     [
+      "",
+      "Operating System",
+      "",
+      "",
+      "Hardware Platform",
+      ""
+     ],
+     [
+      "Any Microsoft operating system which is a relabeled version of the operating systems listed in Section 2.2.",
+      "",
+      "",
+      "Any UEFI-based x64 computer.",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 2,
+    "nCols": 6
+   },
+   {
+    "page": 11,
+    "index": 10,
+    "rows": [
+     [
+      "Mode Name",
+      "Description",
+      "Type",
+      "",
+      "Status",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "Indicator",
+      ""
+     ],
+     [
+      "Approved Mode",
+      "Normal operation of the computer, Windows OS, and module. This is the only mode claimed by the module.",
+      "Approved",
+      "N/A",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 6
+   },
+   {
+    "page": 12,
+    "index": 11,
+    "rows": [
+     [
+      "",
+      "Algorithm",
+      "",
+      "",
+      "CAVP Cert",
+      "",
+      "",
+      "Properties",
+      "",
+      "",
+      "Reference"
+     ],
+     [
+      "AES-CBC",
+      "",
+      "",
+      "A4008",
+      "",
+      "",
+      "Key Length - 128",
+      "",
+      "",
+      "SP 800-38A",
+      ""
+     ],
+     [
+      "AES-CBC",
+      "",
+      "",
+      "A4009",
+      "",
+      "",
+      "Key Length - 128",
+      "",
+      "",
+      "SP 800-38A",
+      ""
+     ],
+     [
+      "AES-CCM",
+      "",
+      "",
+      "A4008",
+      "",
+      "",
+      "Key Length - 128",
+      "",
+      "",
+      "SP 800-38C",
+      ""
+     ],
+     [
+      "AES-CCM",
+      "",
+      "",
+      "A4009",
+      "",
+      "",
+      "Key Length - 128",
+      "",
+      "",
+      "SP 800-38C",
+      ""
+     ],
+     [
+      "AES-GCM",
+      "",
+      "",
+      "A4008",
+      "",
+      "",
+      "Direction - Decrypt Key Length - 128",
+      "",
+      "",
+      "SP 800-38D",
+      ""
+     ],
+     [
+      "AES-GCM",
+      "",
+      "",
+      "A4009",
+      "",
+      "",
+      "Direction - Decrypt Key Length - 128",
+      "",
+      "",
+      "SP 800-38D",
+      ""
+     ],
+     [
+      "AES-XTS Testing Revision 2.0",
+      "",
+      "",
+      "A4008",
+      "",
+      "",
+      "Key Length - 128",
+      "",
+      "",
+      "SP 800-38E",
+      ""
+     ],
+     [
+      "AES-XTS Testing Revision 2.0",
+      "",
+      "",
+      "A4009",
+      "",
+      "",
+      "Key Length - 128",
+      "",
+      "",
+      "SP 800-38E",
+      ""
+     ],
+     [
+      "Counter DRBG",
+      "",
+      "",
+      "A4008",
+      "",
+      "",
+      "Prediction Resistance - No Mode - AES-256 Derivation Function Enabled - Yes",
+      "",
+      "",
+      "SP 800-90A Rev. 1",
+      ""
+     ],
+     [
+      "Counter DRBG",
+      "",
+      "",
+      "A4009",
+      "",
+      "",
+      "Prediction Resistance - No Mode - AES-256 Derivation Function Enabled - Yes",
+      "",
+      "",
+      "SP 800-90A Rev. 1",
+      ""
+     ],
+     [
+      "RSA SigVer (FIPS186-4)",
+      "",
+      "",
+      "A3767",
+      "",
+      "",
+      "Signature Type - PKCS 1.5 Modulo - 1024, 2048, 3072, 4096",
+      "",
+      "",
+      "FIPS 186-4",
+      ""
+     ],
+     [
+      "RSA SigVer (FIPS186-4)",
+      "",
+      "",
+      "A3768",
+      "",
+      "",
+      "Signature Type - PKCS 1.5 Modulo - 1024, 2048, 3072, 4096",
+      "",
+      "",
+      "FIPS 186-4",
+      ""
+     ],
+     [
+      "SHA-1",
+      "",
+      "",
+      "A4008",
+      "",
+      "",
+      "Message Length - Message Length: 0-65536 Increment 8",
+      "",
+      "",
+      "FIPS 180-4",
+      ""
+     ],
+     [
+      "SHA-1",
+      "",
+      "",
+      "A4009",
+      "",
+      "",
+      "Message Length - Message Length: 0-65536 Increment 8",
+      "",
+      "",
+      "FIPS 180-4",
+      ""
+     ],
+     [
+      "SHA2-256",
+      "",
+      "",
+      "A4008",
+      "",
+      "",
+      "Message Length - Message Length: 0-65536 Increment 8",
+      "",
+      "",
+      "FIPS 180-4",
+      ""
+     ],
+     [
+      "SHA2-256",
+      "",
+      "",
+      "A4009",
+      "",
+      "",
+      "Message Length - Message Length: 0-65536 Increment 8",
+      "",
+      "",
+      "FIPS 180-4",
+      ""
+     ],
+     [
+      "SHA2-384",
+      "",
+      "",
+      "A4008",
+      "",
+      "",
+      "Message Length - Message Length: 0-65536 Increment 8",
+      "",
+      "",
+      "FIPS 180-4",
+      ""
+     ],
+     [
+      "SHA2-384",
+      "",
+      "",
+      "A4009",
+      "",
+      "",
+      "Message Length - Message Length: 0-65536 Increment 8",
+      "",
+      "",
+      "FIPS 180-4",
+      ""
+     ],
+     [
+      "SHA2-512",
+      "",
+      "",
+      "A4008",
+      "",
+      "",
+      "Message Length - Message Length: 0-65536 Increment 8",
+      "",
+      "",
+      "FIPS 180-4",
+      ""
+     ],
+     [
+      "SHA2-512",
+      "",
+      "",
+      "A4009",
+      "",
+      "",
+      "Message Length - Message Length: 0-65536 Increment 8",
+      "",
+      "",
+      "FIPS 180-4",
+      ""
+     ]
+    ],
+    "nRows": 21,
+    "nCols": 11
+   },
+   {
+    "page": 12,
+    "index": 12,
+    "rows": [
+     [
+      "",
+      "Algorithm",
+      "",
+      "",
+      "CAVP Cert",
+      "",
+      "",
+      "Properties",
+      "",
+      "",
+      "Reference"
+     ],
+     [
+      "RSA SigVer (FIPS186-4)",
+      "",
+      "",
+      "A3767",
+      "",
+      "",
+      "Signature Type - PKCS 1.5 Modulo - 1024, 2048, 3072, 4096",
+      "",
+      "",
+      "FIPS 186-4",
+      ""
+     ],
+     [
+      "RSA SigVer (FIPS186-4)",
+      "",
+      "",
+      "A3768",
+      "",
+      "",
+      "Signature Type - PKCS 1.5 Modulo - 1024, 2048, 3072, 4096",
+      "",
+      "",
+      "FIPS 186-4",
+      ""
+     ],
+     [
+      "SHA2-256",
+      "",
+      "",
+      "A4008",
+      "",
+      "",
+      "Message Length - Message Length: 0-65536 Increment 8",
+      "",
+      "",
+      "FIPS 180-4",
+      ""
+     ],
+     [
+      "SHA2-256",
+      "",
+      "",
+      "A4009",
+      "",
+      "",
+      "Message Length - Message Length: 0-65536 Increment 8",
+      "",
+      "",
+      "FIPS 180-4",
+      ""
+     ]
+    ],
+    "nRows": 5,
+    "nCols": 11
+   },
+   {
+    "page": 14,
+    "index": 13,
+    "rows": [
+     [
+      "",
+      "Name",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "Description",
+      "",
+      "",
+      "Properties",
+      "",
+      "",
+      "Algorithms",
+      ""
+     ],
+     [
+      "BC1",
+      "",
+      "",
+      "BC-Auth BC-UnAuth",
+      "",
+      "",
+      "Symmetric block cipher decryption used by the Load the OS (Trusted Boot) service to decrypt data on the OS volume.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "AES-CBC: (A4008, A4009) Key Length: 128 bits, 256 bits AES-XTS Testing Revision 2.0: (A4008, A4009) Key Length: 128 bits, 256 bits AES-CCM: (A4008, A4009) Key Length: 256 bits AES-GCM: (A4008, A4009) Key Length: 256 bits",
+      "",
+      ""
+     ],
+     [
+      "DigSig-Legacy",
+      "",
+      "",
+      "DigSig-SigVer",
+      "",
+      "",
+      "RSA signature verification used by the module services (Secure boot, Unlocking the OS, and Loading and Verifying OS Loader) for integrity verification.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "RSA SigVer (FIPS186-4): (A3767, A3768) RSA Modulus: 1024 bits (For legacy signature verification only) SHA-1: (A4008, A4009) SHA size: 160 bits (For legacy signature verification only)",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 15
+   },
+   {
+    "page": 15,
+    "index": 14,
+    "rows": [
+     [
+      "",
+      "Name",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "Description",
+      "",
+      "",
+      "Properties",
+      "",
+      "",
+      "Algorithms",
+      ""
+     ],
+     [
+      "DigSig1",
+      "",
+      "",
+      "DigSig-SigVer",
+      "",
+      "",
+      "RSA signature verification used by the Load the OS (Trusted Boot) service to verify integrity of the components mentioned in Integrity Chain of Trust. SHA secure hash functions support this by verifying the RSA signature.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "RSA SigVer (FIPS186-4): (A3768) RSA Moduli: 2048, 3072, and 4096 bits. RSA SigVer (FIPS186-4): (A3767) RSA moduli: 2048, 3072, and 4096 bits. SHA2-256: (A4008) SHA Size: 256 bits SHA2-256: (A4009) SHA size: 256 bits SHA2-384: (A4008, A4009) SHA size: 384 bits SHA2-512: (A4008, A4009) SHA size: 512 bits",
+      "",
+      ""
+     ],
+     [
+      "DigSig2",
+      "",
+      "",
+      "DigSig-SigVer",
+      "",
+      "",
+      "RSA signature verification used for the module pre- operational self-test only, executed by the [EVM] Boot Manager module (IG 1.A Documentation Requirements 5). SHA secure hash functions support this by verifying the RSA signature.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "RSA SigVer (FIPS186-4): (A3767, A3768) RSA Moduli: 2048, 3072, and 4096 bits. SHA2-256: (A4008, A4009) SHA Size: 256 bits SHA2-384: (A4008, A4009) SHA Size: 384 bits SHA2-512: (A4008, A4009) SHA Size: 512 bits",
+      "",
+      ""
+     ],
+     [
+      "DRBG1",
+      "",
+      "",
+      "DRBG",
+      "",
+      "",
+      "Used by the Load the OS (Trusted Boot) service to generate output data as input for when the Kernel Mode Cryptographic Primitives Library module (CNG.sys) initializes its DRBG.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Counter DRBG: (A4008) Block cipher: AES-256 Counter DRBG: (A4009) Block cipher: AES-256 AES-CBC: (A4008, A4009)",
+      "",
+      ""
+     ],
+     [
+      "ENT1",
+      "",
+      "",
+      "ENT-P",
+      "",
+      "",
+      "Entropy source used by the Collecting Initial Entropy service to initialize the DRBG (DRBG1), providing entropy to the deterministic random number generator.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 5,
+    "nCols": 15
+   },
+   {
+    "page": 16,
+    "index": 15,
+    "rows": [
+     [
+      "",
+      "Name",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "Description",
+      "",
+      "",
+      "Properties",
+      "",
+      "",
+      "Algorithms",
+      ""
+     ],
+     [
+      "SHS1",
+      "",
+      "",
+      "SHA",
+      "",
+      "",
+      "Secure hash functions used by the Measured Boot service to validate the health of early boot stage components.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "SHA2-256: (A4008, A4009) SHA size: 256 bits SHA2-384: (A4008, A4009) SHA size: 384 bits SHA2-512: (A4008, A4009) SHA size: 512 bits",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 2,
+    "nCols": 15
+   },
+   {
+    "page": 18,
+    "index": 16,
+    "rows": [
+     [
+      "",
+      "#",
+      "",
+      "",
+      "Vendor Name",
+      "",
+      "",
+      "Certificate Number",
+      ""
+     ],
+     [
+      "1",
+      "",
+      "",
+      "Microsoft Corporation",
+      "",
+      "",
+      "#G1",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 2,
+    "nCols": 9
+   },
+   {
+    "page": 18,
+    "index": 17,
+    "rows": [
+     [
+      "",
+      "Cert",
+      "",
+      "Vendor Name"
+     ],
+     [
+      "",
+      "Number",
+      "",
+      ""
+     ],
+     [
+      "E189",
+      "",
+      "",
+      "Microsoft Corporation"
+     ],
+     [
+      "E216",
+      "",
+      "",
+      "Microsoft Corporation"
+     ]
+    ],
+    "nRows": 4,
+    "nCols": 4
+   },
+   {
+    "page": 18,
+    "index": 18,
+    "rows": [
+     [
+      "Name",
+      "Type",
+      "Operational Environment",
+      "Sample Size",
+      "",
+      "Entropy",
+      "",
+      "Conditioning Component"
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "per",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Sample",
+      "",
+      ""
+     ],
+     [
+      "Windows OS Loader Entropy Source for Windows 11",
+      "Physical",
+      "1) Microsoft Windows 11 version 22H2 running on a 12th Gen Intel Core i7-1265U with AES-NI; 2) Microsoft Windows 11 version 22H2 running on an 11th Gen Intel i7-1185G7 with AES-NI; 3) Microsoft Windows 11 version 22H2 running on an 11th Gen Intel i5-11500H with AES-NI",
+      "512 bits",
+      "512-bit",
+      "",
+      "",
+      "CBC-MAC with AES- 128 (#A2873, #A2668, #A1791); SHA2-512 (#A4008, #A4009)"
+     ],
+     [
+      "Windows OS Loader Entropy Source for Windows Server 2022",
+      "Physical",
+      "1) Microsoft Windows Server 2022 running on an Intel Xeon Gold 6130 with AES-NI;",
+      "512 bits",
+      "512-bit",
+      "",
+      "",
+      "CBC-MAC with AES- 128 (#A2873, #A2668, #A1791); SHA2-512 (#A4008, #A4009)"
+     ]
+    ],
+    "nRows": 5,
+    "nCols": 8
+   },
+   {
+    "page": 19,
+    "index": 19,
+    "rows": [
+     [
+      "",
+      "Physical",
+      "",
+      "",
+      "Logical",
+      "",
+      "Data That Passes"
+     ],
+     [
+      "",
+      "Port",
+      "",
+      "",
+      "Interface(s)",
+      "",
+      ""
+     ],
+     [
+      "N/A",
+      "",
+      "",
+      "Data Input",
+      "",
+      "",
+      "The Data Input Interface is represented by the BlFileReadEx function and the BlDeviceRead function. BlFileReadEx is responsible for reading the binary data of unverified components from the computer hard drive. In addition, the BitLocker Full Volume Encryption Key (FVEK) can also be entered into the module over the module's data input interface. BlDeviceRead is responsible for reading data directly from devices."
+     ],
+     [
+      "N/A",
+      "",
+      "",
+      "Data Output",
+      "",
+      "",
+      "The Data Output Interface is represented by the AhCreateLoadOptionsString function. OslArchTransferToKernel is responsible for transferring the execution from Windows OS Loader to the initial execution point of the Windows kernel. Data exits the module in the form of the initial instruction address of the Windows kernel. Data exits the module from the AhCreateLoadOptionsString function in the form of boot application parameters passed to the Windows kernel and, for computers with a TPM running in Virtual Secure Mode, in the form of keys sealed by the TPM."
+     ],
+     [
+      "N/A",
+      "",
+      "",
+      "Control Input",
+      "",
+      "",
+      "The Windows OS Loader Control Input Interface is the set of internal functions responsible for intercepting control input. These functions are: OslMain (WINLOAD) - Receives and parses the Boot Application parameters, which are passed to the module when execution is passed from Boot Manager. BlBdInitialize - Reads the system status to determine if a boot debugger is attached. BlInitializeLibrary - Parses Boot Application parameters. BlXmiRead - Reads the operator selection from the Windows OS Loader user interface."
+     ],
+     [
+      "N/A",
+      "",
+      "",
+      "Status Output",
+      "",
+      "",
+      "The Status Output Interface is the BlXmiWrite function that is responsible for displaying any integrity verification errors to the display. The Status Output Interface is also defined as the BlLogData responsible for writing the name of the corrupt driver to the bootlog."
+     ],
+     [
+      "N/A",
+      "",
+      "",
+      "Power",
+      "",
+      "",
+      "N/A"
+     ]
+    ],
+    "nRows": 7,
+    "nCols": 7
+   },
+   {
+    "page": 19,
+    "index": 20,
+    "rows": [
+     [
+      "",
+      "Name",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "Operator Type",
+      "",
+      "",
+      "Authentication Methods",
+      ""
+     ],
+     [
+      "Cryptographic Officer (CO)",
+      "",
+      "",
+      "Role",
+      "",
+      "",
+      "CO",
+      "",
+      "",
+      "None",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 2,
+    "nCols": 12
+   },
+   {
+    "page": 20,
+    "index": 21,
+    "rows": [
+     [
+      "Name",
+      "Description",
+      "Indicator",
+      "Inputs",
+      "Outputs",
+      "",
+      "Security",
+      "",
+      "SSP Access"
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Functions",
+      "",
+      ""
+     ],
+     [
+      "Collect Initial Entropy",
+      "The module uses an SP 800-90B entropy source. At startup, this service collects the initial entropy for the system.",
+      "Initial entropy is collected and the Windows boot process continues.",
+      "This service is fully automatic and occurs after self-tests pass and, if the system volume is encrypted, after decryption of the required system volume sectors.",
+      "Initial entropy is collected for DRBG initialization.",
+      "ENT1",
+      "",
+      "",
+      "Cryptographic Officer (CO)"
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 9
+   },
+   {
+    "page": 21,
+    "index": 22,
+    "rows": [
+     [
+      "Name",
+      "Description",
+      "Indicator",
+      "Inputs",
+      "Outputs",
+      "",
+      "Security",
+      "",
+      "SSP Access"
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Functions",
+      "",
+      ""
+     ],
+     [
+      "Load the OS (Trusted Boot)",
+      "Validates the integrity of the following OS components and then loads them: the Windows OS kernel (ntoskrnl.exe), the Windows hypervisor (hvix64.exe), and other boot stage binary image files, including Code Integrity (ci.dll), Secure Kernel Code Integrity (skci.dll), and the Kernel Mode Cryptographic Primitives Library (cng.sys). This service also initializes the DRBG using the entropy input string, and then uses the DRBG output to provide random bits as input to the Kernel Mode Cryptographic Primitives Library (cng.sys).",
+      "The Windows boot process continues after integrity checks are complete.",
+      "This service is fully automatic after Boot Manager has loaded the Windows OS Loader.",
+      "After the verified kernel and boot stage binary image files are loaded, Windows OS Loader passes the execution control to the NT operating system kernel, and the Virtual Secure Mode kernel, and it terminates its own execution. If the integrity of any module is not verified, Windows OS Loader does not transfer the execution to the kernel and displays the boot failure page.",
+      "BC1 DigSig- Legacy DigSig1 DRBG1 SHS1",
+      "",
+      "",
+      "Cryptographic Officer (CO) - Microsoft Root Certificate Authority Public Key (This is not an SSP): E - SHA Hashes (This is not an SSP): E - Full Volume Encryption Key (FVEK): W,E - AES-CTR DRBG Entropy Input String and Nonce: G,E - AES-CTR DRBG Seed: G,E - AES-CTR DRBG V: G,E - AES-CTR DRBG Key: G,E"
+     ],
+     [
+      "Measured Boot",
+      "Validates the early boot stage components using secure hash functions. Collects boot process log measurements from Windows and the computer's firmware, which can be sent to a trusted remote server for objective assessment of the health of early boot stage components.",
+      "Measured boot data is output, e.g. to a log file.",
+      "This service is fully automatic after Measured Boot has been enabled.",
+      "Measured boot data is made available to a remote trusted attestation server.",
+      "SHS1",
+      "",
+      "",
+      "Cryptographic Officer (CO) - SHA Hashes (This is not an SSP): W,E"
+     ]
+    ],
+    "nRows": 4,
+    "nCols": 9
+   },
+   {
+    "page": 22,
+    "index": 23,
+    "rows": [
+     [
+      "Name",
+      "Description",
+      "Indicator",
+      "Inputs",
+      "Outputs",
+      "",
+      "Security",
+      "",
+      "SSP Access"
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Functions",
+      "",
+      ""
+     ],
+     [
+      "Perform Cryptographic Algorithm Self- Tests",
+      "The module provides a power-up self-test service that is automatically executed when the module is loaded into memory.",
+      "Self-test success is indicated by module and algorithm availability; failure is indicated by an error.",
+      "This service is fully automatic, executed when the module is loaded into memory.",
+      "The availability of the module is the service output. See section 10 Self-Tests for more information.",
+      "BC1 DRBG1 DigSig- Legacy DigSig1 DigSig2 SHS1",
+      "",
+      "",
+      "Cryptographic Officer (CO)"
+     ],
+     [
+      "Perform Pre- operational Software Integrity Test [EVM]",
+      "The pre-operational integrity test is executed by the [EVM] Boot Manager (IG 1.A Documentation Requirements 5) before the OS Loader module is loaded into memory.",
+      "Integrity test success is indicated by module and algorithm availability; failure is indicated by an error.",
+      "This service is fully automatic and executed by the EVM before the module is loaded into memory.",
+      "The availability of the module is the service output. See section 10 Self-Tests for more information.",
+      "DigSig2 SHS1",
+      "",
+      "",
+      "Cryptographic Officer (CO)"
+     ],
+     [
+      "Perform Zeroization",
+      "Zeroizes cryptographic material.",
+      "Volatile keys are zeroized. See Section 9.3 SSP Zeroization Methods for more information.",
+      "This service is fully automatic.",
+      "Keys are zeroized and the module unloads from memory.",
+      "BC1 DRBG1",
+      "",
+      "",
+      "Cryptographic Officer (CO) - AES-CTR DRBG Entropy Input String and Nonce: Z - AES-CTR DRBG Seed: Z - AES-CTR DRBG V: Z - AES-CTR DRBG Key: Z - Full Volume Encryption Key (FVEK): Z"
+     ],
+     [
+      "Show Status",
+      "Provides the module status response.",
+      "Provided via NTSTATUS by all functions of approved services.",
+      "This service is fully automatic and occurs when any function is called.",
+      "Status is output across the module's Status Output logical interface, to the computer monitor or to log files.",
+      "None",
+      "",
+      "",
+      "Cryptographic Officer (CO)"
+     ]
+    ],
+    "nRows": 6,
+    "nCols": 9
+   },
+   {
+    "page": 23,
+    "index": 24,
+    "rows": [
+     [
+      "Name",
+      "Description",
+      "Indicator",
+      "Inputs",
+      "Outputs",
+      "",
+      "Security",
+      "",
+      "SSP Access"
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Functions",
+      "",
+      ""
+     ],
+     [
+      "Show Version",
+      "Provides the module version number.",
+      "Version information is provided in the Portable Executable (PE) header of each module binary. The PE header contains Windows-specific fields such as the major and minor version (10.0.22621.1 for Windows 11 and 10.0.20348.1668 for Windows Server). See the PE Format public documentation published on https://learn.microsoft.com/ for more information.",
+      "Module binary file.",
+      "Version information is embedded in the PE header of the binary.",
+      "None",
+      "",
+      "",
+      "Cryptographic Officer (CO)"
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 9
+   },
+   {
+    "page": 25,
+    "index": 25,
+    "rows": [
+     [
+      "EVM Name",
+      "CMVP Certificate",
+      "Version Details"
+     ],
+     [
+      "Boot Manager (Windows 11 v 22H2 and Windows Server 2022)",
+      "#5404",
+      "Windows 11 version 22H2, build 10.0.22621.1 Windows Server 2022, build 10.0.20348.1668"
+     ]
+    ],
+    "nRows": 2,
+    "nCols": 3
+   },
+   {
+    "page": 27,
+    "index": 26,
+    "rows": [
+     [
+      "",
+      "Storage",
+      "",
+      "Description",
+      "Persistence Type"
+     ],
+     [
+      "",
+      "Area",
+      "",
+      "",
+      ""
+     ],
+     [
+      "",
+      "Name",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Hard Disk",
+      "",
+      "",
+      "Persistent SSPs are stored on the operating system volume (see: Hard Disk in the block diagram).",
+      "Static"
+     ],
+     [
+      "RAM",
+      "",
+      "",
+      "Volatile SSPs are temporarily stored in the computer's memory (see: RAM in the block diagram).",
+      "Dynamic"
+     ]
+    ],
+    "nRows": 5,
+    "nCols": 5
+   },
+   {
+    "page": 28,
+    "index": 27,
+    "rows": [
+     [
+      "Name",
+      "From",
+      "To",
+      "",
+      "Format",
+      "",
+      "",
+      "Distribution",
+      "",
+      "",
+      "Entry",
+      "",
+      "",
+      "SFI or",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "Algorithm",
+      ""
+     ],
+     [
+      "Input in plaintext",
+      "[EVM] Boot manager",
+      "RAM",
+      "Plaintext",
+      "",
+      "",
+      "Manual",
+      "",
+      "",
+      "Electronic",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 15
+   },
+   {
+    "page": 28,
+    "index": 28,
+    "rows": [
+     [
+      "",
+      "Zeroization",
+      "",
+      "Description",
+      "Rationale",
+      "Operator Initiation"
+     ],
+     [
+      "",
+      "Method",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Procedural zeroization",
+      "",
+      "",
+      "Operators may choose to overwrite CSPs in non- volatile storage by reformatting and overwriting the storage media for the operating system. Operators may zeroize SSPs in volatile storage by powering off the host GPC.",
+      "Reformatting and overwriting the OS volume at least once ensures adequate zeroization. Operators may choose to overwrite multiple times at their discretion. SSPs in volatile storage are effectively overwritten with zeroes when power is lost.",
+      "Operators may use the Format.exe command together with the /P parameter to format and overwrite every sector on the volume with zeros. Operators may specify the number of overwrite passes using the /P parameter. See the public documentation for the Format command for more information. Operators may power off or reboot the host GPC to zeroize SSPs stored in volatile RAM."
+     ],
+     [
+      "Zeroization after use",
+      "",
+      "",
+      "The module overwrites the temporary storage area for volatile SSPs when the module is unloaded from memory, when control has been transferred to NTOSKRNL.exe.",
+      "Zeroization is performed by overwriting the memory area with zeros using a forced inline function to minimize execution time. Because the memory word is explicitly set to '0', it is not necessary to do a read-back test. Windows uses only one type of system memory.",
+      "None (programmatically executed by the module after CSPs are used)."
+     ]
+    ],
+    "nRows": 4,
+    "nCols": 6
+   },
+   {
+    "page": 29,
+    "index": 29,
+    "rows": [
+     [
+      "Name",
+      "Description",
+      "Size - Strength",
+      "",
+      "Type -",
+      "",
+      "Generated By",
+      "",
+      "Established",
+      "",
+      "",
+      "Used",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "Category",
+      "",
+      "",
+      "",
+      "By",
+      "",
+      "",
+      "By",
+      ""
+     ],
+     [
+      "AES-CTR DRBG Entropy Input String and Nonce",
+      "Provides entropy material for AES- CTR DRBG.",
+      "Size: 512-bit - Strength: 512-bit",
+      "Secret Value - CSP",
+      "",
+      "",
+      "ESV",
+      "",
+      "",
+      "",
+      "DRBG1",
+      "",
+      ""
+     ],
+     [
+      "AES-CTR DRBG Seed",
+      "Provides seed material for AES- CTR DRBG output.",
+      "Size: 512-bit - Strength: 512-bit",
+      "Secret Value - CSP",
+      "",
+      "",
+      "DRBG1",
+      "",
+      "",
+      "",
+      "DRBG1",
+      "",
+      ""
+     ],
+     [
+      "AES-CTR DRBG V",
+      "Provides entropy material for AES- CTR DRBG output.",
+      "Size: 128-bit - Strength: 128-bit",
+      "Secret Value - CSP",
+      "",
+      "",
+      "DRBG1",
+      "",
+      "",
+      "",
+      "DRBG1",
+      "",
+      ""
+     ],
+     [
+      "AES-CTR DRBG Key",
+      "Provides entropy material for AES- CTR DRBG output.",
+      "Size: 256-bit - Strength: 256-bit",
+      "Secret Value - CSP",
+      "",
+      "",
+      "DRBG1",
+      "",
+      "",
+      "",
+      "DRBG1",
+      "",
+      ""
+     ],
+     [
+      "Full Volume Encryption Key (FVEK)",
+      "An AES key used for encryption / decryption of data on disk sectors. This key is stored encrypted on the system volume. The Boot Manager decrypts the FVEK with the VMK using AES-CCM.",
+      "Size: 128-bit or 256-bit (administrator configurable) - Strength: 128 or 256 bits (administrator configurable)",
+      "Symmetric Key (AES) - CSP",
+      "",
+      "",
+      "Externally generated by BitLocker runtime components outside of the cryptographic boundary.",
+      "",
+      "",
+      "",
+      "BC1",
+      "",
+      ""
+     ],
+     [
+      "Microsoft Root Certificate Authority Public Key (This is not an SSP)",
+      "Public key used for RSA PKCS #1 (v1.5) verification of digital signatures.",
+      "Size: 2048-bit - Strength: 112 bits",
+      "Asymmetric Public Key (RSA) - Neither",
+      "",
+      "",
+      "Generated external to the module by the Microsoft root CA and pre-loaded from the manufacturer.",
+      "",
+      "",
+      "",
+      "DigSig1 DigSig2 DigSig- Legacy",
+      "",
+      ""
+     ],
+     [
+      "SHA Hashes (This is not an SSP)",
+      "File hashes used to verify the integrity of binaries.",
+      "Size: 160 (legacy use), 256, 384, or 512 bits - Strength: 80 (legacy use), 128, 192, or 256 bits",
+      "Secure Hash - Neither",
+      "",
+      "",
+      "Generated external to the module, and added as part of module binaries when the binary files are written to disk.",
+      "",
+      "",
+      "",
+      "SHS1",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 9,
+    "nCols": 13
+   },
+   {
+    "page": 29,
+    "index": 30,
+    "rows": [
+     [
+      "Name",
+      "Input - Output",
+      "Storage",
+      "",
+      "Storage",
+      "",
+      "Zeroization",
+      "",
+      "Related",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "Duration",
+      "",
+      "",
+      "",
+      "SSPs",
+      ""
+     ],
+     [
+      "AES-CTR DRBG Entropy Input String and Nonce",
+      "",
+      "RAM:Plaintext",
+      "Until zeroized",
+      "",
+      "",
+      "Zeroization after use",
+      "",
+      "",
+      ""
+     ],
+     [
+      "AES-CTR DRBG Seed",
+      "",
+      "RAM:Plaintext",
+      "Until zeroized",
+      "",
+      "",
+      "Zeroization after use",
+      "",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 4,
+    "nCols": 10
+   },
+   {
+    "page": 30,
+    "index": 31,
+    "rows": [
+     [
+      "Name",
+      "Input - Output",
+      "Storage",
+      "",
+      "Storage",
+      "",
+      "Zeroization",
+      "",
+      "Related",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "Duration",
+      "",
+      "",
+      "",
+      "SSPs",
+      ""
+     ],
+     [
+      "AES-CTR DRBG V",
+      "",
+      "RAM:Plaintext",
+      "Until zeroized",
+      "",
+      "",
+      "Zeroization after use",
+      "",
+      "",
+      ""
+     ],
+     [
+      "AES-CTR DRBG Key",
+      "",
+      "RAM:Plaintext",
+      "Until zeroized",
+      "",
+      "",
+      "Zeroization after use",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Full Volume Encryption Key (FVEK)",
+      "Input in plaintext",
+      "RAM:Plaintext",
+      "Until zeroized",
+      "",
+      "",
+      "Procedural zeroization",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Microsoft Root Certificate Authority Public Key (This is not an SSP)",
+      "",
+      "Hard Disk:Plaintext",
+      "",
+      "",
+      "",
+      "Procedural zeroization",
+      "",
+      "",
+      ""
+     ],
+     [
+      "SHA Hashes (This is not an SSP)",
+      "",
+      "Hard Disk:Plaintext",
+      "",
+      "",
+      "",
+      "Procedural zeroization",
+      "",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 7,
+    "nCols": 10
+   },
+   {
+    "page": 31,
+    "index": 32,
+    "rows": [
+     [
+      "",
+      "Algorithm or",
+      "",
+      "Test Properties",
+      "",
+      "Test",
+      "",
+      "",
+      "Test",
+      "",
+      "Indicator",
+      "Details"
+     ],
+     [
+      "",
+      "Test",
+      "",
+      "",
+      "",
+      "Method",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      ""
+     ],
+     [
+      "RSA SigVer (FIPS186-4) (A3767)",
+      "",
+      "",
+      "Signature verification using RSA PKCS#1v1.5 with 2048-bit key and SHA2-256 (Windows 11 version 22H2).",
+      "Software Integrity",
+      "",
+      "",
+      "SW/FW Integrity",
+      "",
+      "",
+      "Perform Cryptographic Algorithm Self-Tests service runs.",
+      "[EVM] Signature verification."
+     ],
+     [
+      "RSA SigVer (FIPS186-4) (A3768)",
+      "",
+      "",
+      "Signature verification using RSA PKCS#1v1.5 with 2048-bit key and SHA2-256 (Windows Server 2022).",
+      "Software Integrity",
+      "",
+      "",
+      "SW/FW Integrity",
+      "",
+      "",
+      "Perform Cryptographic Algorithm Self-Tests service runs.",
+      "[EVM] Signature verification."
+     ]
+    ],
+    "nRows": 4,
+    "nCols": 12
+   },
+   {
+    "page": 32,
+    "index": 33,
+    "rows": [
+     [
+      "",
+      "Algorithm or",
+      "",
+      "Test Properties",
+      "",
+      "Test",
+      "",
+      "",
+      "Test",
+      "",
+      "Indicator",
+      "Details",
+      "Conditions"
+     ],
+     [
+      "",
+      "Test",
+      "",
+      "",
+      "",
+      "Method",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "AES-CBC (A4008) - Encrypt",
+      "",
+      "",
+      "128-bit AES key (Windows 11 version 22H2)",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Cryptographic operations execute.",
+      "Encrypt KAT for AES.",
+      "Run at every module initialization after the module integrity is verified."
+     ],
+     [
+      "AES-CBC (A4008) - Decrypt",
+      "",
+      "",
+      "128-bit AES key (Windows 11 version 22H2)",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Cryptographic operations execute.",
+      "Decrypt KAT for AES",
+      "Run at every module initialization after the module integrity is verified."
+     ],
+     [
+      "AES-CBC (A4009) - Encrypt",
+      "",
+      "",
+      "128-bit AES key (Windows Server 2022)",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Cryptographic operations execute.",
+      "Encrypt KAT for AES.",
+      "Run at every module initialization after the module integrity is verified."
+     ],
+     [
+      "AES-CBC (A4009) - Decrypt",
+      "",
+      "",
+      "128-bit AES key (Windows Server 2022)",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Cryptographic operations execute.",
+      "Decrypt KAT for AES.",
+      "Run at every module initialization after the module integrity is verified."
+     ],
+     [
+      "AES-CCM (A4008) - Encrypt",
+      "",
+      "",
+      "128-bit AES key (Windows 11 version 22H2)",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Cryptographic operations execute.",
+      "Encrypt KAT for AES",
+      "Run at every module initialization after the module integrity is verified."
+     ],
+     [
+      "AES-CCM (A4008) - Decrypt",
+      "",
+      "",
+      "128-bit AES key (Windows 11 version 22H2)",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Cryptographic operations execute.",
+      "Decrypt KAT for AES.",
+      "Run at every module initialization after the module integrity is verified."
+     ],
+     [
+      "AES-CCM (A4009) - Encrypt",
+      "",
+      "",
+      "128-bit AES key (Windows Server 2022)",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Cryptographic operations execute.",
+      "Encrypt KAT for AES",
+      "Run at every module initialization after the module integrity is verified."
+     ],
+     [
+      "AES-CCM (A4009) - Decrypt",
+      "",
+      "",
+      "128-bit AES key (Windows Server 2022)",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Cryptographic operations execute.",
+      "Decrypt KAT for AES.",
+      "Run at every module initialization after the module integrity is verified."
+     ],
+     [
+      "AES-GCM (A4008) - Decrypt",
+      "",
+      "",
+      "128-bit AES key (Windows 11 version 22H2)",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Cryptographic operations execute.",
+      "Decrypt KAT for AES.",
+      "Run at every module initialization after the module integrity is verified."
+     ]
+    ],
+    "nRows": 11,
+    "nCols": 13
+   },
+   {
+    "page": 33,
+    "index": 34,
+    "rows": [
+     [
+      "",
+      "Algorithm or",
+      "",
+      "Test Properties",
+      "",
+      "Test",
+      "",
+      "",
+      "Test",
+      "",
+      "Indicator",
+      "Details",
+      "Conditions"
+     ],
+     [
+      "",
+      "Test",
+      "",
+      "",
+      "",
+      "Method",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "AES-GCM (A4009) - Decrypt",
+      "",
+      "",
+      "128-bit AES key (Windows Server 2022)",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Cryptographic operations execute.",
+      "Decrypt KAT for AES.",
+      "Run at every module initialization after the module integrity is verified."
+     ],
+     [
+      "AES-XTS Testing Revision 2.0 (A4008) - Encrypt",
+      "",
+      "",
+      "128-bit AES key (Windows 11 version 22H2)",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Cryptographic operations execute.",
+      "Encrypt KAT for AES-XTS",
+      "Run at every module initialization after the module integrity is verified."
+     ],
+     [
+      "AES-XTS Testing Revision 2.0 (A4008) - Decrypt",
+      "",
+      "",
+      "128-bit AES key (Windows 11 version 22H2)",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Cryptographic operations execute.",
+      "Decrypt KAT for XTS-AES",
+      "Run at every module initialization after the module integrity is verified."
+     ],
+     [
+      "AES-XTS Testing Revision 2.0 (A4008) - Key Equivalence Test",
+      "",
+      "",
+      "128-bit AES key (Windows 11 version 22H2)",
+      "Key Equivalence Test",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Cryptographic operations execute.",
+      "XTS-AES Key_1 Key_2 check in compliance with FIPS 140-3 IG C.I.",
+      "Checks AES- XTS keys before using the algorithm."
+     ],
+     [
+      "AES-XTS Testing Revision 2.0 (A4009) - Encrypt",
+      "",
+      "",
+      "128-bit AES key (Windows Server 2022)",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Cryptographic operations execute.",
+      "Encrypt KAT for AES-XTS",
+      "Run at every module initialization after the module integrity is verified."
+     ],
+     [
+      "AES-XTS Testing Revision 2.0 (A4009) - Decrypt",
+      "",
+      "",
+      "128-bit AES key (Windows Server 2022)",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Cryptographic operations execute.",
+      "Decrypt KAT for AES-XTS",
+      "Run at every module initialization after the module integrity is verified."
+     ],
+     [
+      "AES-XTS Testing Revision 2.0 (A4009) - Key Equivalence Test",
+      "",
+      "",
+      "128-bit AES key (Windows Server 2022)",
+      "Key Equivalence Test",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Cryptographic operations execute.",
+      "XTS-AES Key_1 Key_2 check in compliance with FIPS 140-3 IG C.I.",
+      "Checks AES- XTS keys before using the algorithm."
+     ],
+     [
+      "Counter DRBG (A4008)",
+      "",
+      "",
+      "AES-256 with derivation function and without prediction resistance (Windows 11 version 22H2)",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Cryptographic operations execute.",
+      "Instantiate, generate, and reseed",
+      "Run at every module initialization after the module integrity is verified."
+     ]
+    ],
+    "nRows": 10,
+    "nCols": 13
+   },
+   {
+    "page": 34,
+    "index": 35,
+    "rows": [
+     [
+      "",
+      "Algorithm or",
+      "",
+      "Test Properties",
+      "",
+      "Test",
+      "",
+      "",
+      "Test",
+      "",
+      "Indicator",
+      "Details",
+      "Conditions"
+     ],
+     [
+      "",
+      "Test",
+      "",
+      "",
+      "",
+      "Method",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Counter DRBG (A4009)",
+      "",
+      "",
+      "AES-256 with derivation function and without prediction resistance (Windows Server 2022)",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Cryptographic operations execute.",
+      "Instantiate, generate, and reseed",
+      "Run at every module initialization after the module integrity is verified."
+     ],
+     [
+      "RSA SigVer (FIPS186-4) (A3767)",
+      "",
+      "",
+      "RSA PKCS#1v1.5 with 2048-bit key and SHA2-256 (Windows 11 version 22H2)",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Cryptographic operations execute.",
+      "Signature verification.",
+      "Run at every module initialization after the module integrity is verified."
+     ],
+     [
+      "RSA SigVer (FIPS186-4) (A3768)",
+      "",
+      "",
+      "RSA PKCS#1v1.5 with 2048-bit key and SHA2-256 (Windows Server 2022)",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Cryptographic operations execute.",
+      "Signature verification",
+      "Run at every module initialization after the module integrity is verified."
+     ],
+     [
+      "SHA-1 (A4008)",
+      "",
+      "",
+      "160 bits (Windows 11 version 22H2)",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Cryptographic operations execute",
+      "Secure hash",
+      "Run at every module initialization after the module integrity is verified."
+     ],
+     [
+      "SHA-1 (A4009)",
+      "",
+      "",
+      "160 bits (Windows Server 2022)",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Cryptographic operations execute.",
+      "Secure hash",
+      "Run at every module initialization after the module integrity is verified."
+     ],
+     [
+      "SHA2-256 (A4008)",
+      "",
+      "",
+      "256 bits (Windows 11 version 22H2)",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Cryptographic operations execute.",
+      "Secure hash",
+      "Run at every module initialization after the module integrity is verified."
+     ],
+     [
+      "SHA2-256 (A4009)",
+      "",
+      "",
+      "256 bits (Windows Server 2022)",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Cryptographic operations execute.",
+      "Secure hash",
+      "Run at every module initialization after the module integrity is verified."
+     ],
+     [
+      "SHA2-384 (A4008)",
+      "",
+      "",
+      "384 bits (Windows 11 version 22H2)",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Cryptographic operations execute.",
+      "Secure hash",
+      "Run at every module initialization after the module integrity is verified."
+     ],
+     [
+      "SHA2-384 (A4009)",
+      "",
+      "",
+      "384 bits (Windows Server 2022)",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Cryptographic operations execute.",
+      "Secure hash",
+      "Run at every module initialization after the module integrity is verified."
+     ]
+    ],
+    "nRows": 11,
+    "nCols": 13
+   },
+   {
+    "page": 35,
+    "index": 36,
+    "rows": [
+     [
+      "",
+      "Algorithm or",
+      "",
+      "Test Properties",
+      "",
+      "Test",
+      "",
+      "",
+      "Test",
+      "",
+      "Indicator",
+      "Details",
+      "Conditions"
+     ],
+     [
+      "",
+      "Test",
+      "",
+      "",
+      "",
+      "Method",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "SHA2-512 (A4008)",
+      "",
+      "",
+      "512 bits (Windows 11 version 22H2)",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Cryptographic operations execute.",
+      "Secure hash",
+      "Run at every module initialization after the module integrity is verified."
+     ],
+     [
+      "SHA2-512 (A4009)",
+      "",
+      "",
+      "512 bits (Windows Server 2022)",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Cryptographic operations execute.",
+      "Secure hash",
+      "Run at every module initialization after the module integrity is verified."
+     ],
+     [
+      "[EVM] RSA SigVer (FIPS186-4) (A3767)",
+      "",
+      "",
+      "RSA PKCS#1v1.5 2048-bit key with SHA2-256.",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "The module's integrity verification executes.",
+      "[EVM] Signature verification.",
+      "Run at every module initialization before the module integrity is verified."
+     ],
+     [
+      "[EVM] RSA SigVer (FIPS186-4) (A3768)",
+      "",
+      "",
+      "RSA PKCS#1v1.5 2048-bit key with SHA2-256.",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "The module's integrity verification executes.",
+      "[EVM] Signature verification.",
+      "Run at every module initialization before the module integrity is verified."
+     ],
+     [
+      "[EVM] Intel- based Entropy Source (E216)",
+      "",
+      "",
+      "256-bit entropy input (Windows 11 22H2)",
+      "Fault detection",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "The entropy source is instantiated and a status is returned via the interface.",
+      "[EVM] Start-up and continuous noise source health tests and start-up logic integrity self- test.",
+      "Run at start-up and continuously."
+     ],
+     [
+      "[EVM] Intel- based Entropy Source (E189)",
+      "",
+      "",
+      "256-bit entropy input (Windows Server 2022)",
+      "Fault detection",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "The entropy source is instantiated and a status is returned via the interface.",
+      "[EVM] Start-up and continuous noise source health tests and start-up logic integrity self- test.",
+      "Run at start-up and continuously."
+     ]
+    ],
+    "nRows": 8,
+    "nCols": 13
+   },
+   {
+    "page": 36,
+    "index": 37,
+    "rows": [
+     [
+      "",
+      "Algorithm or Test",
+      "",
+      "",
+      "Test Method",
+      "",
+      "",
+      "Test Type",
+      "",
+      "",
+      "Period",
+      "",
+      "",
+      "Periodic Method",
+      ""
+     ],
+     [
+      "RSA SigVer (FIPS186-4) (A3767)",
+      "",
+      "",
+      "Software Integrity",
+      "",
+      "",
+      "SW/FW Integrity",
+      "",
+      "",
+      "Pre-operational integrity test is run at every module initialization before the CASTs (Windows 11 version 22H2).",
+      "",
+      "",
+      "Manual on-demand (operator initiated by rebooting the computer).",
+      "",
+      ""
+     ],
+     [
+      "RSA SigVer (FIPS186-4) (A3768)",
+      "",
+      "",
+      "Software Integrity",
+      "",
+      "",
+      "SW/FW Integrity",
+      "",
+      "",
+      "Pre-operational integrity test is run at every module initialization before the CASTs (Windows Server 2022).",
+      "",
+      "",
+      "Manual on-demand (operator initiated by rebooting the computer).",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 15
+   },
+   {
+    "page": 36,
+    "index": 38,
+    "rows": [
+     [
+      "",
+      "Algorithm or Test",
+      "",
+      "",
+      "Test Method",
+      "",
+      "",
+      "Test Type",
+      "",
+      "",
+      "Period",
+      "",
+      "",
+      "Periodic Method",
+      ""
+     ],
+     [
+      "AES-CBC (A4008) - Encrypt",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Conditional CASTs are run at every module initialization after the module integrity and the boot policy file integrity is verified (Windows 11 version 22H2).",
+      "",
+      "",
+      "Manual on-demand (operator initiated by rebooting the computer)",
+      "",
+      ""
+     ],
+     [
+      "AES-CBC (A4008) - Decrypt",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Conditional CASTs are run at every module initialization after the module integrity and the boot policy file integrity is verified (Windows 11 version 22H2).",
+      "",
+      "",
+      "Manual on-demand (operator initiated by rebooting the computer)",
+      "",
+      ""
+     ],
+     [
+      "AES-CBC (A4009) - Encrypt",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Conditional CASTs are run at every module initialization after the module integrity and the boot policy file integrity is verified (Windows Server 2022).",
+      "",
+      "",
+      "Manual on-demand (operator initiated by rebooting the computer)",
+      "",
+      ""
+     ],
+     [
+      "AES-CBC (A4009) - Decrypt",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Conditional CASTs are run at every module initialization after the module integrity and the boot policy file integrity is verified (Windows Server 2022).",
+      "",
+      "",
+      "Manual on-demand (operator initiated by rebooting the computer)",
+      "",
+      ""
+     ],
+     [
+      "AES-CCM (A4008) - Encrypt",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Conditional CASTs are run at every module initialization after the module integrity and the boot policy file integrity is verified (Windows 11 version 22H2).",
+      "",
+      "",
+      "Manual on-demand (operator initiated by rebooting the computer)",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 6,
+    "nCols": 15
+   },
+   {
+    "page": 37,
+    "index": 39,
+    "rows": [
+     [
+      "",
+      "Algorithm or Test",
+      "",
+      "",
+      "Test Method",
+      "",
+      "",
+      "Test Type",
+      "",
+      "",
+      "Period",
+      "",
+      "",
+      "Periodic Method",
+      ""
+     ],
+     [
+      "AES-CCM (A4008) - Decrypt",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Conditional CASTs are run at every module initialization after the module integrity and the boot policy file integrity is verified (Windows 11 version 22H2).",
+      "",
+      "",
+      "Manual on-demand (operator initiated by rebooting the computer)",
+      "",
+      ""
+     ],
+     [
+      "AES-CCM (A4009) - Encrypt",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Conditional CASTs are run at every module initialization after the module integrity and the boot policy file integrity is verified (Windows Server 2022).",
+      "",
+      "",
+      "Manual on-demand (operator initiated by rebooting the computer)",
+      "",
+      ""
+     ],
+     [
+      "AES-CCM (A4009) - Decrypt",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Conditional CASTs are run at every module initialization after the module integrity and the boot policy file integrity is verified (Windows Server 2022).",
+      "",
+      "",
+      "Manual on-demand (operator initiated by rebooting the computer)",
+      "",
+      ""
+     ],
+     [
+      "AES-GCM (A4008) - Decrypt",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Conditional CASTs are run at every module initialization after the module integrity and the boot policy file integrity is verified (Windows 11 version 22H2).",
+      "",
+      "",
+      "Manual on-demand (operator initiated by rebooting the computer)",
+      "",
+      ""
+     ],
+     [
+      "AES-GCM (A4009) - Decrypt",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Conditional CASTs are run at every module initialization after the module integrity and the boot policy file integrity is verified (Windows Server 2022).",
+      "",
+      "",
+      "Manual on-demand (operator initiated by rebooting the computer)",
+      "",
+      ""
+     ],
+     [
+      "AES-XTS Testing Revision 2.0 (A4008) - Encrypt",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Conditional CASTs are run at every module initialization after the module integrity and the boot policy file integrity is verified (Windows 11 version 22H2).",
+      "",
+      "",
+      "Manual on-demand (operator initiated by rebooting the computer)",
+      "",
+      ""
+     ],
+     [
+      "AES-XTS Testing Revision 2.0 (A4008) - Decrypt",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Conditional CASTs are run at every module initialization after the module integrity and the boot policy file integrity is verified (Windows 11 version 22H2).",
+      "",
+      "",
+      "Manual on-demand (operator initiated by rebooting the computer)",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 8,
+    "nCols": 15
+   },
+   {
+    "page": 38,
+    "index": 40,
+    "rows": [
+     [
+      "",
+      "Algorithm or Test",
+      "",
+      "",
+      "Test Method",
+      "",
+      "",
+      "Test Type",
+      "",
+      "",
+      "Period",
+      "",
+      "",
+      "Periodic Method",
+      ""
+     ],
+     [
+      "AES-XTS Testing Revision 2.0 (A4008) - Key Equivalence Test",
+      "",
+      "",
+      "Key Equivalence Test",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Conditional CASTs are run at every module initialization after the module integrity and the boot policy file integrity is verified (Windows 11 version 22H2).",
+      "",
+      "",
+      "Manual on-demand (operator initiated by rebooting the computer)",
+      "",
+      ""
+     ],
+     [
+      "AES-XTS Testing Revision 2.0 (A4009) - Encrypt",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Conditional CASTs are run at every module initialization after the module integrity and the boot policy file integrity is verified (Windows Server 2022).",
+      "",
+      "",
+      "Manual on-demand (operator initiated by rebooting the computer)",
+      "",
+      ""
+     ],
+     [
+      "AES-XTS Testing Revision 2.0 (A4009) - Decrypt",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Conditional CASTs are run at every module initialization after the module integrity and the boot policy file integrity is verified (Windows Server 2022).",
+      "",
+      "",
+      "Manual on-demand (operator initiated by rebooting the computer)",
+      "",
+      ""
+     ],
+     [
+      "AES-XTS Testing Revision 2.0 (A4009) - Key Equivalence Test",
+      "",
+      "",
+      "Key Equivalence Test",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Conditional CASTs are run at every module initialization after the module integrity and the boot policy file integrity is verified (Windows Server 2022).",
+      "",
+      "",
+      "Manual on-demand (operator initiated by rebooting the computer)",
+      "",
+      ""
+     ],
+     [
+      "Counter DRBG (A4008)",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Conditional CASTs are run at every module initialization after the module integrity and the boot policy file integrity is verified (Windows 11 version 22H2).",
+      "",
+      "",
+      "Manual on-demand (operator initiated by rebooting the computer)",
+      "",
+      ""
+     ],
+     [
+      "Counter DRBG (A4009)",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Conditional CASTs are run at every module initialization after the module integrity and the boot policy file integrity is verified (Windows Server 2022).",
+      "",
+      "",
+      "Manual on-demand (operator initiated by rebooting the computer)",
+      "",
+      ""
+     ],
+     [
+      "RSA SigVer (FIPS186-4) (A3767)",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Conditional CASTs are run at every module initialization after the module integrity and the boot policy file integrity is verified (Windows 11 version 22H2).",
+      "",
+      "",
+      "Manual on-demand (operator initiated by rebooting the computer)",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 8,
+    "nCols": 15
+   },
+   {
+    "page": 39,
+    "index": 41,
+    "rows": [
+     [
+      "",
+      "Algorithm or Test",
+      "",
+      "",
+      "Test Method",
+      "",
+      "",
+      "Test Type",
+      "",
+      "",
+      "Period",
+      "",
+      "",
+      "Periodic Method",
+      ""
+     ],
+     [
+      "RSA SigVer (FIPS186-4) (A3768)",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Conditional CASTs are run at every module initialization after the module integrity and the boot policy file integrity is verified (Windows Server 2022).",
+      "",
+      "",
+      "Manual on-demand (operator initiated by rebooting the computer)",
+      "",
+      ""
+     ],
+     [
+      "SHA-1 (A4008)",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Conditional CASTs are run at every module initialization after the module integrity and the boot policy file integrity is verified (Windows 11 version 22H2).",
+      "",
+      "",
+      "Manual on-demand (operator initiated by rebooting the computer)",
+      "",
+      ""
+     ],
+     [
+      "SHA-1 (A4009)",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Conditional CASTs are run at every module initialization after the module integrity and the boot policy file integrity is verified (Windows Server 2022).",
+      "",
+      "",
+      "Manual on-demand (operator initiated by rebooting the computer)",
+      "",
+      ""
+     ],
+     [
+      "SHA2-256 (A4008)",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Conditional CASTs are run at every module initialization after the module integrity and the boot policy file integrity is verified (Windows 11 version 22H2).",
+      "",
+      "",
+      "Manual on-demand (operator initiated by rebooting the computer)",
+      "",
+      ""
+     ],
+     [
+      "SHA2-256 (A4009)",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Conditional CASTs are run at every module initialization after the module integrity and the boot policy file integrity is verified (Windows Server 2022).",
+      "",
+      "",
+      "Manual on-demand (operator initiated by rebooting the computer)",
+      "",
+      ""
+     ],
+     [
+      "SHA2-384 (A4008)",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Conditional CASTs are run at every module initialization after the module integrity and the boot policy file integrity is verified (Windows 11 version 22H2).",
+      "",
+      "",
+      "Manual on-demand (operator initiated by rebooting the computer)",
+      "",
+      ""
+     ],
+     [
+      "SHA2-384 (A4009)",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Conditional CASTs are run at every module initialization after the module integrity and the boot policy file integrity is verified (Windows Server 2022)",
+      "",
+      "",
+      "Manual on-demand (operator initiated by rebooting the computer)",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 8,
+    "nCols": 15
+   },
+   {
+    "page": 40,
+    "index": 42,
+    "rows": [
+     [
+      "",
+      "Algorithm or Test",
+      "",
+      "",
+      "Test Method",
+      "",
+      "",
+      "Test Type",
+      "",
+      "",
+      "Period",
+      "",
+      "",
+      "Periodic Method",
+      ""
+     ],
+     [
+      "SHA2-512 (A4008)",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Conditional CASTs are run at every module initialization after the module integrity and the boot policy file integrity is verified (Windows 11 version 22H2).",
+      "",
+      "",
+      "Manual on-demand (operator initiated by rebooting the computer)",
+      "",
+      ""
+     ],
+     [
+      "SHA2-512 (A4009)",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Conditional CASTs are run at every module initialization after the module integrity and the boot policy file integrity is verified (Windows Server 2022).",
+      "",
+      "",
+      "Manual on-demand (operator initiated by rebooting the computer)",
+      "",
+      ""
+     ],
+     [
+      "[EVM] RSA SigVer (FIPS186-4) (A3767)",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Conditional CAST is run before module's integrity verification.",
+      "",
+      "",
+      "Manual on-demand (operator initiated by rebooting the computer)",
+      "",
+      ""
+     ],
+     [
+      "[EVM] RSA SigVer (FIPS186-4) (A3768)",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Conditional CAST is run before module's integrity verification.",
+      "",
+      "",
+      "Manual on-demand (operator initiated by rebooting the computer)",
+      "",
+      ""
+     ],
+     [
+      "[EVM] Intel-based Entropy Source (E216)",
+      "",
+      "",
+      "Fault detection",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Continuously checks the health of entropy output (Windows 11 22H2).",
+      "",
+      "",
+      "Manual on-demand (operator initiated by rebooting the computer).",
+      "",
+      ""
+     ],
+     [
+      "[EVM] Intel-based Entropy Source (E189)",
+      "",
+      "",
+      "Fault detection",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Continuously checks the health of entropy output (Windows Server 2022)..",
+      "",
+      "",
+      "Manual on-demand (operator initiated by rebooting the computer).",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 7,
+    "nCols": 15
+   },
+   {
+    "page": 40,
+    "index": 43,
+    "rows": [
+     [
+      "Name",
+      "Description",
+      "Conditions",
+      "",
+      "Recovery",
+      "",
+      "Indicator"
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "Method",
+      "",
+      ""
+     ],
+     [
+      "Boot Fail",
+      "Boot failure",
+      "1) Error state occurs if the OS Loader integrity test fails; 2) If any of the cryptographic algorithm self-tests fail; 3) If any of the signature verifications fail for the Code Integrity module (CI.DLL), Secure Kernel Code Integrity module (SKCI.DLL), Kernel Mode Cryptographic Primitives Library module (CNG.SYS), or operating system kernel (NTOSKRNL.EXE); 4) If any of the health tests fail for the entropy source thus failing to instantiate the DRBG, or if the DRBG KAT fails.",
+      "Restart the computer",
+      "",
+      "",
+      "Boot failure blue screen error message"
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 7
+   },
+   {
+    "page": 45,
+    "index": 44,
+    "rows": [
+     [
+      "",
+      "Algorithm",
+      "",
+      "",
+      "Protected Against",
+      "",
+      "",
+      "Mitigation",
+      ""
+     ],
+     [
+      "SHA-1",
+      "",
+      "",
+      "Timing Analysis Attack",
+      "",
+      "",
+      "Constant time implementation.",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "Cache Attack",
+      "",
+      "",
+      "Memory access pattern is independent of any confidential data.",
+      "",
+      ""
+     ],
+     [
+      "SHA2",
+      "",
+      "",
+      "Timing Analysis Attack",
+      "",
+      "",
+      "Constant time implementation.",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "Cache Attack",
+      "",
+      "",
+      "Memory access pattern is independent of any confidential data.",
+      "",
+      ""
+     ],
+     [
+      "AES",
+      "",
+      "",
+      "Timing Analysis Attack",
+      "",
+      "",
+      "Constant time implementation.",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "Cache Attack",
+      "",
+      "",
+      "Memory access pattern is independent of any confidential data.",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Protected against cache attacks only when running on a processor that implements AES-NI.",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 8,
+    "nCols": 9
+   }
+  ],
+  "services": [],
+  "portsAndInterfaces": [],
+  "approvedAlgorithmsDetailed": [],
+  "sensitiveSecurityParameters": [],
+  "securityLevels": [],
+  "revisionHistory": [],
+  "figures": [],
+  "tableProfiles": [],
+  "pdfTablesSha256": "328d4acf26046633a257c74c22b401c1d4b22f40126049c2a3d15bd5d4d4907c"
+ },
+ "extraction": {
+  "level": "metadata+text",
+  "tables": false
+ }
+}

@@ -55,7 +55,7 @@ def q_count(label,cpe):
 
 # 1. identify component modules GENERICALLY (full-record scan; one entry per
 #    module x strong CPE-mapped component — so U-Boot/BoringSSL/etc. are picked up).
-from analyze_corpus import parse_date
+from analyze_corpus import REF, parse_date
 from components import extract_components
 mods=[]
 for p in sorted(glob.glob("corpus140_3/records/*.json")):
@@ -86,7 +86,7 @@ def cves_since(label,ym):
     return tot
 for m in mods:
     m["cves_in_component_since_cert"]=cves_since(m["component"],m["validation"])
-    m["months_since_cert"]=(2026-m["validation"][0])*12+(7-m["validation"][1])
+    m["months_since_cert"]=(REF[0]-m["validation"][0])*12+(REF[1]-m["validation"][1])
 mods.sort(key=lambda x:-x["cves_in_component_since_cert"])
 json.dump(mods,open("drift.json","w"),indent=1)
 print("\n=== COMPONENT DRIFT (CVEs disclosed in upstream since module cert) ===",flush=True)

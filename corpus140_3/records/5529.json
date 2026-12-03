@@ -1,0 +1,1391 @@
+{
+ "certNumber": 5529,
+ "schemaVersion": "1.0-metadata",
+ "source": {
+  "certificateUrl": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5529",
+  "securityPolicyUrl": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5529.pdf",
+  "securityPolicyPdfSha256": "ac03cae0da66c42bf6187fc41152b49d2148c6eee9bb218bd1a6f95eb2d9bbd9"
+ },
+ "certificate": {
+  "approvedAlgorithms": [
+   {
+    "name": "AES-GCM",
+    "acvpValidationId": 39617,
+    "acvpCert": "A7007"
+   },
+   {
+    "name": "AES-XPN",
+    "acvpValidationId": 39617,
+    "acvpCert": "A7007"
+   },
+   {
+    "name": "HMAC-SHA2-256",
+    "acvpValidationId": 39853,
+    "acvpCert": "A7243"
+   }
+  ],
+  "moduleName": "Junos\u00ae OS Evolved Juniper Express 5 MACsec Cryptographic Module Version 1.0",
+  "standard": "FIPS 140-3",
+  "status": "Active",
+  "sunsetDate": "9/21/2031",
+  "caveat": "When operated with module Junos\u00ae OS Evolved OpenSSL Cryptographic Module version 3.0 validated to FIPS 140-3 under Cert. #5412 operating in approved mode, and module Junos\u00ae OS Evolved Kernel Cryptographic Module version 2.1 validated to FIPS 140-3 under Cert. #5470, operating in approved mode.",
+  "moduleType": "Software-hybrid",
+  "embodiment": "MultiChipStand",
+  "description": "Junos\u00ae OS Evolved Juniper Express 5 MACsec Cryptographic Module Version 1.0 is composed of the Juniper Express 5 MACsec blocks that are part of the Juniper Networks\u00ae Express 5 processor in hardware, which provides AES GCM and XPN algorithm implementations for encrypting and decrypting MACsec traffic, and a device driver in software, which provides the functionality to comply with FIPS 140-3 requirements i.e. integrity test, self-tests), as well as the API to configure the hardware component.",
+  "overallLevel": 1,
+  "testedConfigurations": [],
+  "vendor": {
+   "name": "HPE Juniper Networking",
+   "addressLines": [
+    "1133 Innovation Way",
+    "Sunnyvale, CA 94089",
+    "USA"
+   ]
+  },
+  "validationHistory": [
+   {
+    "date": "9/22/2026",
+    "type": "Initial",
+    "lab": "atsec information security corporation"
+   }
+  ],
+  "hardwareVersions": [],
+  "firmwareVersions": [],
+  "softwareVersions": [],
+  "allowedAlgorithms": [],
+  "securityLevelExceptions": []
+ },
+ "securityPolicy": {
+  "standard": "FIPS 140-3",
+  "pageCount": 27,
+  "sections": [],
+  "tables": [
+   {
+    "page": 5,
+    "index": 0,
+    "rows": [
+     [
+      "",
+      "Section",
+      "",
+      "",
+      "Title",
+      "",
+      "",
+      "Security Level",
+      ""
+     ],
+     [
+      "1",
+      "",
+      "",
+      "General",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "2",
+      "",
+      "",
+      "Cryptographic module specification",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "3",
+      "",
+      "",
+      "Cryptographic module interfaces",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "4",
+      "",
+      "",
+      "Roles, services, and authentication",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "5",
+      "",
+      "",
+      "Software/Firmware security",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "6",
+      "",
+      "",
+      "Operational environment",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "7",
+      "",
+      "",
+      "Physical security",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "8",
+      "",
+      "",
+      "Non-invasive security",
+      "",
+      "",
+      "N/A",
+      "",
+      ""
+     ],
+     [
+      "9",
+      "",
+      "",
+      "Sensitive security parameter management",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "10",
+      "",
+      "",
+      "Self-tests",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "11",
+      "",
+      "",
+      "Life-cycle assurance",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "12",
+      "",
+      "",
+      "Mitigation of other attacks",
+      "",
+      "",
+      "N/A",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "Overall Level",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 14,
+    "nCols": 9
+   },
+   {
+    "page": 8,
+    "index": 1,
+    "rows": [
+     [
+      "Package or File Name",
+      "",
+      "Software/",
+      "",
+      "Features",
+      "Integrity Test"
+     ],
+     [
+      "",
+      "",
+      "Firmware",
+      "",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "Version",
+      "",
+      "",
+      ""
+     ],
+     [
+      "/usr/lib64/libmacsecx1.so and /usr/lib64/.libmacsecx1.so.hmac on Juniper Networks\u00ae Packet Transport Router Model PTX10002- 36QDD",
+      "1.0",
+      "",
+      "",
+      "N/A",
+      "HMAC- SHA2-256"
+     ]
+    ],
+    "nRows": 4,
+    "nCols": 6
+   },
+   {
+    "page": 8,
+    "index": 2,
+    "rows": [
+     [
+      "",
+      "Model and/or Part Number",
+      "",
+      "",
+      "Hardware Version",
+      "",
+      "",
+      "Firmware Version",
+      "",
+      "",
+      "Processors",
+      "",
+      "",
+      "Features",
+      ""
+     ],
+     [
+      "Juniper Express 5 MACsec block",
+      "",
+      "",
+      "JTAG ID 10622761",
+      "",
+      "",
+      "N/A",
+      "",
+      "",
+      "Juniper Express 5",
+      "",
+      "",
+      "N/A",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 2,
+    "nCols": 15
+   },
+   {
+    "page": 9,
+    "index": 3,
+    "rows": [
+     [
+      "",
+      "Operating",
+      "",
+      "Hardware Platform",
+      "Processors",
+      "PAA/PAI",
+      "",
+      "Hypervisor or",
+      "",
+      "Version(s)"
+     ],
+     [
+      "",
+      "System",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Host OS",
+      "",
+      ""
+     ],
+     [
+      "Junos\u00ae OS Evolved 24.4R2",
+      "",
+      "",
+      "Juniper Networks\u00ae Packet Transport Router Model PTX10002-36QDD",
+      "Intel\u00ae Xeon\u00ae D-1749NT",
+      "Yes",
+      "N/A",
+      "",
+      "",
+      "1.0"
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 10
+   },
+   {
+    "page": 9,
+    "index": 4,
+    "rows": [
+     [
+      "",
+      "Mode",
+      "",
+      "Description",
+      "",
+      "Types of",
+      "",
+      "Status Indicator"
+     ],
+     [
+      "",
+      "Name",
+      "",
+      "",
+      "",
+      "Services",
+      "",
+      ""
+     ],
+     [
+      "Approved mode",
+      "",
+      "",
+      "Automatically entered whenever an approved service is requested",
+      "Approved",
+      "",
+      "",
+      "macsecx1_drv_tx_reg_port_config_rd() and macsecx1_drv_rx_reg_ port_config_rd() API functions return 1 in bit corresponding to the Juniper Express 5 MACsec block for authenticated encryption and decryption services, respectively."
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 8
+   },
+   {
+    "page": 9,
+    "index": 5,
+    "rows": [
+     [
+      "",
+      "Algorithm",
+      "",
+      "",
+      "CAVP Cert",
+      "",
+      "",
+      "Properties",
+      "",
+      "",
+      "Reference",
+      ""
+     ],
+     [
+      "AES-GCM",
+      "",
+      "",
+      "A7007",
+      "",
+      "",
+      "Direction - Decrypt, Encrypt IV Generation - External Key Length - 128, 256 Tag Length - 128 IV Length - IV Length: 96 Payload Length - Payload Length: 128, 256, 120, 248 AAD Length - AAD Length: 128, 256, 120, 0",
+      "",
+      "",
+      "SP 800-38D",
+      "",
+      ""
+     ],
+     [
+      "AES-XPN",
+      "",
+      "",
+      "A7007",
+      "",
+      "",
+      "Direction - Decrypt, Encrypt Key Length - 128, 256 Payload Length - Payload Length: 128, 256, 120, 248 AAD Length - AAD Length: 128, 256, 120, 0",
+      "",
+      "",
+      "SP 800-38D",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 12
+   },
+   {
+    "page": 10,
+    "index": 6,
+    "rows": [
+     [
+      "",
+      "Algorithm",
+      "CAVP Cert",
+      "",
+      "",
+      "Properties",
+      "",
+      "Reference",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "Tag Length - 128 IV Generation - External Salt Generation - External",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "HMAC-SHA2-256",
+      "",
+      "A7243",
+      "",
+      "MAC - MAC: 256 Key Length - Key Length: 112-524288 Increment 8",
+      "",
+      "FIPS 198-1",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 9
+   },
+   {
+    "page": 10,
+    "index": 7,
+    "rows": [
+     [
+      "",
+      "Name",
+      "Type",
+      "",
+      "",
+      "Description",
+      "",
+      "",
+      "Properties",
+      "",
+      "Algorithms",
+      ""
+     ],
+     [
+      "Authenticated symmetric encryption",
+      "",
+      "BC- Auth",
+      "",
+      "Authenticated symmetric encryption (implemented in Juniper Express 5 MACsec blocks)",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "AES-GCM: (A7007) AES-XPN: (A7007)",
+      ""
+     ],
+     [
+      "Authenticated symmetric decryption",
+      "",
+      "BC- Auth",
+      "",
+      "Authenticated symmetric decryption (implemented in Juniper Express 5 MACsec blocks)",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "AES-GCM: (A7007) AES-XPN: (A7007)",
+      ""
+     ],
+     [
+      "Integrity test",
+      "",
+      "MAC",
+      "",
+      "[EVM] Integrity test utilizing cryptographic functionality from bound OpenSSL module",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "HMAC-SHA2- 256: (A7243)",
+      ""
+     ]
+    ],
+    "nRows": 4,
+    "nCols": 12
+   },
+   {
+    "page": 12,
+    "index": 8,
+    "rows": [
+     [
+      "Physical Port",
+      "",
+      "Logical",
+      "",
+      "Data That Passes"
+     ],
+     [
+      "",
+      "",
+      "Interface(s)",
+      "",
+      ""
+     ],
+     [
+      "Network ports",
+      "Data Input",
+      "",
+      "",
+      "Decrypted/encrypted data received from network ports"
+     ],
+     [
+      "Network ports",
+      "Data Output",
+      "",
+      "",
+      "Encrypted/decrypted data sent to network ports"
+     ],
+     [
+      "N/A",
+      "Control Input",
+      "",
+      "",
+      "API function calls"
+     ],
+     [
+      "N/A",
+      "Data Input",
+      "",
+      "",
+      "API input parameters (including keys) via API, status information from Juniper Express 5 MACsec blocks via /dev/pfe[0-3]"
+     ],
+     [
+      "N/A",
+      "Control Output",
+      "",
+      "",
+      "Juniper Express 5 MACsec block configuration parameters"
+     ],
+     [
+      "N/A",
+      "Data Output",
+      "",
+      "",
+      "Keys for use in Juniper Express 5 MACsec blocks"
+     ],
+     [
+      "Juniper Express 5 MACsec block registers",
+      "Control Input",
+      "",
+      "",
+      "Juniper Express 5 MACsec block configuration parameters"
+     ],
+     [
+      "Juniper Express 5 MACsec block registers",
+      "Data Input",
+      "",
+      "",
+      "Keys for use in Juniper Express 5 MACsec blocks"
+     ],
+     [
+      "Juniper Express 5 MACsec block registers",
+      "Status Output",
+      "",
+      "",
+      "Status information regarding the Juniper Express 5 MACsec blocks"
+     ],
+     [
+      "N/A",
+      "Status Output",
+      "",
+      "",
+      "API return codes, API output parameters for status output."
+     ],
+     [
+      "Power supply port for JE5 chip",
+      "Power",
+      "",
+      "",
+      "N/A"
+     ]
+    ],
+    "nRows": 13,
+    "nCols": 5
+   },
+   {
+    "page": 13,
+    "index": 9,
+    "rows": [
+     [
+      "",
+      "Name",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "Operator Type",
+      "Authentication Methods"
+     ],
+     [
+      "Crypto Officer",
+      "",
+      "",
+      "Role",
+      "",
+      "",
+      "Crypto Officer",
+      "",
+      "None"
+     ]
+    ],
+    "nRows": 2,
+    "nCols": 9
+   },
+   {
+    "page": 13,
+    "index": 10,
+    "rows": [
+     [
+      "Name",
+      "Descripti on",
+      "Indicator",
+      "Inputs",
+      "Outputs",
+      "Security",
+      "",
+      "SSP",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Functions",
+      "",
+      "Acces",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "s",
+      ""
+     ],
+     [
+      "Authenticat ed symmetric encryption",
+      "Perform AES encryptio n in Juniper Express 5 MACsec blocks",
+      "macsecx1_drv_tx_reg_port_conf ig_rd() returns 1 in bit corresponding to the Juniper Express 5 MACsec block.",
+      "Plaintext , IV, AES key",
+      "Ciphertext, MAC tag",
+      "Authenticat ed symmetric encryption",
+      "Crypt o Offic er - AES key: W,E",
+      "",
+      ""
+     ],
+     [
+      "Authenticat ed symmetric decryption",
+      "Perform AES decryptio n in Juniper Express 5 MACsec blocks",
+      "macsecx1_drv_rx_reg_ port_config_rd() returns 1 in bit corresponding to the Juniper Express 5 MACsec block.",
+      "Cipherte xt, MAC tag, IV, AES key",
+      "Plaintext or Fail",
+      "Authenticat ed symmetric decryption",
+      "Crypt o Offic er - AES key: W,E",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 5,
+    "nCols": 9
+   },
+   {
+    "page": 14,
+    "index": 11,
+    "rows": [
+     [
+      "Name",
+      "Descripti on",
+      "Indicator",
+      "Inputs",
+      "Outputs",
+      "Security Functions",
+      "",
+      "SSP",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Acces",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "s",
+      ""
+     ],
+     [
+      "Show status",
+      "Return the module status from the MACsec device driver",
+      "None",
+      "None",
+      "Module status",
+      "None",
+      "Crypt o Offic er",
+      "",
+      ""
+     ],
+     [
+      "Self-test",
+      "Perform the CASTs (in Juniper Express 5 MACsec blocks) and the integrity test (on the MACsec device driver)",
+      "None",
+      "None",
+      "Pass/fail",
+      "Authenticat ed symmetric encryption Authenticat ed symmetric decryption Integrity test",
+      "Crypt o Offic er",
+      "",
+      ""
+     ],
+     [
+      "Zeroization",
+      "Zeroize all SSPs in Juniper Express 5 MACsec blocks",
+      "None",
+      "Port group ID",
+      "Pass/fail",
+      "None",
+      "Crypt o Offic er - AES key: Z",
+      "",
+      ""
+     ],
+     [
+      "Show module name and version",
+      "Return module name and version informati on from the MACsec device driver",
+      "None",
+      "None",
+      "Module name/versi on",
+      "None",
+      "Crypt o Offic er",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 7,
+    "nCols": 9
+   },
+   {
+    "page": 19,
+    "index": 12,
+    "rows": [
+     [
+      "",
+      "Storage Area",
+      "",
+      "Description",
+      "",
+      "Persistence",
+      ""
+     ],
+     [
+      "",
+      "Name",
+      "",
+      "",
+      "",
+      "Type",
+      ""
+     ],
+     [
+      "RAM",
+      "",
+      "",
+      "Temporary storage for SSPs used by the module as part of service execution.",
+      "Dynamic",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 7
+   },
+   {
+    "page": 19,
+    "index": 13,
+    "rows": [
+     [
+      "Name",
+      "From",
+      "To",
+      "",
+      "Format",
+      "",
+      "Distribution",
+      "",
+      "",
+      "Entry",
+      "",
+      "",
+      "SFI or",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "Type",
+      "",
+      "Type",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "Algorithm",
+      ""
+     ],
+     [
+      "API input parameters",
+      "Operator calling application (TOEPP)",
+      "Cryptographic module",
+      "Plaintext",
+      "",
+      "",
+      "Manual",
+      "",
+      "Electronic",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 14
+   },
+   {
+    "page": 19,
+    "index": 14,
+    "rows": [
+     [
+      "",
+      "Zeroization",
+      "",
+      "Description",
+      "Rationale",
+      "Rationale",
+      "Operator Initiation"
+     ],
+     [
+      "",
+      "Method",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Wipe and Free memory block allocated",
+      "",
+      "",
+      "Zeroizes the SSPs contained within the cipher handle.",
+      "Memory occupied by SSPs is overwritten with zeroes and then it is released, which renders the SSP values irretrievable. The completion of the zeroization routine",
+      "",
+      "By calling the cipher related zeroization API: macsecx1_drv_port_tx_sa_delete() for AES keys"
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 7
+   },
+   {
+    "page": 20,
+    "index": 15,
+    "rows": [
+     [
+      "",
+      "Zeroization",
+      "",
+      "Description",
+      "Rationale",
+      "Operator Initiation"
+     ],
+     [
+      "",
+      "Method",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "indicates that the zeroization procedure succeeded.",
+      ""
+     ],
+     [
+      "Automatic",
+      "",
+      "",
+      "Automatically zeroized by the module when no longer needed",
+      "Memory occupied by SSPs is overwritten with zeroes, which renders the SSP values irretrievable.",
+      "N/A"
+     ],
+     [
+      "Module Reset",
+      "",
+      "",
+      "De-allocates the volatile memory used to store SSPs",
+      "Volatile memory used by the module is overwritten within nanoseconds when power is removed.",
+      "By unloading and reloading the module"
+     ]
+    ],
+    "nRows": 5,
+    "nCols": 6
+   },
+   {
+    "page": 20,
+    "index": 16,
+    "rows": [
+     [
+      "Name",
+      "Description",
+      "Size - Strength",
+      "",
+      "Type -",
+      "",
+      "",
+      "Generated",
+      "",
+      "",
+      "Established",
+      "",
+      "Used By"
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "Category",
+      "",
+      "",
+      "By",
+      "",
+      "",
+      "By",
+      "",
+      ""
+     ],
+     [
+      "AES key",
+      "AES key",
+      "128, 256 bits - 128, 256 bits",
+      "Symmetric key - CSP",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Authenticated symmetric encryption Authenticated symmetric decryption"
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 13
+   },
+   {
+    "page": 20,
+    "index": 17,
+    "rows": [
+     [
+      "Name",
+      "Input - Output",
+      "Storage",
+      "",
+      "Storage",
+      "",
+      "Zeroization",
+      "",
+      "Related",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "Duration",
+      "",
+      "",
+      "",
+      "SSPs",
+      ""
+     ],
+     [
+      "AES key",
+      "API input parameters",
+      "RAM:Plaintext",
+      "",
+      "",
+      "",
+      "Wipe and Free memory block allocated Module Reset",
+      "",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 10
+   },
+   {
+    "page": 21,
+    "index": 18,
+    "rows": [
+     [
+      "",
+      "Algorithm or",
+      "",
+      "Test Properties",
+      "Test Method",
+      "Test Type",
+      "Indicator",
+      "Details"
+     ],
+     [
+      "",
+      "Test",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "HMAC-SHA2- 256",
+      "",
+      "",
+      "HMAC-SHA2- 256",
+      "MAC tag verification",
+      "SW/FW Integrity",
+      "Module becomes operational",
+      "[EVM]"
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 8
+   },
+   {
+    "page": 21,
+    "index": 19,
+    "rows": [
+     [
+      "",
+      "Algorithm or",
+      "",
+      "",
+      "Test",
+      "",
+      "",
+      "Test",
+      "",
+      "",
+      "Test",
+      "",
+      "Indicator",
+      "Details",
+      "Conditions"
+     ],
+     [
+      "",
+      "Test",
+      "",
+      "",
+      "Properties",
+      "",
+      "",
+      "Method",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "AES-GCM (A7007) - Encryption",
+      "",
+      "",
+      "128, 256-bit keys, encrypt",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Module becomes operational",
+      "Authenticated symmetric encryption",
+      "Test runs at power-on before integrity test"
+     ],
+     [
+      "AES-GCM (A7007) - Decryption",
+      "",
+      "",
+      "128-256-bit keys, decrypt",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Module becomes operational",
+      "Authenticated symmetric decryption",
+      "Test runs at power-on before integrity test"
+     ],
+     [
+      "HMAC-SHA2- 256 (A7243)",
+      "",
+      "",
+      "SHA2-256",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Module becomes operational",
+      "[EVM] MAC computation",
+      "Test runs at power-on before integrity test"
+     ]
+    ],
+    "nRows": 5,
+    "nCols": 15
+   },
+   {
+    "page": 22,
+    "index": 20,
+    "rows": [
+     [
+      "",
+      "Algorithm or Test",
+      "",
+      "",
+      "Test Method",
+      "",
+      "",
+      "Test Type",
+      "",
+      "",
+      "Period",
+      "",
+      "",
+      "Periodic Method",
+      ""
+     ],
+     [
+      "HMAC-SHA2-256",
+      "",
+      "",
+      "MAC tag verification",
+      "",
+      "",
+      "SW/FW Integrity",
+      "",
+      "",
+      "On Demand",
+      "",
+      "",
+      "Manually",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 2,
+    "nCols": 15
+   },
+   {
+    "page": 22,
+    "index": 21,
+    "rows": [
+     [
+      "",
+      "Algorithm or Test",
+      "",
+      "",
+      "Test Method",
+      "",
+      "",
+      "Test Type",
+      "",
+      "",
+      "Period",
+      "",
+      "",
+      "Periodic Method",
+      ""
+     ],
+     [
+      "AES-GCM (A7007) - Encryption",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "On Demand",
+      "",
+      "",
+      "Manually",
+      "",
+      ""
+     ],
+     [
+      "AES-GCM (A7007) - Decryption",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "On Demand",
+      "",
+      "",
+      "Manually",
+      "",
+      ""
+     ],
+     [
+      "HMAC-SHA2-256 (A7243)",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "On Demand",
+      "",
+      "",
+      "Manually",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 4,
+    "nCols": 15
+   },
+   {
+    "page": 22,
+    "index": 22,
+    "rows": [
+     [
+      "Name",
+      "Description",
+      "Conditions",
+      "",
+      "Recovery",
+      "",
+      "Indicator"
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "Method",
+      "",
+      ""
+     ],
+     [
+      "Error",
+      "General- purpose error state",
+      "Failure of CAST Failure of integrity tests",
+      "Power cycle",
+      "",
+      "",
+      "macsecx1_drv_fips_kat_ok() returns false (CAST failure), macsecx1_drv_integrity_chk_ok() returns false (integrity test failure)"
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 7
+   }
+  ],
+  "services": [],
+  "portsAndInterfaces": [],
+  "approvedAlgorithmsDetailed": [],
+  "sensitiveSecurityParameters": [],
+  "securityLevels": [],
+  "revisionHistory": [],
+  "figures": [],
+  "tableProfiles": [],
+  "pdfTablesSha256": "ac03cae0da66c42bf6187fc41152b49d2148c6eee9bb218bd1a6f95eb2d9bbd9"
+ },
+ "extraction": {
+  "level": "metadata+text",
+  "tables": false
+ }
+}

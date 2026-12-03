@@ -62,7 +62,7 @@ def parse_date(s):
     if m and ok(int(m.group(2))): return (int(m.group(2)), 6)
     return None
 
-REF = (2026, 7)   # analysis reference date (fixed for reproducibility)
+REF = (2026, 12)   # analysis reference date (fixed for reproducibility)
 
 def months_between(a, b):
     if not a or not b: return None
@@ -124,7 +124,7 @@ def pqc_breakdown(cert, sp):
     names = _algo_names(cert, sp); blob = " ".join(names).lower()
     kinds = [label for label, rx in _PQC_KINDS if re.search(rx, blob)]
     specific = sorted({m.upper() for n in names
-                       for m in re.findall(r"ml-kem-\d+|ml-dsa-\d+|slh-dsa[\w-]*|lms|xmss|hss|kyber|dilithium", n, re.I)})
+                       for m in re.findall(r"ml-kem(?:-\d+)?|ml-dsa(?:-\d+)?|slh-dsa[\w-]*|lms|xmss|hss|kyber|dilithium", n, re.I)})
     return kinds, specific
 
 def revision_dates(sp):
@@ -183,7 +183,7 @@ def classify_device(cert, sp):
     blob = name + " | " + vendor
     def has(*ws): return any(w in blob for w in ws)
     if has("hsm", "hardware security module", "luna", "nshield", "payshield", "cloudhsm",
-           "key management module", "keyper", "vectera"):
+           "key management module", "keyper", "vectera", "qasm cryptographic module"):
         return "HSM"
     if has("secure element", "smartmx", "javacard", "java card", "applet", "smart card",
            "se050", "se05", "p71", " tpm", "trusted platform", "secure enclave", "nxp") \
@@ -583,7 +583,7 @@ def summarize(rows):
     # corpus coverage / confidence block
     certs = [r["cert"] for r in rows if isinstance(r["cert"], int)]
     out["coverage"] = {
-        "reference_date": "2026-07",
+        "reference_date": f"{REF[0]}-{REF[1]:02d}",
         "sweep_range": f"cert #{min(certs)}–#{max(certs)} (near-census of FIPS 140-3 in this window)" if certs else "n/a",
         "fips_140_3_modules": len(rows),
         "cert_number_span": f"#{min(certs)}–#{max(certs)}" if certs else "n/a",
