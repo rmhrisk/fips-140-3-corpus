@@ -1,0 +1,2563 @@
+{
+ "certNumber": 5550,
+ "schemaVersion": "1.0-metadata",
+ "source": {
+  "certificateUrl": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5550",
+  "securityPolicyUrl": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5550.pdf",
+  "securityPolicyPdfSha256": "9aa6ad19f732ef9d84d76545a27130a52d157c173771d13a9c32a0a5064e8985"
+ },
+ "certificate": {
+  "approvedAlgorithms": [
+   {
+    "name": "AES-CMAC",
+    "acvpValidationId": 40071,
+    "acvpCert": "A7461"
+   },
+   {
+    "name": "AES-ECB",
+    "acvpValidationId": 35542,
+    "acvpCert": "A2932"
+   },
+   {
+    "name": "AES-ECB",
+    "acvpValidationId": 40071,
+    "acvpCert": "A7461"
+   },
+   {
+    "name": "Conditioning Component Block Cipher Derivation Function SP800-90B",
+    "acvpValidationId": 35542,
+    "acvpCert": "A2932"
+   },
+   {
+    "name": "Counter DRBG",
+    "acvpValidationId": 35332,
+    "acvpCert": "A2721"
+   },
+   {
+    "name": "Counter DRBG",
+    "acvpValidationId": 40071,
+    "acvpCert": "A7461"
+   },
+   {
+    "name": "KDF SP800-108",
+    "acvpValidationId": 40071,
+    "acvpCert": "A7461"
+   },
+   {
+    "name": "SHA2-256",
+    "acvpValidationId": 40071,
+    "acvpCert": "A7461"
+   }
+  ],
+  "moduleName": "Integrated Compute Complex (ICC)",
+  "standard": "FIPS 140-3",
+  "status": "Active",
+  "sunsetDate": "10/9/2031",
+  "caveat": "When operated in approved mode with module B227 True Random Number Generator (TRNG) Cryptographic Module validated to FIPS 140-3 under Cert. #5539 operating in approved mode. The module generates SSPs (e.g., keys) whose strengths are modified by available entropy. No assurance of minimum security of SSPs (e.g., keys, bit strings) that are externally loaded, or of SSPs established with externally loaded SSPs.",
+  "moduleType": "Firmware",
+  "embodiment": "SingleChip",
+  "description": "The Integrated Compute Complex (ICC) provides cryptography to subsystems within the Google IN762 SoC.",
+  "overallLevel": 1,
+  "testedConfigurations": [],
+  "vendor": {
+   "name": "Google, LLC",
+   "addressLines": [
+    "1600 Amphitheatre Parkway",
+    "Mountain View, CA 94043",
+    "USA"
+   ]
+  },
+  "validationHistory": [
+   {
+    "date": "10/10/2026",
+    "type": "Initial",
+    "lab": "Acumen Security"
+   }
+  ],
+  "hardwareVersions": [],
+  "firmwareVersions": [],
+  "softwareVersions": [],
+  "allowedAlgorithms": [],
+  "securityLevelExceptions": []
+ },
+ "securityPolicy": {
+  "standard": "FIPS 140-3",
+  "pageCount": 33,
+  "sections": [],
+  "tables": [
+   {
+    "page": 5,
+    "index": 0,
+    "rows": [
+     [
+      "",
+      "Section",
+      "",
+      "",
+      "Title",
+      "",
+      "",
+      "Security Level",
+      ""
+     ],
+     [
+      "1",
+      "",
+      "",
+      "General",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "2",
+      "",
+      "",
+      "Cryptographic module specification",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "3",
+      "",
+      "",
+      "Cryptographic module interfaces",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "4",
+      "",
+      "",
+      "Roles, services, and authentication",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "5",
+      "",
+      "",
+      "Software/Firmware security",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "6",
+      "",
+      "",
+      "Operational environment",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "7",
+      "",
+      "",
+      "Physical security",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "8",
+      "",
+      "",
+      "Non-invasive security",
+      "",
+      "",
+      "N/A",
+      "",
+      ""
+     ],
+     [
+      "9",
+      "",
+      "",
+      "Sensitive security parameter management",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "10",
+      "",
+      "",
+      "Self-tests",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "11",
+      "",
+      "",
+      "Life-cycle assurance",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 12,
+    "nCols": 9
+   },
+   {
+    "page": 6,
+    "index": 1,
+    "rows": [
+     [
+      "",
+      "Section",
+      "",
+      "",
+      "Title",
+      "",
+      "",
+      "Security Level",
+      ""
+     ],
+     [
+      "12",
+      "",
+      "",
+      "Mitigation of other attacks",
+      "",
+      "",
+      "N/A",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "Overall Level",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 9
+   },
+   {
+    "page": 8,
+    "index": 2,
+    "rows": [
+     [
+      "",
+      "Package or File",
+      "",
+      "",
+      "Software/ Firmware",
+      "",
+      "Features",
+      "Integrity Test"
+     ],
+     [
+      "",
+      "Name",
+      "",
+      "",
+      "Version",
+      "",
+      "",
+      ""
+     ],
+     [
+      "ICC Secure Firmware",
+      "",
+      "",
+      "2.10.0",
+      "",
+      "",
+      "N/A",
+      "AES-CMAC Verification"
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 8
+   },
+   {
+    "page": 8,
+    "index": 3,
+    "rows": [
+     [
+      "",
+      "Operating",
+      "",
+      "",
+      "Hardware",
+      "",
+      "Processors",
+      "PAA/PAI",
+      "",
+      "Hypervisor",
+      "",
+      "Version(s)"
+     ],
+     [
+      "",
+      "System",
+      "",
+      "",
+      "Platform",
+      "",
+      "",
+      "",
+      "",
+      "or Host OS",
+      "",
+      ""
+     ],
+     [
+      "N/A",
+      "",
+      "",
+      "IN762 SoC B1, C1",
+      "",
+      "",
+      "ARM Cortex-A53 (ARMv8)",
+      "No",
+      "N/A",
+      "",
+      "",
+      "2.10.0"
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 12
+   },
+   {
+    "page": 8,
+    "index": 4,
+    "rows": [
+     [
+      "",
+      "Mode",
+      "",
+      "Description",
+      "Type",
+      "Status Indicator"
+     ],
+     [
+      "",
+      "Name",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Approved Mode",
+      "",
+      "",
+      "No configuration of the module or installation steps are required from the operator; When the module is powered on its self-tests are executed without any operator intervention; The module enters the Approved mode of operation automatically if the self-tests at boot complete successfully",
+      "Approved",
+      "\"Notice: GSP: crypto self-test passed\" and \"Notice: PSP: activating\" logs"
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 6
+   },
+   {
+    "page": 9,
+    "index": 5,
+    "rows": [
+     [
+      "Algorithm",
+      "",
+      "CAVP",
+      "",
+      "Properties",
+      "Reference"
+     ],
+     [
+      "",
+      "",
+      "Cert",
+      "",
+      "",
+      ""
+     ],
+     [
+      "AES-CMAC",
+      "A7461",
+      "",
+      "",
+      "Direction - Generation Key Length - 128, 192, 256 MAC Length - MAC Length: 128 Message Length - Message Length: 8-1024 Increment 8",
+      "SP 800-38B"
+     ],
+     [
+      "AES-ECB",
+      "A2932",
+      "",
+      "",
+      "Direction - Encrypt Key Length - 128, 256",
+      "SP 800-38A"
+     ],
+     [
+      "AES-ECB",
+      "A7461",
+      "",
+      "",
+      "Direction - Encrypt Key Length - 128, 192, 256",
+      "SP 800-38A"
+     ],
+     [
+      "Counter DRBG",
+      "A7461",
+      "",
+      "",
+      "Prediction Resistance - No Supports Reseed - No Mode - AES-256 Derivation Function Enabled - No Additional Input - Additional Input: 0-256 Increment 8 Entropy Input - Entropy Input: 384 Nonce - Nonce: 0 Personalization String Length - Personalization String Length: 0-256 Increment 8 Returned Bits - 512",
+      "SP 800-90A Rev. 1"
+     ],
+     [
+      "KDF SP800- 108",
+      "A7461",
+      "",
+      "",
+      "KDF Mode - Counter MAC Mode - CMAC-AES256 Supported Lengths - Supported Lengths: 128, 256 Fixed Data Order - Before Fixed Data Counter Length - 32 Supports Empty IV - No Custom Key In Length - 0",
+      "SP 800-108 Rev. 1"
+     ],
+     [
+      "SHA2-256",
+      "A7461",
+      "",
+      "",
+      "Message Length - Message Length: 0-16384 Increment 8",
+      "FIPS 180-4"
+     ]
+    ],
+    "nRows": 8,
+    "nCols": 6
+   },
+   {
+    "page": 10,
+    "index": 6,
+    "rows": [
+     [
+      "Algorithm",
+      "",
+      "CAVP",
+      "",
+      "Properties",
+      "Reference"
+     ],
+     [
+      "",
+      "",
+      "Cert",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Conditioning Component Block Cipher Derivation Function SP800-90B",
+      "A2932",
+      "",
+      "",
+      "Key Length - 128 Payload Length - Payload Length: 512",
+      "SP 800-90B"
+     ],
+     [
+      "Counter DRBG",
+      "A2721",
+      "",
+      "",
+      "Prediction Resistance - No, Yes Supports Reseed - Yes Mode - AES-128, AES-256 Derivation Function Enabled - No Additional Input - Additional Input: 0-256 Increment 8, Additional Input: 0-384 Increment 8 Entropy Input - Entropy Input: 256, Entropy Input: 384 Nonce - Nonce: 0 Personalization String Length - Personalization String Length: 0-256 Increment 8, Personalization String Length: 0-384 Increment 8 Returned Bits - 128, 512",
+      "SP 800-90A Rev. 1"
+     ]
+    ],
+    "nRows": 4,
+    "nCols": 6
+   },
+   {
+    "page": 10,
+    "index": 7,
+    "rows": [
+     [
+      "",
+      "Name",
+      "",
+      "",
+      "Properties",
+      "",
+      "",
+      "Implementation",
+      "",
+      "",
+      "Reference",
+      ""
+     ],
+     [
+      "CKG - Section 4",
+      "",
+      "",
+      "Key Type:Symmetric",
+      "",
+      "",
+      "N/A",
+      "",
+      "",
+      "NIST SP 800-133r2 Section 4 option 1 Using the Output of a Random Bit Generator; NIST SP 800-133r2 Section 6.1 The \"Direct Generation\" of Symmetric Keys; NIST SP 800-133r2 Section 6.2.2 Symmetric Keys Derived from a Pre-existing Key",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 2,
+    "nCols": 12
+   },
+   {
+    "page": 11,
+    "index": 8,
+    "rows": [
+     [
+      "",
+      "Name",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "Description",
+      "",
+      "",
+      "Properties",
+      "",
+      "",
+      "Algorithms",
+      ""
+     ],
+     [
+      "FW Integrity Check",
+      "",
+      "",
+      "BC-Auth",
+      "",
+      "",
+      "Used for the firmware integrity test",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "AES-CMAC: (A7461) Direction: Generation Key Length : 128, 192, 256 MAC Length: 128 Message Length: 8-1024 Increment 8",
+      "",
+      ""
+     ],
+     [
+      "Encryption",
+      "",
+      "",
+      "BC-UnAuth",
+      "",
+      "",
+      "Used to encrypt SADB and PSP traffic",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "AES-ECB: (A7461) Direction : Encrypt Key Length: 128, 192, 256",
+      "",
+      ""
+     ],
+     [
+      "Hashing",
+      "",
+      "",
+      "SHA",
+      "",
+      "",
+      "Message digest generation",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "SHA2-256: (A7461) Message Length: 0-16384 Increment 8",
+      "",
+      ""
+     ],
+     [
+      "Random Number Generation",
+      "",
+      "",
+      "CKG DRBG",
+      "",
+      "",
+      "Generation of random bits and SSP generation",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Counter DRBG: (A7461) Prediction Resistance: No Mode: AES-256 Derivation Function Enabled: No Additional Input: 0-256 Increment 8 Entropy Input: 384 Nonce: 0 Personalization String Length: 0- 256 Increment 8 Returned Bits:",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 5,
+    "nCols": 15
+   },
+   {
+    "page": 12,
+    "index": 9,
+    "rows": [
+     [
+      "",
+      "Name",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "Description",
+      "",
+      "",
+      "Properties",
+      "",
+      "",
+      "Algorithms",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "512 CKG - Section 4: () Key Type: Symmetric",
+      "",
+      ""
+     ],
+     [
+      "Key Derivation",
+      "",
+      "",
+      "CKG KBKDF",
+      "",
+      "",
+      "Used to derive per-SPI PSP Session keys",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "KDF SP800- 108: (A7461) KDF Mode: Counter MAC Mode: CMAC-AES256 Supported Lengths: 128, 256 Fixed Data Order: Before Fixed Data Counter Length: 32 Custom Key In Length: 0 AES-CMAC: (A7461) Direction: Generation Key Length: 128, 192, 256 MAC Length: 128 Message Length: 8-1024 Increment 8 CKG - Section 4: () Key Type: Symmetric",
+      "",
+      ""
+     ],
+     [
+      "Entropy Source",
+      "",
+      "",
+      "DRBG ENT-ESV",
+      "",
+      "",
+      "[EVM] Random bits provided as entropy input from the bound B227 module",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Counter DRBG: (A2721) Prediction Resistance: Yes, No Supports Reseed: Yes Mode: AES-128, AES-256 Derivation Function",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 4,
+    "nCols": 15
+   },
+   {
+    "page": 13,
+    "index": 10,
+    "rows": [
+     [
+      "",
+      "Name",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "Description",
+      "",
+      "",
+      "Properties",
+      "",
+      "",
+      "Algorithms",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Enabled : No Additional Input: 0-256 Increment 8 (AES-128), 0- 384 Increment 8 (AES-256) Entropy Input: 256 (AES-128), 384 (AES-256) Nonce: 0 Personalization String Length: 0- 256 Increment 8 (AES-128), 0- 384 Increment 8 (AES-256) Returned Bits: 128 (AES-128), 512 (AES-256) Conditioning Component Block Cipher Derivation Function SP800- 90B: (A2932) Key Length: 128 bits Payload Length: 512 bits AES-ECB: (A2932) Direction: 128 Payload Length: 128, 256",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 2,
+    "nCols": 15
+   },
+   {
+    "page": 14,
+    "index": 11,
+    "rows": [
+     [
+      "",
+      "Cert",
+      "",
+      "",
+      "Vendor Name"
+     ],
+     [
+      "",
+      "Number",
+      "",
+      "",
+      ""
+     ],
+     [
+      "E137",
+      "",
+      "",
+      "Google, LLC",
+      ""
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 5
+   },
+   {
+    "page": 14,
+    "index": 12,
+    "rows": [
+     [
+      "Name",
+      "Type",
+      "Type",
+      "",
+      "Operational",
+      "",
+      "",
+      "Sample",
+      "",
+      "",
+      "Entropy per",
+      "",
+      "",
+      "Conditioning",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "Environment",
+      "",
+      "",
+      "Size",
+      "",
+      "",
+      "Sample",
+      "",
+      "",
+      "Component",
+      ""
+     ],
+     [
+      "TRNG Entropy Source",
+      "Physical",
+      "",
+      "IN762 SoC B1, IN762 SoC C1",
+      "",
+      "",
+      "128 bits",
+      "",
+      "",
+      "128 bits (full entropy)",
+      "",
+      "",
+      "BlockCipher_DF (A2932)",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 15
+   },
+   {
+    "page": 15,
+    "index": 13,
+    "rows": [
+     [
+      "",
+      "Physical",
+      "",
+      "",
+      "Logical",
+      "",
+      "Data That Passes"
+     ],
+     [
+      "",
+      "Port",
+      "",
+      "",
+      "Interface(s)",
+      "",
+      ""
+     ],
+     [
+      "N/A",
+      "",
+      "",
+      "Data Input",
+      "",
+      "",
+      "Secure EL1 command parameters; Fast Secure Monitor API parameters ; Google service request API parameters"
+     ],
+     [
+      "N/A",
+      "",
+      "",
+      "Data Output",
+      "",
+      "",
+      "Secure EL1 return data ; Fast Secure Monitor API return data; Google service request API return data"
+     ],
+     [
+      "N/A",
+      "",
+      "",
+      "Control Input",
+      "",
+      "",
+      "Secure EL1 commands; Fast Secure Monitor API commands; Google service request API commands, reset signal"
+     ],
+     [
+      "N/A",
+      "",
+      "",
+      "Status Output",
+      "",
+      "",
+      "Secure EL1 command response codes; Fast Secure Monitor API response codes; Google service request API response codes"
+     ],
+     [
+      "N/A",
+      "",
+      "",
+      "Power",
+      "",
+      "",
+      "Provides power to the module"
+     ]
+    ],
+    "nRows": 7,
+    "nCols": 7
+   },
+   {
+    "page": 15,
+    "index": 14,
+    "rows": [
+     [
+      "",
+      "Name",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "Operator Type",
+      "",
+      "",
+      "Authentication Methods",
+      ""
+     ],
+     [
+      "CO",
+      "",
+      "",
+      "Role",
+      "",
+      "",
+      "Crypto Officer",
+      "",
+      "",
+      "None",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 2,
+    "nCols": 12
+   },
+   {
+    "page": 16,
+    "index": 15,
+    "rows": [
+     [
+      "Name",
+      "Descripti on",
+      "Indicato r",
+      "Inputs",
+      "Outputs",
+      "",
+      "Security",
+      "",
+      "SSP Access"
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Functio",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "ns",
+      "",
+      ""
+     ],
+     [
+      "Initialize",
+      "Module and PSP functions including generate PSP Master Key",
+      "Approve d mode indicator (\"Notice: GSP: crypto self-test passed\" and \"Notice: PSP: activatin g\" logs) combine d with successf ul completi on of the service",
+      "N/A",
+      "Status (success/fail ure of self- tests)",
+      "Key Derivatio n",
+      "",
+      "",
+      "CO - Master PSP Keys: W"
+     ],
+     [
+      "Perform self-tests",
+      "Executed automatic ally when powered on",
+      "Approve d mode indicator (\"Notice: GSP: crypto self-test passed\" and \"Notice: PSP: activatin g\" logs) combine d with successf ul completi on of the service",
+      "Reset",
+      "Status (success/fail ure of self- tests)",
+      "None",
+      "",
+      "",
+      "CO"
+     ],
+     [
+      "Show status",
+      "Status retrieved from the module",
+      "Approve d mode indicator (\"Notice: GSP:",
+      "N/A",
+      "Status (Approved mode indicator/err or indicator)",
+      "None",
+      "",
+      "",
+      "CO"
+     ]
+    ],
+    "nRows": 6,
+    "nCols": 9
+   },
+   {
+    "page": 17,
+    "index": 16,
+    "rows": [
+     [
+      "Name",
+      "Descripti on",
+      "Indicato r",
+      "Inputs",
+      "Outputs",
+      "",
+      "Security",
+      "",
+      "SSP Access"
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Functio",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "ns",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "crypto self-test passed\" and \"Notice: PSP: activatin g\" logs) combine d with successf ul completi on of the service",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Zeroizatio n",
+      "A module reset zeroises all SSPs",
+      "Approve d mode indicator (\"Notice: GSP: crypto self-test passed\" and \"Notice: PSP: activatin g\" logs) combine d with successf ul completi on of the service",
+      "Reset",
+      "N/A",
+      "None",
+      "",
+      "",
+      "CO - ICC Entropy Input String: Z - ICC DRBG Seed: Z - ICC DRBG V : Z - ICC DRBG Key: Z - Master PSP Keys: Z - Security Associati on Databas e (SADB) Protectio n keys: Z - PSP Session Keys: Z"
+     ]
+    ],
+    "nRows": 5,
+    "nCols": 9
+   },
+   {
+    "page": 18,
+    "index": 17,
+    "rows": [
+     [
+      "Name",
+      "Descripti on",
+      "Indicato r",
+      "Inputs",
+      "Outputs",
+      "",
+      "Security",
+      "",
+      "SSP Access"
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Functio",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "ns",
+      "",
+      ""
+     ],
+     [
+      "CPU state managem ent",
+      "CPU managem ent instruction (start CPU)",
+      "Approve d mode indicator (\"Notice: GSP: crypto self-test passed\" and \"Notice: PSP: activatin g\" logs) combine d with successf ul completi on of the service",
+      "start CPU",
+      "CPU state",
+      "None",
+      "",
+      "",
+      "CO"
+     ],
+     [
+      "Get informatio n (Show Version / Show module's versioning informatio n)",
+      "Print buffer, command buffer",
+      "Approve d mode indicator (\"Notice: GSP: crypto self-test passed\" and \"Notice: PSP: activatin g\" logs) combine d with successf ul completi on of the service",
+      "Get command",
+      "Module's firmware version (2.10.0), module identifier (\"imc\")",
+      "None",
+      "",
+      "",
+      "CO"
+     ],
+     [
+      "Print buffer managem ent",
+      "Start, stop functions",
+      "Approve d mode indicator (\"Notice: GSP:",
+      "Start/stop functions/comma nds",
+      "N/A",
+      "None",
+      "",
+      "",
+      "CO"
+     ]
+    ],
+    "nRows": 6,
+    "nCols": 9
+   },
+   {
+    "page": 19,
+    "index": 18,
+    "rows": [
+     [
+      "Name",
+      "Descripti on",
+      "Indicato r",
+      "Inputs",
+      "Outputs",
+      "",
+      "Security",
+      "",
+      "SSP Access"
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Functio",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "ns",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "crypto self-test passed\" and \"Notice: PSP: activatin g\" logs) combine d with successf ul completi on of the service",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Submit request data",
+      "Input of request data",
+      "Approve d mode indicator (\"Notice: GSP: crypto self-test passed\" and \"Notice: PSP: activatin g\" logs) combine d with successf ul completi on of the service",
+      "Request data",
+      "N/A",
+      "None",
+      "",
+      "",
+      "CO"
+     ],
+     [
+      "Retrieve response data",
+      "Retrieval of response data",
+      "Approve d mode indicator (\"Notice: GSP: crypto self-test passed\" and \"Notice:",
+      "N/A",
+      "Response data",
+      "None",
+      "",
+      "",
+      "CO"
+     ]
+    ],
+    "nRows": 6,
+    "nCols": 9
+   },
+   {
+    "page": 20,
+    "index": 19,
+    "rows": [
+     [
+      "Name",
+      "Descripti on",
+      "Indicato r",
+      "Inputs",
+      "Outputs",
+      "",
+      "Security",
+      "",
+      "SSP Access"
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Functio",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "ns",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "PSP: activatin g\" logs) combine d with successf ul completi on of the service",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Generate New PSP Master Key",
+      "To generate a new PSP Master Key (Post- initializatio n) a.k.a. \"Rotate key generation \"",
+      "Approve d mode indicator (\"Notice: GSP: crypto self-test passed\" and \"Notice: PSP: activatin g\" logs) combine d with successf ul completi on of the service",
+      "Key rotation/new key generation request via module API",
+      "Newly generated key",
+      "Random Number Generati on",
+      "",
+      "",
+      "CO - Master PSP Keys: W - ICC Entropy Input String: W,E - ICC DRBG Seed: G,E - ICC DRBG V : G,E - ICC DRBG Key: G,E"
+     ],
+     [
+      "Derive PSP Keys",
+      "To derive PSP Session Keys",
+      "Approve d mode indicator (\"Notice: GSP: crypto self-test passed\" and \"Notice: PSP: activatin g\" logs) combine d with",
+      "Master PSP Key",
+      "PSP Session Key",
+      "Key Derivatio n",
+      "",
+      "",
+      "CO - PSP Session Keys: G - Master PSP Keys: G,E"
+     ]
+    ],
+    "nRows": 6,
+    "nCols": 9
+   },
+   {
+    "page": 21,
+    "index": 20,
+    "rows": [
+     [
+      "Name",
+      "Descripti on",
+      "Indicato r",
+      "Inputs",
+      "Outputs",
+      "",
+      "Security",
+      "",
+      "SSP Access"
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Functio",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "ns",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "successf ul completi on of the service",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Generate DRBG output",
+      "Random bit generation",
+      "Approve d mode indicator (\"Notice: GSP: crypto self-test passed\" and \"Notice: PSP: activatin g\" logs) combine d with successf ul completi on of the service",
+      "Request for random bits",
+      "Random bits generated",
+      "Random Number Generati on Entropy Source",
+      "",
+      "",
+      "CO - ICC Entropy Input String: G,E - ICC DRBG Seed: G,E - ICC DRBG V : G,E - ICC DRBG Key: R,E"
+     ],
+     [
+      "Perform Firmware Load Test (LCE)",
+      "Firmware load/integr ity test performed by the ICC module for the LCE module",
+      "Approve d mode indicator (\"Notice: GSP: crypto self-test passed\" and \"Notice: PSP: activatin g\" logs) combine d with successf ul completi on of the service",
+      "N/A",
+      "Status (success/fail ure of the self-test)",
+      "FW Integrity Check",
+      "",
+      "",
+      "CO"
+     ]
+    ],
+    "nRows": 6,
+    "nCols": 9
+   },
+   {
+    "page": 22,
+    "index": 21,
+    "rows": [
+     [
+      "Name",
+      "Descripti on",
+      "Indicato r",
+      "Inputs",
+      "Outputs",
+      "",
+      "Security",
+      "",
+      "SSP Access"
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Functio",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "ns",
+      "",
+      ""
+     ],
+     [
+      "Encryption",
+      "Used to encrypt SADB and PSP traffic",
+      "Approve d mode indicator (\"Notice: GSP: crypto self-test passed\" and \"Notice: PSP: activatin g\" logs) combine d with successf ul completi on of the service",
+      "Plaintext",
+      "Ciphertext",
+      "Encrypti on",
+      "",
+      "",
+      "CO - Security Associati on Databas e (SADB) Protectio n keys: E - PSP Session Keys: E"
+     ],
+     [
+      "Hashing",
+      "Used to generate a hash of the input provided",
+      "Approve d mode indicator (\"Notice: GSP: crypto self-test passed\" and \"Notice: PSP: activatin g\" logs) combine d with successf ul completi on of the service",
+      "Plaintext message",
+      "Hash",
+      "Hashing",
+      "",
+      "",
+      "CO"
+     ]
+    ],
+    "nRows": 5,
+    "nCols": 9
+   },
+   {
+    "page": 24,
+    "index": 22,
+    "rows": [
+     [
+      "Mechanism",
+      "",
+      "Inspection",
+      "",
+      "",
+      "Inspection",
+      ""
+     ],
+     [
+      "",
+      "",
+      "Frequency",
+      "",
+      "",
+      "Guidance",
+      ""
+     ],
+     [
+      "Standard passivation applied on the IN762 SoC",
+      "None",
+      "",
+      "",
+      "None",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 7
+   },
+   {
+    "page": 24,
+    "index": 23,
+    "rows": [
+     [
+      "",
+      "Storage",
+      "",
+      "Description",
+      "Persistence Type"
+     ],
+     [
+      "",
+      "Area",
+      "",
+      "",
+      ""
+     ],
+     [
+      "",
+      "Name",
+      "",
+      "",
+      ""
+     ],
+     [
+      "LSM",
+      "",
+      "",
+      "Ephemeral storage of SSPs in plaintext",
+      "Dynamic"
+     ]
+    ],
+    "nRows": 4,
+    "nCols": 5
+   },
+   {
+    "page": 25,
+    "index": 24,
+    "rows": [
+     [
+      "Name",
+      "From",
+      "To",
+      "",
+      "Format",
+      "",
+      "",
+      "Distribution",
+      "",
+      "",
+      "Entry Type",
+      "SFI or Algorithm",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Entropy Input",
+      "B227 TRNG",
+      "LSM",
+      "Plaintext",
+      "",
+      "",
+      "Manual",
+      "",
+      "",
+      "Electronic",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Output - 1",
+      "LSM",
+      "External entity",
+      "Plaintext",
+      "",
+      "",
+      "Manual",
+      "",
+      "",
+      "Electronic",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Output - 2",
+      "Random Number Generator",
+      "External entity",
+      "Plaintext",
+      "",
+      "",
+      "Manual",
+      "",
+      "",
+      "Electronic",
+      "",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 5,
+    "nCols": 13
+   },
+   {
+    "page": 25,
+    "index": 25,
+    "rows": [
+     [
+      "Zeroization Method",
+      "Description",
+      "Rationale",
+      "Operator Initiation",
+      ""
+     ],
+     [
+      "Zeroised on reset",
+      "SSPs stored ephemerally are zeroised on resetting the module",
+      "SSPs stored ephemerally are zeroised on resetting the module",
+      "Operator Initiated",
+      ""
+     ],
+     [
+      "Zeroised after writing to the calling application/subsystem",
+      "Automatic zeroisation per the module design",
+      "Temporarily stored SSPs are zeroised once no longer used",
+      "Module Initiated",
+      ""
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 5
+   },
+   {
+    "page": 25,
+    "index": 26,
+    "rows": [
+     [
+      "Name",
+      "Name",
+      "Description",
+      "",
+      "Size -",
+      "",
+      "",
+      "Type -",
+      "",
+      "",
+      "Generated",
+      "",
+      "",
+      "Established By",
+      "Used By"
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "Strength",
+      "",
+      "",
+      "Category",
+      "",
+      "",
+      "By",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "ICC Entropy Input String",
+      "",
+      "Entropy Input provided by the B227 entropy source to the module; Defined as a CSP per IG D.L Resolution 3. for CTR_DRBG",
+      "384 bits - 256- bits",
+      "",
+      "",
+      "Entropy input - CSP",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Random Number Generation"
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 15
+   },
+   {
+    "page": 26,
+    "index": 27,
+    "rows": [
+     [
+      "Name",
+      "Description",
+      "",
+      "Size -",
+      "",
+      "",
+      "Type -",
+      "",
+      "",
+      "Generated",
+      "",
+      "",
+      "Established",
+      "",
+      "Used By"
+     ],
+     [
+      "",
+      "",
+      "",
+      "Strength",
+      "",
+      "",
+      "Category",
+      "",
+      "",
+      "By",
+      "",
+      "",
+      "By",
+      "",
+      ""
+     ],
+     [
+      "ICC DRBG Seed",
+      "Seed provided to the NIST SP 800-90Ar1 DRBG; Defined as a CSP per IG D.L Resolution 3. for CTR_DRBG",
+      "384-bits - 256- bits",
+      "",
+      "",
+      "DRBG Seed - CSP",
+      "",
+      "",
+      "Entropy Source",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Random Number Generation"
+     ],
+     [
+      "ICC DRBG V",
+      "NIST SP 800-90Ar1 DRBG State V value; Defined as a CSP per IG D.L Resolution 3. for CTR_DRBG",
+      "128-bits - 128- bits",
+      "",
+      "",
+      "Internal state of DRBG - CSP",
+      "",
+      "",
+      "Random Number Generation",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Random Number Generation"
+     ],
+     [
+      "ICC DRBG Key",
+      "NIST SP 800-90Ar1 DRBG Key value; Defined as a CSP per IG D.L Resolution 3. for CTR_DRBG",
+      "256-bits - 256- bits",
+      "",
+      "",
+      "Internal state of DRBG - CSP",
+      "",
+      "",
+      "Random Number Generation",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Random Number Generation"
+     ],
+     [
+      "Master PSP Keys",
+      "Used to derive per- SPI PSP Session keys",
+      "256-bit - 256-bits",
+      "",
+      "",
+      "Symmetric Key - CSP",
+      "",
+      "",
+      "Random Number Generation",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Key Derivation"
+     ],
+     [
+      "Security Association Database (SADB) Protection keys",
+      "Used to encrypt SADB",
+      "256-bit - 256-bits",
+      "",
+      "",
+      "Symmetric Key - CSP",
+      "",
+      "",
+      "Random Number Generation",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Encryption"
+     ],
+     [
+      "PSP Session Keys",
+      "Used to encrypt PSP traffic",
+      "128, 256 bits - 128, 256 bits",
+      "",
+      "",
+      "Symmetric Key - CSP",
+      "",
+      "",
+      "Key Derivation",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Encryption"
+     ]
+    ],
+    "nRows": 8,
+    "nCols": 15
+   },
+   {
+    "page": 27,
+    "index": 28,
+    "rows": [
+     [
+      "Name",
+      "",
+      "Input -",
+      "",
+      "Storage",
+      "",
+      "Storage",
+      "",
+      "Zeroization",
+      "",
+      "Related",
+      ""
+     ],
+     [
+      "",
+      "",
+      "Output",
+      "",
+      "",
+      "",
+      "Duration",
+      "",
+      "",
+      "",
+      "SSPs",
+      ""
+     ],
+     [
+      "ICC Entropy Input String",
+      "Entropy Input",
+      "",
+      "",
+      "LSM:Plaintext",
+      "Until reset",
+      "",
+      "",
+      "Zeroised on reset",
+      "",
+      "",
+      ""
+     ],
+     [
+      "ICC DRBG Seed",
+      "",
+      "",
+      "",
+      "LSM:Plaintext",
+      "Until reset",
+      "",
+      "",
+      "Zeroised on reset",
+      "",
+      "",
+      ""
+     ],
+     [
+      "ICC DRBG V",
+      "",
+      "",
+      "",
+      "LSM:Plaintext",
+      "Until reset",
+      "",
+      "",
+      "Zeroised on reset",
+      "",
+      "",
+      ""
+     ],
+     [
+      "ICC DRBG Key",
+      "",
+      "",
+      "",
+      "LSM:Plaintext",
+      "Until reset",
+      "",
+      "",
+      "Zeroised on reset",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master PSP Keys",
+      "Output - 1",
+      "",
+      "",
+      "LSM:Plaintext",
+      "Until reset",
+      "",
+      "",
+      "Zeroised on reset",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Security Association Database (SADB) Protection keys",
+      "Output - 2",
+      "",
+      "",
+      "",
+      "Until reset, until in use",
+      "",
+      "",
+      "Zeroised on reset Zeroised after writing to the calling application/subsystem",
+      "",
+      "",
+      ""
+     ],
+     [
+      "PSP Session Keys",
+      "Output - 1",
+      "",
+      "",
+      "LSM:Plaintext",
+      "Until reset, until in use",
+      "",
+      "",
+      "Zeroised on reset Zeroised after writing to the calling application/subsystem",
+      "",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 9,
+    "nCols": 12
+   },
+   {
+    "page": 27,
+    "index": 29,
+    "rows": [
+     [
+      "",
+      "Algorithm or",
+      "",
+      "",
+      "Test",
+      "",
+      "",
+      "Test",
+      "",
+      "Test Type",
+      "Indicator",
+      "Details"
+     ],
+     [
+      "",
+      "Test",
+      "",
+      "",
+      "Properties",
+      "",
+      "",
+      "Method",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "AES-CMAC Verification",
+      "",
+      "",
+      "256 bits",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "SW/FW Integrity",
+      "\"Notice: GSP: crypto self-test passed\"",
+      "MAC Verify"
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 12
+   },
+   {
+    "page": 27,
+    "index": 30,
+    "rows": [
+     [
+      "",
+      "Algorithm or",
+      "",
+      "",
+      "Test",
+      "",
+      "Test Method",
+      "",
+      "Test",
+      "",
+      "Indicator",
+      "Details",
+      "Conditions"
+     ],
+     [
+      "",
+      "Test",
+      "",
+      "",
+      "Properties",
+      "",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "AES-ECB (A7461) - 128 bits",
+      "",
+      "",
+      "Key Length: 128 bits",
+      "",
+      "",
+      "KAT",
+      "CAST",
+      "",
+      "",
+      "\"Notice: GSP: crypto self-test passed\"",
+      "Encrypt",
+      "On boot"
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 13
+   },
+   {
+    "page": 28,
+    "index": 31,
+    "rows": [
+     [
+      "",
+      "Algorithm or",
+      "",
+      "",
+      "Test",
+      "",
+      "Test Method",
+      "",
+      "Test",
+      "",
+      "Indicator",
+      "Details",
+      "Conditions"
+     ],
+     [
+      "",
+      "Test",
+      "",
+      "",
+      "Properties",
+      "",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "AES-ECB (A7461) - 192 bits",
+      "",
+      "",
+      "Key Length: 192 bits",
+      "",
+      "",
+      "KAT",
+      "CAST",
+      "",
+      "",
+      "\"Notice: GSP: crypto self-test passed\"",
+      "Encrypt",
+      "On boot"
+     ],
+     [
+      "AES-ECB (A7461) - 256 bits",
+      "",
+      "",
+      "Key Length: 256 bits",
+      "",
+      "",
+      "KAT",
+      "CAST",
+      "",
+      "",
+      "\"Notice: GSP: crypto self-test passed\"",
+      "Encrypt",
+      "On boot"
+     ],
+     [
+      "AES-CMAC (A7461)",
+      "",
+      "",
+      "Key Length: 128 bits",
+      "",
+      "",
+      "KAT",
+      "CAST",
+      "",
+      "",
+      "\"Notice: GSP: crypto self-test passed\"",
+      "Generation",
+      "On boot"
+     ],
+     [
+      "SHA2-256 (A7461)",
+      "",
+      "",
+      "256 bits",
+      "",
+      "",
+      "KAT",
+      "CAST",
+      "",
+      "",
+      "\"Notice: GSP: crypto self-test passed\"",
+      "Hash",
+      "On boot"
+     ],
+     [
+      "Counter DRBG (A7461)",
+      "",
+      "",
+      "AES CTR (256 bits)",
+      "",
+      "",
+      "KAT",
+      "CAST",
+      "",
+      "",
+      "\"Notice: GSP: crypto self-test passed\"",
+      "Generate, Reseed, Instantiate functions",
+      "On boot"
+     ],
+     [
+      "Counter DRBG (A2721)",
+      "",
+      "",
+      "AES CTR (256 bits)",
+      "",
+      "",
+      "KAT",
+      "CAST",
+      "",
+      "",
+      "\"Notice: GSP: crypto self-test passed\"",
+      "Generate, Reseed, Instantiate functions",
+      "On boot"
+     ],
+     [
+      "LCE Firmware Integrity/Load Test (AES- CMAC 256- bit)",
+      "",
+      "",
+      "Key Length: 256 bits",
+      "",
+      "",
+      "Firmware Integrity/Load Test for the LCE module",
+      "SW/FW Load",
+      "",
+      "",
+      "\"Notice: GSP: crypto self-test passed\"",
+      "MAC generation",
+      "On boot"
+     ],
+     [
+      "B227 Adaptive Proportion Test (ESV Cert. E137)",
+      "",
+      "",
+      "Sample size: 1 bit; Min- Entropy: H=50%; Cutoff Value: C=793; Window size:",
+      "",
+      "",
+      "SP 800-90B Health Tests",
+      "CAST",
+      "",
+      "",
+      "\"Notice: GSP: crypto self-test passed\"",
+      "[EVM]",
+      "On boot"
+     ]
+    ],
+    "nRows": 10,
+    "nCols": 13
+   },
+   {
+    "page": 29,
+    "index": 32,
+    "rows": [
+     [
+      "",
+      "Algorithm or",
+      "",
+      "",
+      "Test",
+      "",
+      "Test Method",
+      "",
+      "Test",
+      "",
+      "Indicator",
+      "Details",
+      "Conditions"
+     ],
+     [
+      "",
+      "Test",
+      "",
+      "",
+      "Properties",
+      "",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "w=1024; False positive error rate: Alpha = 2^- 20",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "B227 Repetition Count Test (ESV Cert. E137)",
+      "",
+      "",
+      "Sample size: 1 bit; Min- Entropy: H=50%; Cutoff Value: C=41; False positive error rate: Alpha = 2^- 20",
+      "",
+      "",
+      "SP 800-90B Health Tests",
+      "CAST",
+      "",
+      "",
+      "\"Notice: GSP: crypto self-test passed\"",
+      "[EVM]",
+      "On boot"
+     ],
+     [
+      "KDF SP800- 108 (A7461)",
+      "",
+      "",
+      "Mode: Counter, PRF: CMAC- AES256",
+      "",
+      "",
+      "KAT",
+      "CAST",
+      "",
+      "",
+      "\"Notice: GSP: crypto self-test passed\"",
+      "Counter Mode",
+      "On boot"
+     ]
+    ],
+    "nRows": 5,
+    "nCols": 13
+   },
+   {
+    "page": 29,
+    "index": 33,
+    "rows": [
+     [
+      "",
+      "Algorithm or",
+      "",
+      "Test Method",
+      "Test Type",
+      "Period",
+      "",
+      "Periodic",
+      ""
+     ],
+     [
+      "",
+      "Test",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Method",
+      ""
+     ],
+     [
+      "AES-CMAC Verification",
+      "",
+      "",
+      "KAT",
+      "SW/FW Integrity",
+      "On Demand",
+      "Manually, via a reboot",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 9
+   },
+   {
+    "page": 30,
+    "index": 34,
+    "rows": [
+     [
+      "",
+      "Algorithm or",
+      "",
+      "Test Method",
+      "Test Type",
+      "Period",
+      "",
+      "Periodic",
+      ""
+     ],
+     [
+      "",
+      "Test",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Method",
+      ""
+     ],
+     [
+      "AES-ECB (A7461) - 128 bits",
+      "",
+      "",
+      "KAT",
+      "CAST",
+      "On Demand",
+      "Manually by reloading the module",
+      "",
+      ""
+     ],
+     [
+      "AES-ECB (A7461) - 192 bits",
+      "",
+      "",
+      "KAT",
+      "CAST",
+      "On Demand",
+      "Manually by reloading the module",
+      "",
+      ""
+     ],
+     [
+      "AES-ECB (A7461) - 256 bits",
+      "",
+      "",
+      "KAT",
+      "CAST",
+      "On Demand",
+      "Manually by reloading the module",
+      "",
+      ""
+     ],
+     [
+      "AES-CMAC (A7461)",
+      "",
+      "",
+      "KAT",
+      "CAST",
+      "On Demand",
+      "Manually by reloading the module",
+      "",
+      ""
+     ],
+     [
+      "SHA2-256 (A7461)",
+      "",
+      "",
+      "KAT",
+      "CAST",
+      "On Demand",
+      "Manually by reloading the module",
+      "",
+      ""
+     ],
+     [
+      "Counter DRBG (A7461)",
+      "",
+      "",
+      "KAT",
+      "CAST",
+      "On Demand",
+      "Manually by reloading the module",
+      "",
+      ""
+     ],
+     [
+      "Counter DRBG (A2721)",
+      "",
+      "",
+      "KAT",
+      "CAST",
+      "On Demand",
+      "Manually by reloading the module",
+      "",
+      ""
+     ],
+     [
+      "LCE Firmware Integrity/Load Test (AES- CMAC 256-bit)",
+      "",
+      "",
+      "Firmware Integrity/Load Test for the LCE module",
+      "SW/FW Load",
+      "On Demand",
+      "Manually by reloading the module",
+      "",
+      ""
+     ],
+     [
+      "B227 Adaptive Proportion Test (ESV Cert. E137)",
+      "",
+      "",
+      "SP 800-90B Health Tests",
+      "CAST",
+      "On Demand",
+      "Manually by reloading the module",
+      "",
+      ""
+     ],
+     [
+      "B227 Repetition Count Test (ESV Cert. E137)",
+      "",
+      "",
+      "SP 800-90B Health Tests",
+      "CAST",
+      "On Demand",
+      "Manually by reloading the module",
+      "",
+      ""
+     ],
+     [
+      "KDF SP800-108 (A7461)",
+      "",
+      "",
+      "KAT",
+      "CAST",
+      "On Demand",
+      "Manually by reloading the module",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 13,
+    "nCols": 9
+   },
+   {
+    "page": 31,
+    "index": 35,
+    "rows": [
+     [
+      "Name",
+      "Description",
+      "Conditions",
+      "",
+      "Recovery",
+      "",
+      "Indicator"
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "Method",
+      "",
+      ""
+     ],
+     [
+      "Soft Error state",
+      "Upon failure of the LCE Firmware Integrity Test / Firmware Load Test",
+      "Failure of the LCE Firmware Integrity Test / Firmware Load Test",
+      "The module will return an error indicator and resume operation",
+      "",
+      "",
+      "ERROR: Firmware hash for image 99 DOES NOT MATCH, ERROR: lce abort image load"
+     ],
+     [
+      "Hard Error state",
+      "No cryptographic functions can be executed and all data output is inhibited",
+      "Failure of the pre-operational firmware integrity test Failure of the CASTs",
+      "The module would have to be re- initialized via a reload/reboot",
+      "",
+      "",
+      "\"Integrity FAIL\" for the failure of the pre-operational firmware integrity test and \"crypto self-test failed\" for the failure of one/more CASTs"
+     ],
+     [
+      "B227 Soft Error state",
+      "[EVM] The Soft Error state is cleared automatically by the B227 entropy source (the source raises an alarm, zeroises itself and becomes operational again)",
+      "Failure of a NIST SP 800- 90B Health Test",
+      "The entropy source (and thus the bound B227 module as a whole) recovers automatically",
+      "",
+      "",
+      "Failure of a NIST SP 800-90B Health Test causes the entropy source to raise an alarm and zeroise itself"
+     ]
+    ],
+    "nRows": 5,
+    "nCols": 7
+   }
+  ],
+  "services": [],
+  "portsAndInterfaces": [],
+  "approvedAlgorithmsDetailed": [],
+  "sensitiveSecurityParameters": [],
+  "securityLevels": [],
+  "revisionHistory": [],
+  "figures": [],
+  "tableProfiles": [],
+  "pdfTablesSha256": "9aa6ad19f732ef9d84d76545a27130a52d157c173771d13a9c32a0a5064e8985"
+ },
+ "extraction": {
+  "level": "metadata+text",
+  "tables": false
+ }
+}

@@ -101,7 +101,7 @@ w(f"- **CMVP certificate active window:** median **{win['median']:.0f} months** 
 w(f"- **Development→certificate (directional, n={sub['n']}):** where the SP ships a dated revision table, the first-draft→initial-validation "
   f"span is ~{sub['median']:.0f} months. Small sample — treat as anecdote, not a corpus statistic. It is consistent with a published "
   f"*external* industry estimate of **{EXT_TIMELINE}** (industry reports, provided — not derived from this corpus).\n")
-w(f"- **Volume context** *(external input, provided — not derived from this corpus):* active FIPS 140-3 certs by year run "
+w(f"- **July 2026 volume context** *(external input, provided — not derived from this corpus):* active FIPS 140-3 certs by year run "
   f"**{EXT_VOLUME}**, a transition-driven surge (~500/yr run-rate). The population is therefore dominated by very recent certificates; "
   f"the freeze/exposure patterns below are structural and will bite as the 2024–26 cohort ages inside its window without updates.\n")
 
@@ -151,10 +151,8 @@ w(f"- **{pq['modules_with_pqc']}/{N} ({pq['pct']:.0f}%)** list any PQC algorithm
 for k, v in pq["by_kind_pct"].items():
     w(f"  - {v:.0f}% — {k}\n")
 w(f"- **Specific PQC algorithms present:** {pq['specific_algo_freq']}.\n")
-w(f"- **The headline:** PQC in this corpus is almost entirely **stateful hash-based signatures (LMS/HSS, SP 800-208)** used for "
-  f"firmware/image signing — a mature, pre-existing capability. Adoption of the **new lattice standards (ML-KEM / ML-DSA, FIPS 203/204) "
-  f"and SLH-DSA (FIPS 205) is effectively zero**: only module(s) {pq['modern_lattice_modules']} show any lattice KEM, and under the "
-  f"pre-standard 'Kyber' name. So 'X% PQC' overstates quantum-resistant readiness — the migration to the actual PQC standards has barely begun.\n")
+w(f"- **FIPS 203–205:** {len(pq['modern_lattice_modules'])} modules list at least one of ML-KEM, ML-DSA or SLH-DSA. "
+  f"Certificate numbers: {', '.join(map(str, pq['modern_lattice_modules']))}.\n")
 
 w("\n## 6 · Device classification\n")
 w("Coarse taxonomy (name + vendor + type + embodiment).\n\n")
@@ -350,7 +348,7 @@ w("3. `build_version_exact.py` — per certified library version, count CVEs who
 w("4. `analyze_corpus.py` → `corpus_analysis.json`; then `report_html.py` (report), `findings_md.py` (this file), `build_explorer.py` (interactive explorer).\n")
 w("\n**Provenance:** cert-page fields (level, type, embodiment, vendor, standard, status, validation history+dates+lab, sunset, approved algorithms) vs "
   "Security-Policy fields (sections, revision history, ports/interfaces, services, SSPs, detailed algorithms, tables) are tracked per §0. "
-  "NVD data as of the reference date; distro back-ports are not reflected in version strings (so version-exact is an upper bound).\n")
+  "The CMVP refresh reuses the archived NVD observations; distro back-ports are not reflected in version strings (so version-exact is an upper bound).\n")
 
 w("\n## Next steps (highest-value first)\n")
 w("1. **Close the version-coverage gap:** recover the missing `softwareVersions` (re-extract cert pages) so the version-exact join covers all component modules, not the subset with a clean version string today.\n")

@@ -1,0 +1,2061 @@
+{
+ "certNumber": 5389,
+ "schemaVersion": "1.0-metadata",
+ "source": {
+  "certificateUrl": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5389",
+  "securityPolicyUrl": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5389.pdf",
+  "securityPolicyPdfSha256": "55664aa2b6ad421fb9af2304c8d52e8556ec574645dc91ab5c32e1b1aeb1f559"
+ },
+ "certificate": {
+  "approvedAlgorithms": [
+   {
+    "name": "AES-ECB",
+    "acvpValidationId": 40172,
+    "acvpCert": "A7562"
+   },
+   {
+    "name": "AES-ECB",
+    "acvpValidationId": 40173,
+    "acvpCert": "A7563"
+   },
+   {
+    "name": "AES-ECB",
+    "acvpValidationId": 40174,
+    "acvpCert": "A7564"
+   },
+   {
+    "name": "AES-KW",
+    "acvpValidationId": 40172,
+    "acvpCert": "A7562"
+   },
+   {
+    "name": "AES-XTS Testing Revision 2.0",
+    "acvpValidationId": 40173,
+    "acvpCert": "A7563"
+   },
+   {
+    "name": "AES-XTS Testing Revision 2.0",
+    "acvpValidationId": 40174,
+    "acvpCert": "A7564"
+   },
+   {
+    "name": "ECDSA SigVer (FIPS186-4)",
+    "acvpValidationId": 37485,
+    "acvpCert": "A4875"
+   },
+   {
+    "name": "HMAC-SHA2-256",
+    "acvpValidationId": 40171,
+    "acvpCert": "A7561"
+   },
+   {
+    "name": "SHA2-256",
+    "acvpValidationId": 40171,
+    "acvpCert": "A7561"
+   },
+   {
+    "name": "SHA3-384",
+    "acvpValidationId": 37485,
+    "acvpCert": "A4875"
+   }
+  ],
+  "moduleName": "Hitachi Storage Hardware Encryption Module",
+  "standard": "FIPS 140-3",
+  "status": "Active",
+  "sunsetDate": "7/8/2031",
+  "caveat": "No assurance of minimum security of SSPs (e.g., keys, bit strings) that are externally loaded, or of SSPs established with externally loaded SSPs. When installed, initialized and configured as specified in Section 11.1 of the Security Policy. The tamper evident seal installed as indicated in the Security Policy.",
+  "moduleType": "Hardware",
+  "embodiment": "MultiChipEmbed",
+  "description": "The module provides high speed data at rest encryption for Hitachi storage.",
+  "overallLevel": 2,
+  "testedConfigurations": [],
+  "vendor": {
+   "name": "Hitachi Vantara, Ltd.",
+   "addressLines": [
+    "292 Yoshida-cho, Totsuka-ku",
+    "Yokoahama-shi, Kanagawa 244-0817",
+    "Japan"
+   ]
+  },
+  "validationHistory": [
+   {
+    "date": "7/9/2026",
+    "type": "Initial",
+    "lab": "ECSEC Laboratory Inc."
+   }
+  ],
+  "hardwareVersions": [],
+  "firmwareVersions": [],
+  "softwareVersions": [],
+  "allowedAlgorithms": [],
+  "securityLevelExceptions": []
+ },
+ "securityPolicy": {
+  "standard": "FIPS 140-3",
+  "pageCount": 28,
+  "sections": [],
+  "tables": [
+   {
+    "page": 5,
+    "index": 0,
+    "rows": [
+     [
+      "",
+      "Section",
+      "",
+      "",
+      "Title",
+      "",
+      "",
+      "Security Level",
+      ""
+     ],
+     [
+      "1",
+      "",
+      "",
+      "General",
+      "",
+      "",
+      "2",
+      "",
+      ""
+     ],
+     [
+      "2",
+      "",
+      "",
+      "Cryptographic module specification",
+      "",
+      "",
+      "2",
+      "",
+      ""
+     ],
+     [
+      "3",
+      "",
+      "",
+      "Cryptographic module interfaces",
+      "",
+      "",
+      "2",
+      "",
+      ""
+     ],
+     [
+      "4",
+      "",
+      "",
+      "Roles, services, and authentication",
+      "",
+      "",
+      "2",
+      "",
+      ""
+     ],
+     [
+      "5",
+      "",
+      "",
+      "Software/Firmware security",
+      "",
+      "",
+      "2",
+      "",
+      ""
+     ],
+     [
+      "6",
+      "",
+      "",
+      "Operational environment",
+      "",
+      "",
+      "N/A",
+      "",
+      ""
+     ],
+     [
+      "7",
+      "",
+      "",
+      "Physical security",
+      "",
+      "",
+      "2",
+      "",
+      ""
+     ],
+     [
+      "8",
+      "",
+      "",
+      "Non-invasive security",
+      "",
+      "",
+      "N/A",
+      "",
+      ""
+     ],
+     [
+      "9",
+      "",
+      "",
+      "Sensitive security parameter management",
+      "",
+      "",
+      "2",
+      "",
+      ""
+     ],
+     [
+      "10",
+      "",
+      "",
+      "Self-tests",
+      "",
+      "",
+      "2",
+      "",
+      ""
+     ],
+     [
+      "11",
+      "",
+      "",
+      "Life-cycle assurance",
+      "",
+      "",
+      "2",
+      "",
+      ""
+     ],
+     [
+      "12",
+      "",
+      "",
+      "Mitigation of other attacks",
+      "",
+      "",
+      "N/A",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "Overall Level",
+      "",
+      "",
+      "2",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 14,
+    "nCols": 9
+   },
+   {
+    "page": 7,
+    "index": 1,
+    "rows": [
+     [
+      "",
+      "Model",
+      "",
+      "Hardware Version",
+      "Firmware Version",
+      "Processors",
+      "Features"
+     ],
+     [
+      "",
+      "and/or Part",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "",
+      "Number",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "x0000_0000",
+      "",
+      "",
+      "e2000003_25101000_00000000",
+      "ED020009",
+      "MicroBlazes",
+      ""
+     ]
+    ],
+    "nRows": 4,
+    "nCols": 7
+   },
+   {
+    "page": 8,
+    "index": 2,
+    "rows": [
+     [
+      "",
+      "Mode",
+      "",
+      "Description",
+      "Type",
+      "Status Indicator"
+     ],
+     [
+      "",
+      "Name",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Approved",
+      "",
+      "",
+      "All services are available in this mode of operation (when configured as per the instructions in Section 11 of this document).",
+      "Approved",
+      "The successful completion of a service is an implicit indicator for the use of an approved service."
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 6
+   },
+   {
+    "page": 8,
+    "index": 3,
+    "rows": [
+     [
+      "",
+      "Algorithm",
+      "",
+      "",
+      "CAVP Cert",
+      "",
+      "",
+      "Properties",
+      "",
+      "",
+      "Reference",
+      ""
+     ],
+     [
+      "AES-ECB",
+      "",
+      "",
+      "A7562",
+      "",
+      "",
+      "Direction - Decrypt Key Length - 256",
+      "",
+      "",
+      "SP 800-38A",
+      "",
+      ""
+     ],
+     [
+      "AES-ECB",
+      "",
+      "",
+      "A7563, A7564",
+      "",
+      "",
+      "Direction - Decrypt, Encrypt Key Length - 256",
+      "",
+      "",
+      "SP 800-38A",
+      "",
+      ""
+     ],
+     [
+      "AES-KW",
+      "",
+      "",
+      "A7562",
+      "",
+      "",
+      "Direction - Decrypt Key Length - 256",
+      "",
+      "",
+      "SP 800-38F",
+      "",
+      ""
+     ],
+     [
+      "AES-XTS Testing Revision 2.0",
+      "",
+      "",
+      "A7563, A7564",
+      "",
+      "",
+      "Direction - Decrypt, Encrypt Key Length - 256",
+      "",
+      "",
+      "SP 800-38E",
+      "",
+      ""
+     ],
+     [
+      "ECDSA SigVer (FIPS186-4)",
+      "",
+      "",
+      "A4875",
+      "",
+      "",
+      "Curve - P-384 Hash Algorithm - SHA3-384",
+      "",
+      "",
+      "FIPS 186-4",
+      "",
+      ""
+     ],
+     [
+      "HMAC-SHA2-256",
+      "",
+      "",
+      "A7561",
+      "",
+      "",
+      "Key Length - Key Length: 256",
+      "",
+      "",
+      "FIPS 198-1",
+      "",
+      ""
+     ],
+     [
+      "SHA2-256",
+      "",
+      "",
+      "A7561",
+      "",
+      "",
+      "Message Length - Message Length: 8- 4096 Increment 8",
+      "",
+      "",
+      "FIPS 180-4",
+      "",
+      ""
+     ],
+     [
+      "SHA3-384",
+      "",
+      "",
+      "A4875",
+      "",
+      "",
+      "Message Length - Message Length: 0- 64864 Increment 8",
+      "",
+      "",
+      "FIPS 202",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 9,
+    "nCols": 12
+   },
+   {
+    "page": 9,
+    "index": 4,
+    "rows": [
+     [
+      "",
+      "Name",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "Description",
+      "",
+      "",
+      "Properties",
+      "",
+      "",
+      "Algorithms",
+      ""
+     ],
+     [
+      "Encryption",
+      "",
+      "",
+      "BC-UnAuth",
+      "",
+      "",
+      "Encryption using AES-XTS.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "AES-XTS Testing Revision 2.0: (A7563, A7564) AES-ECB: (A7563, A7564)",
+      "",
+      ""
+     ],
+     [
+      "Decryption",
+      "",
+      "",
+      "BC-UnAuth",
+      "",
+      "",
+      "Decryption using AES-XTS.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "AES-XTS Testing Revision 2.0: (A7563, A7564) AES-ECB: (A7563, A7564)",
+      "",
+      ""
+     ],
+     [
+      "KTS-Unwrap",
+      "",
+      "",
+      "KTS-Unwrap",
+      "",
+      "",
+      "Key unwrapping using AES-KW",
+      "",
+      "",
+      "Standard:SP 800-38F",
+      "",
+      "",
+      "AES-KW: (A7562) AES-ECB: (A7562)",
+      "",
+      ""
+     ],
+     [
+      "SHA",
+      "",
+      "",
+      "SHA",
+      "",
+      "",
+      "Compute message digest using SHA2-256",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "SHA2-256: (A7561)",
+      "",
+      ""
+     ],
+     [
+      "Message Authentication Code",
+      "",
+      "",
+      "MAC",
+      "",
+      "",
+      "Compute MAC tags using HMAC",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "HMAC-SHA2- 256: (A7561)",
+      "",
+      ""
+     ],
+     [
+      "ECDSA SigVer",
+      "",
+      "",
+      "DigSig-SigVer",
+      "",
+      "",
+      "Digital Signature Verification using ECDSA",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "ECDSA SigVer (FIPS186-4): (A4875) SHA3-384: (A4875)",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 7,
+    "nCols": 15
+   },
+   {
+    "page": 10,
+    "index": 5,
+    "rows": [
+     [
+      "Physical Port",
+      "",
+      "Logical",
+      "",
+      "Data That Passes"
+     ],
+     [
+      "",
+      "",
+      "Interface(s)",
+      "",
+      ""
+     ],
+     [
+      "PCI-express(Main Edge Connector)",
+      "Data Input Data Output Control Input Status Output",
+      "",
+      "",
+      "module control data (command) input, module status data(command response) output, plaintext data input/output, cipher text data input/output"
+     ],
+     [
+      "Power(Main Edge Connector)",
+      "Power",
+      "",
+      "",
+      "12V power input"
+     ],
+     [
+      "Hotline(Main Edge Connector)",
+      "Control Input Status Output",
+      "",
+      "",
+      "module control data input, module status data output, reset"
+     ],
+     [
+      "I2C (Main Edge Connector)",
+      "Control Input Status Output",
+      "",
+      "",
+      "power circuit log information"
+     ]
+    ],
+    "nRows": 6,
+    "nCols": 5
+   },
+   {
+    "page": 11,
+    "index": 6,
+    "rows": [
+     [
+      "Physical Port",
+      "",
+      "Logical",
+      "",
+      "Data That Passes"
+     ],
+     [
+      "",
+      "",
+      "Interface(s)",
+      "",
+      ""
+     ],
+     [
+      "LED",
+      "Status Output",
+      "",
+      "",
+      "power supply status"
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 5
+   },
+   {
+    "page": 11,
+    "index": 7,
+    "rows": [
+     [
+      "",
+      "Method",
+      "",
+      "Description",
+      "",
+      "Security",
+      "",
+      "",
+      "Strength Each",
+      "",
+      "",
+      "Strength per",
+      ""
+     ],
+     [
+      "",
+      "Name",
+      "",
+      "",
+      "",
+      "Mechanism",
+      "",
+      "",
+      "Attempt",
+      "",
+      "",
+      "Minute",
+      ""
+     ],
+     [
+      "Authentication Data",
+      "",
+      "",
+      "The module enforces role separation by requiring 256-bit Authentication Data for the two roles: USR and COR. The Authentication Data for each role is inputted in plaintext to authenticate the operator when it logs in as the role. The module can be logged in from the COR to the USR.",
+      "Password Based",
+      "",
+      "",
+      "1/2^256, The probability that a random attempt will succeed or a false acceptance will succeed or a false acceptance will occur depends on 256-bit Authentication Data. Therefore, the probability is 1/2^256, which is less than 1/1,000,000.",
+      "",
+      "",
+      "200/2^256, Since authentication requires more than 300ms in a worst case scenario, the module can perform at most 200 times Authentication Data per minute. Therefore, the probability that multiple attacks within a given minute will be successful is 200/2^256, which is less than 1/100,000.",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 13
+   },
+   {
+    "page": 11,
+    "index": 8,
+    "rows": [
+     [
+      "",
+      "Name",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "Operator Type",
+      "",
+      "",
+      "Authentication Methods",
+      ""
+     ],
+     [
+      "COR",
+      "",
+      "",
+      "Role",
+      "",
+      "",
+      "CO",
+      "",
+      "",
+      "Authentication Data",
+      "",
+      ""
+     ],
+     [
+      "USR",
+      "",
+      "",
+      "Role",
+      "",
+      "",
+      "CO",
+      "",
+      "",
+      "Authentication Data",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 12
+   },
+   {
+    "page": 12,
+    "index": 9,
+    "rows": [
+     [
+      "Name",
+      "Description",
+      "Indicator",
+      "Inputs",
+      "Outp uts",
+      "",
+      "Securit",
+      "",
+      "SSP Access"
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "y",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Functio",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "ns",
+      "",
+      ""
+     ],
+     [
+      "Operato r Manage ment",
+      "Set Authentication Data for each operator(COR and USR) to log in",
+      "The ADMIN_STS field of the ACQ(command response) : 0x0",
+      "Command to Operator Management , Authenticatio n Data",
+      "Status of the compl etion",
+      "SHA",
+      "",
+      "",
+      "COR - Authentic ation Data: W USR - Authentic ation Data: W"
+     ],
+     [
+      "Decrypt",
+      "Decrypts data using XTS-AES",
+      "The IO_STS field of the IOCQ(comman d response for the data encryption/decr yption/copy) :0x0",
+      "Command to Decrypt and Ciphertext",
+      "Plaint ext",
+      "Decrypti on",
+      "",
+      "",
+      "USR - DEK: E"
+     ],
+     [
+      "Encrypt",
+      "Encrypts data using XTS-AES",
+      "The IO_STS field of the IOCQ(comman d response for the data encryption/decr yption/copy) :0x0",
+      "Command to Encrypt and Plaintext",
+      "Ciphe rtext",
+      "Encrypti on",
+      "",
+      "",
+      "USR - DEK: E"
+     ],
+     [
+      "Logout",
+      "Operator logout of the module",
+      "The ADMIN_STS field of the ACQ(command response) : 0x0",
+      "Command to Logout FW",
+      "None",
+      "None",
+      "",
+      "",
+      "COR USR"
+     ],
+     [
+      "Register key",
+      "Register keys(DEK, KEK,HMAC)",
+      "The ADMIN_STS field of the ACQ(command response) : 0x0",
+      "Command to Register key and the keys(DEK/K EK/HMAC)",
+      "None",
+      "KTS- Unwrap",
+      "",
+      "",
+      "COR - KEK: W,E - DEK: W - HMAC_K ey: W USR - KEK: W,E - DEK: W -"
+     ]
+    ],
+    "nRows": 9,
+    "nCols": 9
+   },
+   {
+    "page": 13,
+    "index": 10,
+    "rows": [
+     [
+      "Name",
+      "Description",
+      "Indicator",
+      "Inputs",
+      "Outp uts",
+      "",
+      "Securit",
+      "",
+      "SSP Access"
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "y",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Functio",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "ns",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "HMAC_K ey: W"
+     ],
+     [
+      "Delete key",
+      "zeroizes the Keys(KEK/DEK/ HMAC_KEY)",
+      "The ADMIN_STS field of the ACQ(command response) : 0x0",
+      "Command to Delete key",
+      "None",
+      "None",
+      "",
+      "",
+      "COR - KEK: Z - HMAC_K ey: Z - DEK: Z USR - KEK: Z - HMAC_K ey: Z - DEK: Z"
+     ],
+     [
+      "Firmwar e Update",
+      "Updates the firmware",
+      "The ADMIN_STS field of the ACQ(command response) : 0x0",
+      "Command to Firmware Update and Firmware Image",
+      "None",
+      "Messag e Authenti cation Code",
+      "",
+      "",
+      "COR - HMAC_K ey: E"
+     ],
+     [
+      "Module Reset(P eriodic self- tests)",
+      "Resets the module by power off/on. Zeroizes SSPs, and perform the Self- Tests (Pre- operational self- tests and CASTs)",
+      "None",
+      "Power off/on",
+      "None",
+      "ECDSA SigVer",
+      "",
+      "",
+      "Unauthe nticated - KEK: Z - HMAC_K ey: Z - DEK: Z"
+     ],
+     [
+      "Partial Reset",
+      "perform the Self- Tests(the CASTs excluding the ECDSA SigVer (FIPS 186-4) (A4875) CAST) from any role or from error#2 state",
+      "None",
+      "Recovery Reset",
+      "None",
+      "None",
+      "",
+      "",
+      "Unauthe nticated COR USR"
+     ],
+     [
+      "Login",
+      "Login by operator authentication",
+      "The ADMIN_STS field of the ACQ(command response) : 0x0",
+      "Command to Login",
+      "None",
+      "SHA",
+      "",
+      "",
+      "Unauthe nticated - Authentic ation Data: E COR - Authentic"
+     ]
+    ],
+    "nRows": 10,
+    "nCols": 9
+   },
+   {
+    "page": 14,
+    "index": 11,
+    "rows": [
+     [
+      "Name",
+      "Description",
+      "Indicator",
+      "Inputs",
+      "Outp uts",
+      "",
+      "Securit",
+      "",
+      "SSP Access"
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "y",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Functio",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "ns",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "ation Data: E"
+     ],
+     [
+      "Revert",
+      "Zeroizes SSPs, and reset authentication data to factory default",
+      "The ADMIN_STS field of the ACQ(command response) : 0x0",
+      "Command to Revert",
+      "None",
+      "None",
+      "",
+      "",
+      "Unauthe nticated - Authentic ation Data: Z - KEK: Z - HMAC_K ey: Z - DEK: Z COR - Authentic ation Data: Z - KEK: Z - HMAC_K ey: Z - DEK: Z"
+     ],
+     [
+      "Show Status",
+      "Output the module status information such as the firmware- related information. The following information can be displayed: Login Status, HSTATUS(Statu s of error conditions and operational state within the cryptographic module), KEK bitmap/DEK bitmap(KEK or DEK registration information), FW Bootloader Status(Result of",
+      "None",
+      "Register Access(read)",
+      "Modul e status inform ation",
+      "None",
+      "",
+      "",
+      "Unauthe nticated COR USR"
+     ]
+    ],
+    "nRows": 7,
+    "nCols": 9
+   },
+   {
+    "page": 15,
+    "index": 12,
+    "rows": [
+     [
+      "Name",
+      "Description",
+      "Indicator",
+      "Inputs",
+      "Outp uts",
+      "",
+      "Securit",
+      "",
+      "SSP Access"
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "y",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Functio",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "ns",
+      "",
+      ""
+     ],
+     [
+      "",
+      "the Integrity Test performed by Boot FW on Main FW), POST/KAT Status(result of CAST for Main FW)",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Show power circuit log",
+      "Get power circuit log information",
+      "None",
+      "Service request",
+      "Power circuit log inform ation",
+      "None",
+      "",
+      "",
+      "Unauthe nticated COR USR"
+     ],
+     [
+      "Copy",
+      "Copy data from the input buffer to the output buffer",
+      "The IO_STS field of the IOCQ(comman d response for the data encryption/decr yption/copy) :0x0",
+      "Command to copy, Data to be copied",
+      "None",
+      "None",
+      "",
+      "",
+      "USR"
+     ],
+     [
+      "Show Version",
+      "Outputting the module identification and the version information.",
+      "None",
+      "Register Access(read)",
+      "Packa ge versio n, Hardw are versio n, and Firmw are versio n",
+      "None",
+      "",
+      "",
+      "Unauthe nticated COR USR"
+     ]
+    ],
+    "nRows": 8,
+    "nCols": 9
+   },
+   {
+    "page": 17,
+    "index": 13,
+    "rows": [
+     [
+      "Mechanism",
+      "",
+      "Inspection",
+      "",
+      "Inspection Guidance"
+     ],
+     [
+      "",
+      "",
+      "Frequency",
+      "",
+      ""
+     ],
+     [
+      "Tamper Evident Seal",
+      "See the right column",
+      "",
+      "",
+      "Shown on Figures 7-3 and 7-5 with dashed arrows. Upon receipt of the new module from Hitachi or whenever the existing module in the storage system is removed and re- installed, the Crypto Officer should visually inspect the module, and the tamper evident seals found on the module. It is recommended that the Crypto Officer inspects the tamper evident seal, each time the module can be disconnected from the storage system (when the storage system is powered off, in the case of the system maintenance, etc.). If evidence of tampering (including scratches or scrapes, signs of peeling off, tearing or damage) is detected, the Crypto Officer shall immediately refuse the module installation and notify the management. Crypto Officer shall also request a new replacement module with tamper evident seals by contacting Hitachi Customer Support. If no evidence of tampering is detected, the Crypto Officer may proceed with the installation of the module into the storage system."
+     ],
+     [
+      "Metal frame with screw",
+      "See the right column",
+      "",
+      "",
+      "Shown on Figures 7-3 and 7-5 with dashed arrows. Upon receipt of the new module from Hitachi or whenever the existing module in the storage system is removed and re- installed, the Crypto Officer should visually inspect the module and the screws that secure the FAN found on the module. It is recommended that the Crypto Officer inspects the screws, each time the module can be disconnected from the storage system (when the storage system is powered off, in the case of the system maintenance, etc.). If evidence of tampering (including loose screws) is detected, the Crypto Officer shall immediately refuse the module installation and notify the management. The Crypto Officer shall also request a new replacement module with screws that secure the FAN by contacting Hitachi Customer Support."
+     ]
+    ],
+    "nRows": 4,
+    "nCols": 5
+   },
+   {
+    "page": 21,
+    "index": 14,
+    "rows": [
+     [
+      "",
+      "Storage",
+      "",
+      "Description",
+      "Persistence Type"
+     ],
+     [
+      "",
+      "Area",
+      "",
+      "",
+      ""
+     ],
+     [
+      "",
+      "Name",
+      "",
+      "",
+      ""
+     ],
+     [
+      "RAM",
+      "",
+      "",
+      "A volatile memory",
+      "Dynamic"
+     ],
+     [
+      "SPI ROM",
+      "",
+      "",
+      "Non-Volatile memory",
+      "Static"
+     ]
+    ],
+    "nRows": 5,
+    "nCols": 5
+   },
+   {
+    "page": 21,
+    "index": 15,
+    "rows": [
+     [
+      "Name",
+      "From",
+      "To",
+      "",
+      "Format",
+      "",
+      "",
+      "Distribution",
+      "",
+      "",
+      "Entry",
+      "",
+      "",
+      "SFI or",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "Algorithm",
+      ""
+     ],
+     [
+      "Edit auth",
+      "External (Outside of the cryptographic boundary)",
+      "SPI ROM",
+      "Plaintext",
+      "",
+      "",
+      "Automated",
+      "",
+      "",
+      "Electronic",
+      "",
+      "",
+      "SHA",
+      "",
+      ""
+     ],
+     [
+      "Register Key",
+      "External (Outside of the cryptographic boundary)",
+      "RAM",
+      "Encrypted",
+      "",
+      "",
+      "Automated",
+      "",
+      "",
+      "Electronic",
+      "",
+      "",
+      "KTS- Unwrap",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 4,
+    "nCols": 15
+   },
+   {
+    "page": 21,
+    "index": 16,
+    "rows": [
+     [
+      "",
+      "Zeroization",
+      "",
+      "Description",
+      "Rationale",
+      "",
+      "Operator",
+      ""
+     ],
+     [
+      "",
+      "Method",
+      "",
+      "",
+      "",
+      "",
+      "Initiation",
+      ""
+     ],
+     [
+      "Delete key",
+      "",
+      "",
+      "The command to delete the registered keys.",
+      "The deleted cryptographic key is overwritten with all 0x0 or all 0xF, resulting in an invalid state.",
+      "Perform the Delete key service",
+      "",
+      ""
+     ],
+     [
+      "Revert",
+      "",
+      "",
+      "The command used to initialize SSPs(factory default).",
+      "The Authentication Data resets to the factory default value. All DEK, KEK, and HMAC_Key are deleted and overwritten with invalid values. The factory-default KEK is set as the initial value.",
+      "Perform the Revert service.",
+      "",
+      ""
+     ],
+     [
+      "Module Reset",
+      "",
+      "",
+      "The operation to initialize SSP.",
+      "By turning off the power, the HMAC_Key, KEK, and DEK stored in RAM are volatilized. The factory- default KEK is set as the initial value.",
+      "Perform the Module Reset(Power off by removing the module).",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 5,
+    "nCols": 8
+   },
+   {
+    "page": 22,
+    "index": 17,
+    "rows": [
+     [
+      "Name",
+      "Description",
+      "Description",
+      "",
+      "Size -",
+      "",
+      "Type - Category",
+      "Generate d By",
+      "Establishe d By",
+      "Used By"
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "Strengt",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "h",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Authenticati on Data",
+      "Pass phrase used for role authenticati on",
+      "",
+      "256 bits - 256 bits",
+      "",
+      "",
+      "Authenticati on Data - CSP",
+      "",
+      "",
+      "SHA"
+     ],
+     [
+      "KEK",
+      "Key encryption keys",
+      "",
+      "256 bits - 256 bits",
+      "",
+      "",
+      "Symmetric Key - CSP",
+      "",
+      "KTS- Unwrap",
+      "KTS- Unwrap"
+     ],
+     [
+      "HMAC_Key",
+      "The key used to detect tampering of the firmware during a Firmware Update",
+      "",
+      "256 bits - 256 bits",
+      "",
+      "",
+      "Symmetric Key - CSP",
+      "",
+      "KTS- Unwrap",
+      "Message Authenticati on Code"
+     ],
+     [
+      "DEK",
+      "Data encryption keys",
+      "",
+      "256 bits - 256 bits",
+      "",
+      "",
+      "Symmetric Key - CSP",
+      "",
+      "KTS- Unwrap",
+      "Encryption Decryption"
+     ]
+    ],
+    "nRows": 7,
+    "nCols": 10
+   },
+   {
+    "page": 22,
+    "index": 18,
+    "rows": [
+     [
+      "Name",
+      "",
+      "Input -",
+      "",
+      "Storage",
+      "",
+      "Storage",
+      "",
+      "Zeroization",
+      "Related SSPs"
+     ],
+     [
+      "",
+      "",
+      "Output",
+      "",
+      "",
+      "",
+      "Duration",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Authentication Data",
+      "Edit auth",
+      "",
+      "",
+      "SPI ROM:Obfuscated",
+      "",
+      "",
+      "",
+      "Revert",
+      ""
+     ],
+     [
+      "KEK",
+      "Register Key",
+      "",
+      "",
+      "RAM:Plaintext",
+      "From input to zeroization or module power off.",
+      "",
+      "",
+      "Delete key Revert Module Reset",
+      "KEK:Wrapped by"
+     ],
+     [
+      "HMAC_Key",
+      "Register Key",
+      "",
+      "",
+      "RAM:Plaintext",
+      "From input to zeroization or module power off.",
+      "",
+      "",
+      "Delete key Revert Module Reset",
+      "KEK:Wrapped by"
+     ],
+     [
+      "DEK",
+      "Register Key",
+      "",
+      "",
+      "RAM:Plaintext",
+      "From input to zeroization or module power off.",
+      "",
+      "",
+      "Delete key Revert Module Reset",
+      "KEK:Wrapped by"
+     ]
+    ],
+    "nRows": 6,
+    "nCols": 10
+   },
+   {
+    "page": 23,
+    "index": 19,
+    "rows": [
+     [
+      "",
+      "Algorithm or",
+      "",
+      "",
+      "Test",
+      "",
+      "",
+      "Test",
+      "",
+      "",
+      "Test",
+      "",
+      "Indicator",
+      "Details"
+     ],
+     [
+      "",
+      "Test",
+      "",
+      "",
+      "Properties",
+      "",
+      "",
+      "Method",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      ""
+     ],
+     [
+      "ECDSA SigVer (FIPS186-4) (A4875)",
+      "",
+      "",
+      "P-384 with SHA3-384",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "SW/FW Integrity",
+      "",
+      "",
+      "Module becomes operational",
+      "Integrity test for Boot FW, PLM FW, PSM FW and FPGA configuration data"
+     ],
+     [
+      "CRC16",
+      "",
+      "",
+      "CRC16",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "SW/FW Integrity",
+      "",
+      "",
+      "Module becomes operational",
+      "Integrity test for Main FW"
+     ]
+    ],
+    "nRows": 4,
+    "nCols": 14
+   },
+   {
+    "page": 23,
+    "index": 20,
+    "rows": [
+     [
+      "Algorithm or Test",
+      "",
+      "Test",
+      "",
+      "Test Method",
+      "Test Type",
+      "Indicator",
+      "Details",
+      "Condition s"
+     ],
+     [
+      "",
+      "",
+      "Propertie",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "s",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "AES- XTS(A7563) -Encrypt",
+      "Key sizes: 256 bits",
+      "",
+      "",
+      "KAT",
+      "CAST",
+      "Module becomes operational",
+      "Encrypt",
+      "Power on"
+     ],
+     [
+      "AES- XTS(A7563) -Decrypt",
+      "Key sizes: 256 bits",
+      "",
+      "",
+      "KAT",
+      "CAST",
+      "Module becomes operational",
+      "Decrypt",
+      "Power on"
+     ],
+     [
+      "AES- XTS(A7564) -Encrypt",
+      "Key sizes: 256 bits",
+      "",
+      "",
+      "KAT",
+      "CAST",
+      "Module becomes operational",
+      "Encrypt",
+      "Power on"
+     ],
+     [
+      "AES- XTS(A7564) -Decrypt",
+      "Key sizes: 256 bits",
+      "",
+      "",
+      "KAT",
+      "CAST",
+      "Module becomes operational",
+      "Decrypt",
+      "Power on"
+     ],
+     [
+      "AES-KW (A7562)",
+      "Key sizes: 256 bits",
+      "",
+      "",
+      "KAT",
+      "CAST",
+      "Module becomes operational",
+      "Unwrap",
+      "Power on"
+     ],
+     [
+      "HMAC- SHA2-256 (A7561)",
+      "Key sizes: 256 bits",
+      "",
+      "",
+      "KAT",
+      "CAST",
+      "Module becomes operational",
+      "Message authenticatio n",
+      "Power on"
+     ],
+     [
+      "ECDSA SigVer (FIPS186-4) (A4875)",
+      "P-384 with SHA3-384",
+      "",
+      "",
+      "KAT",
+      "CAST",
+      "Module becomes operational",
+      "Verify",
+      "Power on"
+     ],
+     [
+      "Firmware load test",
+      "HMAC- SHA2-256",
+      "",
+      "",
+      "Firmwar e Load Test",
+      "SW/F W Load",
+      "Success: the ADMIN_STS field of the ACQ(comman",
+      "Hash",
+      "Firmware Update Request"
+     ]
+    ],
+    "nRows": 11,
+    "nCols": 9
+   },
+   {
+    "page": 24,
+    "index": 21,
+    "rows": [
+     [
+      "Algorithm or Test",
+      "",
+      "Test",
+      "",
+      "Test Method",
+      "Test Type",
+      "Indicator",
+      "Details",
+      "Condition s"
+     ],
+     [
+      "",
+      "",
+      "Propertie",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "s",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "d response)=0x0 , Failure: the ADMIN_STS field of the ACQ=0x1",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 4,
+    "nCols": 9
+   },
+   {
+    "page": 24,
+    "index": 22,
+    "rows": [
+     [
+      "",
+      "Algorithm or",
+      "",
+      "Test Method",
+      "Test Type",
+      "Period",
+      "",
+      "Periodic",
+      ""
+     ],
+     [
+      "",
+      "Test",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Method",
+      ""
+     ],
+     [
+      "ECDSA SigVer (FIPS186-4) (A4875)",
+      "",
+      "",
+      "KAT",
+      "SW/FW Integrity",
+      "On demand",
+      "Manually",
+      "",
+      ""
+     ],
+     [
+      "CRC16",
+      "",
+      "",
+      "KAT",
+      "SW/FW Integrity",
+      "On demand",
+      "Manually",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 4,
+    "nCols": 9
+   },
+   {
+    "page": 24,
+    "index": 23,
+    "rows": [
+     [
+      "",
+      "Algorithm or",
+      "",
+      "Test Method",
+      "Test Type",
+      "Period",
+      "",
+      "Periodic",
+      ""
+     ],
+     [
+      "",
+      "Test",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Method",
+      ""
+     ],
+     [
+      "AES- XTS(A7563)- Encrypt",
+      "",
+      "",
+      "KAT",
+      "CAST",
+      "On demand",
+      "Manually",
+      "",
+      ""
+     ],
+     [
+      "AES- XTS(A7563)- Decrypt",
+      "",
+      "",
+      "KAT",
+      "CAST",
+      "On demand",
+      "Manually",
+      "",
+      ""
+     ],
+     [
+      "AES- XTS(A7564)- Encrypt",
+      "",
+      "",
+      "KAT",
+      "CAST",
+      "On demand",
+      "Manually",
+      "",
+      ""
+     ],
+     [
+      "AES- XTS(A7564)- Decrypt",
+      "",
+      "",
+      "KAT",
+      "CAST",
+      "On demand",
+      "Manually",
+      "",
+      ""
+     ],
+     [
+      "AES-KW (A7562)",
+      "",
+      "",
+      "KAT",
+      "CAST",
+      "On demand",
+      "Manually",
+      "",
+      ""
+     ],
+     [
+      "HMAC-SHA2- 256 (A7561)",
+      "",
+      "",
+      "KAT",
+      "CAST",
+      "On demand",
+      "Manually",
+      "",
+      ""
+     ],
+     [
+      "ECDSA SigVer (FIPS186-4) (A4875)",
+      "",
+      "",
+      "KAT",
+      "CAST",
+      "On demand",
+      "Manually",
+      "",
+      ""
+     ],
+     [
+      "Firmware load test",
+      "",
+      "",
+      "Firmware Load Test",
+      "SW/FW Load",
+      "N/A",
+      "N/A",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 10,
+    "nCols": 9
+   },
+   {
+    "page": 25,
+    "index": 24,
+    "rows": [
+     [
+      "Name",
+      "Description",
+      "Conditions",
+      "",
+      "Recovery",
+      "",
+      "Indicator"
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "Method",
+      "",
+      ""
+     ],
+     [
+      "Error#1",
+      "A state when the module has encountered an error condition.",
+      "Failed the Pre- operational self- tests(Integrity test for Boot FW, PLM FW, PSM FW and FPGA configuration data) or the Cryptographic Known Answer self- tests of ECDSA SigVer (FIPS186-4) (A4875).",
+      "Recovery can be achieved by issuing the Module Reset.",
+      "",
+      "",
+      "The module is aborted and is not available for use."
+     ],
+     [
+      "Error#2",
+      "Failed the Cryptographic Known Answer self-tests.",
+      "Failed the Pre- operational self- test(Main FW) or the Cryptographic Known Answer self- tests excluding the ECDSA SigVer (FIPS 186-4) (A4875) CAST.",
+      "Recovery can be achieved by issuing the Module Reset.",
+      "",
+      "",
+      "Show status service outputs. The pre- operational self-test: FW Bootloader Status (Pass: 0x80000003/ Failed: 0x8000f070) The CASTs: KAT Status(Pass: 0xED000000/Failed: 0xEDEEEEEE)"
+     ],
+     [
+      "FW load Test failed",
+      "A state where the FW load test has failed.",
+      "Failed the FW load test.",
+      "None",
+      "",
+      "",
+      "The ADMIN_STS field of the ACQ(command response) : 0x1(error)"
+     ]
+    ],
+    "nRows": 5,
+    "nCols": 7
+   }
+  ],
+  "services": [],
+  "portsAndInterfaces": [],
+  "approvedAlgorithmsDetailed": [],
+  "sensitiveSecurityParameters": [],
+  "securityLevels": [],
+  "revisionHistory": [],
+  "figures": [],
+  "tableProfiles": [],
+  "pdfTablesSha256": "55664aa2b6ad421fb9af2304c8d52e8556ec574645dc91ab5c32e1b1aeb1f559"
+ },
+ "extraction": {
+  "level": "metadata+text",
+  "tables": false
+ }
+}

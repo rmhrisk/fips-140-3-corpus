@@ -1,0 +1,2637 @@
+{
+ "certNumber": 5250,
+ "schemaVersion": "1.0-metadata",
+ "source": {
+  "certificateUrl": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5250",
+  "securityPolicyUrl": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5250.pdf",
+  "securityPolicyPdfSha256": "4cd4909bbe1c55774b1e383e5febced0e238dc9ca8731e6f206e16e2366ed9ef"
+ },
+ "certificate": {
+  "approvedAlgorithms": [
+   {
+    "name": "AES-GCM",
+    "acvpValidationId": 39785,
+    "acvpCert": "A7175"
+   },
+   {
+    "name": "AES-GMAC",
+    "acvpValidationId": 39785,
+    "acvpCert": "A7175"
+   }
+  ],
+  "moduleName": "ESPRIT/COMHUB FPGA",
+  "standard": "FIPS 140-3",
+  "status": "Active",
+  "sunsetDate": "4/27/2031",
+  "caveat": "- No assurance of minimum security of SSPs (e.g., keys, bit strings) that are externally loaded, or of SSPs established with externally loaded SSPs",
+  "moduleType": "Hardware",
+  "embodiment": "MultiChipEmbed",
+  "description": "The ESPRIT/COMHUB FPGA is an equipment responsible of the communication between the Lunar Gateway and equipment on the lunar ground. It integrates an FPGA which implements the cryptographic functions and a MRAM that stores the CSP.",
+  "overallLevel": 1,
+  "testedConfigurations": [],
+  "vendor": {
+   "name": "THALES ALENIA SPACE",
+   "addressLines": [
+    "26 avenue JF Champollion",
+    "Toulouse 31037",
+    "FRANCE"
+   ]
+  },
+  "validationHistory": [
+   {
+    "date": "4/28/2026",
+    "type": "Initial",
+    "lab": "SERMA SAFETY AND SECURITY"
+   }
+  ],
+  "hardwareVersions": [],
+  "firmwareVersions": [],
+  "softwareVersions": [],
+  "allowedAlgorithms": [],
+  "securityLevelExceptions": []
+ },
+ "securityPolicy": {
+  "standard": "FIPS 140-3",
+  "pageCount": 35,
+  "sections": [],
+  "tables": [
+   {
+    "page": 1,
+    "index": 0,
+    "rows": [
+     [
+      "REFERENCE:",
+      "",
+      "ESP-TASF-COH-DD-1004",
+      ""
+     ],
+     [
+      "DATE:",
+      "",
+      "01/07/2025",
+      ""
+     ]
+    ],
+    "nRows": 2,
+    "nCols": 4
+   },
+   {
+    "page": 1,
+    "index": 1,
+    "rows": [
+     [
+      "Written by",
+      "Responsibility + handwritten signature if no electronic workflow tool"
+     ],
+     [
+      "G.BRICAS",
+      "FPGA designer"
+     ],
+     [
+      "Verified by",
+      ""
+     ],
+     [
+      "F.MOUNIER",
+      "FPGA Designer"
+     ],
+     [
+      "G.MARCH",
+      "FPGA requirements specification writer"
+     ],
+     [
+      "F.SEISDEDOS",
+      "Hardware Architect"
+     ],
+     [
+      "C.BOUE",
+      "COMHUB Technical responsible"
+     ],
+     [
+      "Approved by",
+      ""
+     ],
+     [
+      "Quality Team",
+      "Quality assurance responsible"
+     ],
+     [
+      "M-H.SILLY",
+      "Equipment project manager"
+     ]
+    ],
+    "nRows": 10,
+    "nCols": 2
+   },
+   {
+    "page": 2,
+    "index": 2,
+    "rows": [
+     [
+      "REFERENCE:",
+      "",
+      "ESP-TASF-COH-DD-1004",
+      ""
+     ],
+     [
+      "DATE:",
+      "",
+      "01/07/2025",
+      ""
+     ]
+    ],
+    "nRows": 2,
+    "nCols": 4
+   },
+   {
+    "page": 3,
+    "index": 3,
+    "rows": [
+     [
+      "REFERENCE:",
+      "",
+      "ESP-TASF-COH-DD-1004",
+      ""
+     ],
+     [
+      "DATE:",
+      "",
+      "01/07/2025",
+      ""
+     ]
+    ],
+    "nRows": 2,
+    "nCols": 4
+   },
+   {
+    "page": 4,
+    "index": 4,
+    "rows": [
+     [
+      "REFERENCE:",
+      "",
+      "ESP-TASF-COH-DD-1004",
+      ""
+     ],
+     [
+      "DATE:",
+      "",
+      "01/07/2025",
+      ""
+     ]
+    ],
+    "nRows": 2,
+    "nCols": 4
+   },
+   {
+    "page": 5,
+    "index": 5,
+    "rows": [
+     [
+      "REFERENCE:",
+      "",
+      "ESP-TASF-COH-DD-1004",
+      ""
+     ],
+     [
+      "DATE:",
+      "",
+      "01/07/2025",
+      ""
+     ]
+    ],
+    "nRows": 2,
+    "nCols": 4
+   },
+   {
+    "page": 5,
+    "index": 6,
+    "rows": [
+     [
+      "",
+      "Section",
+      "",
+      "",
+      "Title",
+      "",
+      "",
+      "Security Level",
+      ""
+     ],
+     [
+      "1",
+      "",
+      "",
+      "General",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "2",
+      "",
+      "",
+      "Cryptographic module specification",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "3",
+      "",
+      "",
+      "Cryptographic module interfaces",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "4",
+      "",
+      "",
+      "Roles, services, and authentication",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "5",
+      "",
+      "",
+      "Software/Firmware security",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "6",
+      "",
+      "",
+      "Operational environment",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "7",
+      "",
+      "",
+      "Physical security",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "8",
+      "",
+      "",
+      "Non-invasive security",
+      "",
+      "",
+      "N/A",
+      "",
+      ""
+     ],
+     [
+      "9",
+      "",
+      "",
+      "Sensitive security parameter management",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "10",
+      "",
+      "",
+      "Self-tests",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "11",
+      "",
+      "",
+      "Life-cycle assurance",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "12",
+      "",
+      "",
+      "Mitigation of other attacks",
+      "",
+      "",
+      "N/A",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "Overall Level",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 14,
+    "nCols": 9
+   },
+   {
+    "page": 6,
+    "index": 7,
+    "rows": [
+     [
+      "REFERENCE:",
+      "",
+      "ESP-TASF-COH-DD-1004",
+      ""
+     ],
+     [
+      "DATE:",
+      "",
+      "01/07/2025",
+      ""
+     ]
+    ],
+    "nRows": 2,
+    "nCols": 4
+   },
+   {
+    "page": 7,
+    "index": 8,
+    "rows": [
+     [
+      "REFERENCE:",
+      "",
+      "ESP-TASF-COH-DD-1004",
+      ""
+     ],
+     [
+      "DATE:",
+      "",
+      "01/07/2025",
+      ""
+     ]
+    ],
+    "nRows": 2,
+    "nCols": 4
+   },
+   {
+    "page": 8,
+    "index": 9,
+    "rows": [
+     [
+      "REFERENCE:",
+      "ESP-TASF-COH-DD-1004 01/07/2025",
+      ""
+     ],
+     [
+      "DATE:",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 2,
+    "nCols": 3
+   },
+   {
+    "page": 9,
+    "index": 10,
+    "rows": [
+     [
+      "REFERENCE:",
+      "",
+      "ESP-TASF-COH-DD-1004",
+      ""
+     ],
+     [
+      "DATE:",
+      "",
+      "01/07/2025",
+      ""
+     ]
+    ],
+    "nRows": 2,
+    "nCols": 4
+   },
+   {
+    "page": 9,
+    "index": 11,
+    "rows": [
+     [
+      "Model and/or Part Number",
+      "",
+      "Hardware",
+      "",
+      "",
+      "Firmware",
+      "",
+      "Processors",
+      "Features"
+     ],
+     [
+      "",
+      "",
+      "Version",
+      "",
+      "",
+      "Version",
+      "",
+      "",
+      ""
+     ],
+     [
+      "FPGA Microsemi RT4G150- x CG1657y with MRAM 3Dplus 3DMR8M08VS8666",
+      "N/A",
+      "",
+      "",
+      "5.10",
+      "",
+      "",
+      "N/A",
+      "x = Blank (Standard speed) or 1 (15 % faster than the standard speed), y = E (Advanced Traditional Space) or B (Entry Level Traditional Space) or PROTO (Prototyping)"
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 9
+   },
+   {
+    "page": 10,
+    "index": 12,
+    "rows": [
+     [
+      "REFERENCE:",
+      "ESP-TASF-COH-DD-1004 01/07/2025",
+      ""
+     ],
+     [
+      "DATE:",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 2,
+    "nCols": 3
+   },
+   {
+    "page": 10,
+    "index": 13,
+    "rows": [
+     [
+      "",
+      "Mode Name",
+      "",
+      "",
+      "Description",
+      "",
+      "",
+      "Type",
+      "",
+      "Status Indicator",
+      ""
+     ],
+     [
+      "Approved Mode",
+      "",
+      "",
+      "The cryptographic module is operating as a compliant FIPS 140-3 module",
+      "",
+      "",
+      "Approved",
+      "",
+      "",
+      "The module always operates in the approved mode",
+      ""
+     ]
+    ],
+    "nRows": 2,
+    "nCols": 11
+   },
+   {
+    "page": 11,
+    "index": 14,
+    "rows": [
+     [
+      "REFERENCE:",
+      "",
+      "ESP-TASF-COH-DD-1004",
+      ""
+     ],
+     [
+      "DATE:",
+      "",
+      "01/07/2025",
+      ""
+     ]
+    ],
+    "nRows": 2,
+    "nCols": 4
+   },
+   {
+    "page": 11,
+    "index": 15,
+    "rows": [
+     [
+      "",
+      "Algorithm",
+      "",
+      "",
+      "CAVP Cert",
+      "",
+      "",
+      "Properties",
+      "",
+      "Reference",
+      ""
+     ],
+     [
+      "AES-GCM",
+      "",
+      "",
+      "A7175",
+      "",
+      "",
+      "Direction - Decrypt, Encrypt IV Generation - External Key Length - 256",
+      "",
+      "",
+      "SP 800-38D",
+      ""
+     ],
+     [
+      "AES-GMAC",
+      "",
+      "",
+      "A7175",
+      "",
+      "",
+      "Direction - Decrypt, Encrypt IV Generation - External Key Length - 256",
+      "",
+      "",
+      "SP 800-38D",
+      ""
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 11
+   },
+   {
+    "page": 12,
+    "index": 16,
+    "rows": [
+     [
+      "REFERENCE:",
+      "",
+      "ESP-TASF-COH-DD-1004",
+      ""
+     ],
+     [
+      "DATE:",
+      "",
+      "01/07/2025",
+      ""
+     ]
+    ],
+    "nRows": 2,
+    "nCols": 4
+   },
+   {
+    "page": 12,
+    "index": 17,
+    "rows": [
+     [
+      "",
+      "Name",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "Description",
+      "",
+      "",
+      "Properties",
+      "",
+      "",
+      "Algorithms",
+      ""
+     ],
+     [
+      "Authenticated encryption",
+      "",
+      "",
+      "BC-AuthEncrypt",
+      "",
+      "",
+      "encryption of an entry plaintext frame",
+      "",
+      "",
+      "Publications:[IG C.H]",
+      "",
+      "",
+      "AES-GCM: (A7175)",
+      "",
+      ""
+     ],
+     [
+      "Authenticated decryption",
+      "",
+      "",
+      "BC-AuthDecrypt",
+      "",
+      "",
+      "decryption of an entry ciphertext frame",
+      "",
+      "",
+      "Publications:[IG C.H]",
+      "",
+      "",
+      "AES-GCM: (A7175)",
+      "",
+      ""
+     ],
+     [
+      "Rx Authentication",
+      "",
+      "",
+      "MAC",
+      "",
+      "",
+      "MAC Verification",
+      "",
+      "",
+      "Publications:[IG C.H]",
+      "",
+      "",
+      "AES-GMAC: (A7175)",
+      "",
+      ""
+     ],
+     [
+      "Tx Authentication",
+      "",
+      "",
+      "MAC",
+      "",
+      "",
+      "MAC generation",
+      "",
+      "",
+      "Publications:[IG C.H]",
+      "",
+      "",
+      "AES-GMAC: (A7175)",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 5,
+    "nCols": 15
+   },
+   {
+    "page": 13,
+    "index": 18,
+    "rows": [
+     [
+      "REFERENCE:",
+      "",
+      "ESP-TASF-COH-DD-1004",
+      ""
+     ],
+     [
+      "DATE:",
+      "",
+      "01/07/2025",
+      ""
+     ]
+    ],
+    "nRows": 2,
+    "nCols": 4
+   },
+   {
+    "page": 13,
+    "index": 19,
+    "rows": [
+     [
+      "Physical Port",
+      "",
+      "Logical",
+      "",
+      "Data That Passes"
+     ],
+     [
+      "",
+      "",
+      "Interface(s)",
+      "",
+      ""
+     ],
+     [
+      "Ethernet interface",
+      "Data Input Data Output Control Input Control Output",
+      "",
+      "",
+      "AOS frames, HK frames."
+     ],
+     [
+      "Local bus",
+      "Data Input Data Output Control Input Control Output Status Output",
+      "",
+      "",
+      "Platform bus, Processor context data, Processor boot & flight software, Status register, Control registers, End of access signal, enable next accesses."
+     ],
+     [
+      "External flow bus (UART) Interface",
+      "Data Input Data Output Control Input Control Output",
+      "",
+      "",
+      "AOS frames, HK frames, Enable signal for LVDS drivers."
+     ],
+     [
+      "External flow bus (SpW) Interface",
+      "Data Input Data Output Control Input Control Output",
+      "",
+      "",
+      "AOS frames, HK frames, Enable signal for LVDS drivers."
+     ],
+     [
+      "Key loading interface",
+      "Data Input Control Input Status Output",
+      "",
+      "",
+      "key injection (DS-102 protocol), Key loader presence and DS102 interface clocking, SSP injection success/failure status."
+     ]
+    ],
+    "nRows": 7,
+    "nCols": 5
+   },
+   {
+    "page": 14,
+    "index": 20,
+    "rows": [
+     [
+      "REFERENCE:",
+      "",
+      "ESP-TASF-COH-DD-1004",
+      ""
+     ],
+     [
+      "DATE:",
+      "",
+      "01/07/2025",
+      ""
+     ]
+    ],
+    "nRows": 2,
+    "nCols": 4
+   },
+   {
+    "page": 14,
+    "index": 21,
+    "rows": [
+     [
+      "Physical Port",
+      "",
+      "Logical",
+      "",
+      "Data That Passes"
+     ],
+     [
+      "",
+      "",
+      "Interface(s)",
+      "",
+      ""
+     ],
+     [
+      "Platform bus",
+      "Data Input Data Output Control Input",
+      "",
+      "",
+      "Platform TMTC, Bus address and address parity."
+     ],
+     [
+      "NVM (SWS) interface",
+      "Data Input Data Output Control Input",
+      "",
+      "",
+      "Processor boot and flight software, Ready/busy signals."
+     ],
+     [
+      "SGM interface",
+      "Data Input Data Output",
+      "",
+      "",
+      "Processor context data."
+     ],
+     [
+      "JTAG",
+      "Data Input",
+      "",
+      "",
+      "FPGA configuration (in factory mode only, deactivated before entering in production)."
+     ],
+     [
+      "Global clocks & resets",
+      "Control Input",
+      "",
+      "",
+      "Clocking and reset signals."
+     ],
+     [
+      "Processor reset",
+      "Control Input Control Output",
+      "",
+      "",
+      "Reset requests from/to external processor."
+     ],
+     [
+      "1V2 interface",
+      "Power",
+      "",
+      "",
+      "N/A"
+     ],
+     [
+      "2V5",
+      "Power",
+      "",
+      "",
+      "N/A"
+     ],
+     [
+      "3V3",
+      "Power",
+      "",
+      "",
+      "N/A"
+     ]
+    ],
+    "nRows": 11,
+    "nCols": 5
+   },
+   {
+    "page": 15,
+    "index": 22,
+    "rows": [
+     [
+      "REFERENCE:",
+      "",
+      "ESP-TASF-COH-DD-1004",
+      ""
+     ],
+     [
+      "DATE:",
+      "",
+      "01/07/2025",
+      ""
+     ]
+    ],
+    "nRows": 2,
+    "nCols": 4
+   },
+   {
+    "page": 15,
+    "index": 23,
+    "rows": [
+     [
+      "",
+      "Name",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "Operator Type",
+      "",
+      "",
+      "Authentication Methods",
+      ""
+     ],
+     [
+      "CO",
+      "",
+      "",
+      "Role",
+      "",
+      "",
+      "CO",
+      "",
+      "",
+      "None",
+      "",
+      ""
+     ],
+     [
+      "User",
+      "",
+      "",
+      "Role",
+      "",
+      "",
+      "User",
+      "",
+      "",
+      "None",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 12
+   },
+   {
+    "page": 15,
+    "index": 24,
+    "rows": [
+     [
+      "Name",
+      "Description",
+      "Indicator",
+      "Inputs",
+      "Outputs",
+      "Security Functions",
+      "",
+      "SSP",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Acces",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "s",
+      ""
+     ],
+     [
+      "Key loading",
+      "Used to upload the Keys and Sercret Elements in MRAM. To upload the secret elements, the CO has to follow these steps: - 1: Connect the",
+      "CTS(Cle ar To Send) signal",
+      "Traffic keys",
+      "N/A",
+      "None",
+      "CO - Traffic key: W",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 4,
+    "nCols": 9
+   },
+   {
+    "page": 16,
+    "index": 25,
+    "rows": [
+     [
+      "REFERENCE:",
+      "",
+      "ESP-TASF-COH-DD-1004",
+      ""
+     ],
+     [
+      "DATE:",
+      "",
+      "01/07/2025",
+      ""
+     ]
+    ],
+    "nRows": 2,
+    "nCols": 4
+   },
+   {
+    "page": 16,
+    "index": 26,
+    "rows": [
+     [
+      "Name",
+      "Description",
+      "Indicator",
+      "Inputs",
+      "Outputs",
+      "Security Functions",
+      "",
+      "SSP",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Acces",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "s",
+      ""
+     ],
+     [
+      "",
+      "Key loader on DS-102 interface and turn on the board. - 2: The CO waits the CTS (Clear To Send) toggling. - 3: The CO injects one secret element. Loop to step2 until all secret elements have been successfully uploaded.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Zeroization",
+      "Used to zeroize the Keys in MRAM. To zeroize the keys, the CO has to follow these steps: - 1: Connect the Key loader on DS- 102 interface and turn on the board. - 2: The CO waits the CTS (Clear To Send) toggling. - 3: The CO injects one secret",
+      "CTS(Cle ar To Send) signal",
+      "data field = 0",
+      "N/A",
+      "None",
+      "CO - Traffic key: Z",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 5,
+    "nCols": 9
+   },
+   {
+    "page": 17,
+    "index": 27,
+    "rows": [
+     [
+      "REFERENCE:",
+      "",
+      "ESP-TASF-COH-DD-1004",
+      ""
+     ],
+     [
+      "DATE:",
+      "",
+      "01/07/2025",
+      ""
+     ]
+    ],
+    "nRows": 2,
+    "nCols": 4
+   },
+   {
+    "page": 17,
+    "index": 28,
+    "rows": [
+     [
+      "Name",
+      "Description",
+      "Indicator",
+      "Inputs",
+      "Outputs",
+      "Security Functions",
+      "",
+      "SSP",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Acces",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "s",
+      ""
+     ],
+     [
+      "",
+      "element(data field = 0). Loop to step2 until all secret elements have been successfully uploaded.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Authenticated_encrypti on",
+      "Used to perform the authenticatio n (MAC generation) and encryption of an entry plaintext frame and AAD using AES-GCM with the desired 256- bit key.",
+      "Internal registers status and ciphertex t frame",
+      "plaintext frame",
+      "encrypted and authenticate d frame",
+      "Authenticate d encryption",
+      "User - Traffic key: E",
+      "",
+      ""
+     ],
+     [
+      "Authenticated decryption",
+      "Used to perform the authenticatio n (MAC verification) and the decryption of an entry ciphertext frame and AAD using AES-GCM with the desired 256- bit key.",
+      "Internal registers status and plaintext frame",
+      "ciphertext frame",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Authenticated_decrypti on",
+      "Used to perform the authenticatio",
+      "Internal registers status",
+      "authenticate d, and",
+      "plaintext frame",
+      "Authenticate d decryption",
+      "User -",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 7,
+    "nCols": 9
+   },
+   {
+    "page": 18,
+    "index": 29,
+    "rows": [
+     [
+      "REFERENCE:",
+      "",
+      "ESP-TASF-COH-DD-1004",
+      ""
+     ],
+     [
+      "DATE:",
+      "",
+      "01/07/2025",
+      ""
+     ]
+    ],
+    "nRows": 2,
+    "nCols": 4
+   },
+   {
+    "page": 18,
+    "index": 30,
+    "rows": [
+     [
+      "Name",
+      "Description",
+      "Indicator",
+      "Inputs",
+      "Outputs",
+      "Security Functions",
+      "",
+      "SSP",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Acces",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "s",
+      ""
+     ],
+     [
+      "",
+      "n (MAC verification) and the decryption of an entry ciphertext frame and AAD using AES-GCM with the desired 256- bit key.",
+      "and plaintext frame",
+      "ciphered frame",
+      "",
+      "",
+      "Traffic key: E",
+      "",
+      ""
+     ],
+     [
+      "Rx Authentication (MAC Verification)",
+      "Used to verify the authenticatio n tag of an entry frame, using AES- GMAC with the desired 256-bit key and AAD",
+      "Internal registers status and tag output in frame",
+      "authenticate d frame",
+      "plaintext frame",
+      "Rx Authenticatio n",
+      "User - Traffic key: E",
+      "",
+      ""
+     ],
+     [
+      "Tx Authentication (MAC generation)",
+      "Used to generate the authenticatio n tag for an output frame, using AES- GMAC with the desired 256-bit key and AAD",
+      "Internal registers status and tag output in frame",
+      "plaintext frame",
+      "authenticate d frame",
+      "Tx Authenticatio n",
+      "User - Traffic key: E",
+      "",
+      ""
+     ],
+     [
+      "Show Status",
+      "Used to retrieve general and current information of the cryptographic module. The user can read",
+      "Bus local reading registers operation",
+      "register address",
+      "register value",
+      "None",
+      "User",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 7,
+    "nCols": 9
+   },
+   {
+    "page": 19,
+    "index": 31,
+    "rows": [
+     [
+      "REFERENCE:",
+      "",
+      "ESP-TASF-COH-DD-1004",
+      ""
+     ],
+     [
+      "DATE:",
+      "",
+      "01/07/2025",
+      ""
+     ]
+    ],
+    "nRows": 2,
+    "nCols": 4
+   },
+   {
+    "page": 19,
+    "index": 32,
+    "rows": [
+     [
+      "Name",
+      "Description",
+      "Indicator",
+      "Inputs",
+      "Outputs",
+      "Security Functions",
+      "",
+      "SSP",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Acces",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "s",
+      ""
+     ],
+     [
+      "",
+      "any register from the local bus interface.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Show Version",
+      "Used to retrieve the version of the FPGA firmware and the cryptographic module ID (module ID and Vendor ID). These are accessible through read access on the Local bus.",
+      "Bus local reading registers operation",
+      "version register",
+      "version",
+      "None",
+      "User",
+      "",
+      ""
+     ],
+     [
+      "Key loading pre- operational self-test",
+      "Initiate pre- operational self-test by reset when key loader is connected",
+      "CTS(Cle ar To Send) signal",
+      "N/A",
+      "N/A",
+      "Authenticate d encryption Authenticate d decryption",
+      "CO",
+      "",
+      ""
+     ],
+     [
+      "Pre-operational self- test",
+      "Initiate pre- operational self-test by reset when key loader is disconnected .",
+      "Internal registers status",
+      "N/A",
+      "N/A",
+      "Authenticate d encryption Authenticate d decryption",
+      "User",
+      "",
+      ""
+     ],
+     [
+      "ByPass mode",
+      "Used to transfer unsecured frames through the cryptographic module.",
+      "Internal registers status and Clear frame",
+      "unsecured frames",
+      "unsecured frames",
+      "None",
+      "User",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 8,
+    "nCols": 9
+   },
+   {
+    "page": 20,
+    "index": 33,
+    "rows": [
+     [
+      "REFERENCE:",
+      "",
+      "ESP-TASF-COH-DD-1004",
+      ""
+     ],
+     [
+      "DATE:",
+      "",
+      "01/07/2025",
+      ""
+     ]
+    ],
+    "nRows": 2,
+    "nCols": 4
+   },
+   {
+    "page": 20,
+    "index": 34,
+    "rows": [
+     [
+      "Name",
+      "Description",
+      "Indicator",
+      "Inputs",
+      "Outputs",
+      "Security Functions",
+      "",
+      "SSP",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Acces",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "s",
+      ""
+     ],
+     [
+      "Configuration",
+      "Used to configure cryptographic sessions and choose the cryptographic mode.",
+      "Bus local reading registers operation",
+      "session parameters",
+      "N/A",
+      "None",
+      "User",
+      "",
+      ""
+     ],
+     [
+      "HK transmission",
+      "Transmission of HK frames from/to Ethernet interface to/from transponders . HK frames are transmitted unconditional ly and without modification.",
+      "Internal registers status and Clear frame",
+      "HK frames",
+      "HK frames",
+      "None",
+      "User",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 5,
+    "nCols": 9
+   },
+   {
+    "page": 21,
+    "index": 35,
+    "rows": [
+     [
+      "REFERENCE:",
+      "",
+      "ESP-TASF-COH-DD-1004",
+      ""
+     ],
+     [
+      "DATE:",
+      "",
+      "01/07/2025",
+      ""
+     ]
+    ],
+    "nRows": 2,
+    "nCols": 4
+   },
+   {
+    "page": 22,
+    "index": 36,
+    "rows": [
+     [
+      "REFERENCE:",
+      "",
+      "ESP-TASF-COH-DD-1004",
+      ""
+     ],
+     [
+      "DATE:",
+      "",
+      "01/07/2025",
+      ""
+     ]
+    ],
+    "nRows": 2,
+    "nCols": 4
+   },
+   {
+    "page": 22,
+    "index": 37,
+    "rows": [
+     [
+      "Mechanism",
+      "",
+      "Inspection",
+      "",
+      "",
+      "Inspection",
+      ""
+     ],
+     [
+      "",
+      "",
+      "Frequency",
+      "",
+      "",
+      "Guidance",
+      ""
+     ],
+     [
+      "The COMHUB module is composed of production grade materials that include standard passivation techniques.",
+      "N/A",
+      "",
+      "",
+      "N/A",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 7
+   },
+   {
+    "page": 22,
+    "index": 38,
+    "rows": [
+     [
+      "",
+      "Storage",
+      "",
+      "Description",
+      "Persistence Type"
+     ],
+     [
+      "",
+      "Area",
+      "",
+      "",
+      ""
+     ],
+     [
+      "",
+      "Name",
+      "",
+      "",
+      ""
+     ],
+     [
+      "MRAM",
+      "",
+      "",
+      "3Dplus 3DMR8M08VS8666",
+      "Static"
+     ]
+    ],
+    "nRows": 4,
+    "nCols": 5
+   },
+   {
+    "page": 23,
+    "index": 39,
+    "rows": [
+     [
+      "REFERENCE:",
+      "",
+      "ESP-TASF-COH-DD-1004",
+      ""
+     ],
+     [
+      "DATE:",
+      "",
+      "01/07/2025",
+      ""
+     ]
+    ],
+    "nRows": 2,
+    "nCols": 4
+   },
+   {
+    "page": 23,
+    "index": 40,
+    "rows": [
+     [
+      "Name",
+      "From",
+      "To",
+      "",
+      "Format",
+      "",
+      "",
+      "Distribution",
+      "",
+      "",
+      "Entry",
+      "",
+      "",
+      "SFI or",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "Algorithm",
+      ""
+     ],
+     [
+      "Key Injection",
+      "CO",
+      "CM",
+      "Plaintext",
+      "",
+      "",
+      "Manual",
+      "",
+      "",
+      "Electronic",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 15
+   },
+   {
+    "page": 23,
+    "index": 41,
+    "rows": [
+     [
+      "",
+      "Zeroization",
+      "",
+      "Description",
+      "Rationale",
+      "Operator Initiation"
+     ],
+     [
+      "",
+      "Method",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Zeroization",
+      "",
+      "",
+      "Replace keys by null value using key loader.",
+      "The secret elements can't be read or extracted from the physical perimeter. No roles can verify or read the content of the storage MRAM in any way.",
+      "To zeroize the keys stored in MRAM, a cryptographic officer turn-off the equipment, connect a key loader, turn-on the equipment and load keys with value=0."
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 6
+   },
+   {
+    "page": 24,
+    "index": 42,
+    "rows": [
+     [
+      "REFERENCE: DATE:",
+      "ESP-TASF-COH-DD-1004",
+      ""
+     ],
+     [
+      "",
+      "01/07/2025",
+      ""
+     ]
+    ],
+    "nRows": 2,
+    "nCols": 3
+   },
+   {
+    "page": 24,
+    "index": 43,
+    "rows": [
+     [
+      "Name",
+      "Description",
+      "",
+      "Size -",
+      "",
+      "",
+      "Type -",
+      "",
+      "",
+      "Generated By",
+      "",
+      "Established",
+      "",
+      "Used By"
+     ],
+     [
+      "",
+      "",
+      "",
+      "Strength",
+      "",
+      "",
+      "Category",
+      "",
+      "",
+      "",
+      "",
+      "By",
+      "",
+      ""
+     ],
+     [
+      "Traffic key",
+      "AES key to encrypt/decrypt and/or authenticate transmission/reception flows. There are 256 instances of the key, depending on the module you are communicating with.",
+      "256 - 256",
+      "",
+      "",
+      "AES - CSP",
+      "",
+      "",
+      "Externally generated",
+      "",
+      "",
+      "",
+      "",
+      "Authenticated encryption Authenticated decryption Rx Authentication"
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 14
+   },
+   {
+    "page": 24,
+    "index": 44,
+    "rows": [
+     [
+      "Name",
+      "",
+      "Input -",
+      "",
+      "Storage",
+      "",
+      "Storage",
+      "",
+      "Zeroization",
+      "",
+      "Related",
+      ""
+     ],
+     [
+      "",
+      "",
+      "Output",
+      "",
+      "",
+      "",
+      "Duration",
+      "",
+      "",
+      "",
+      "SSPs",
+      ""
+     ],
+     [
+      "Traffic key",
+      "Key Injection",
+      "",
+      "",
+      "MRAM:Plaintext",
+      "No",
+      "",
+      "",
+      "Zeroization",
+      "",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 12
+   },
+   {
+    "page": 25,
+    "index": 45,
+    "rows": [
+     [
+      "REFERENCE:",
+      "",
+      "ESP-TASF-COH-DD-1004",
+      ""
+     ],
+     [
+      "DATE:",
+      "",
+      "01/07/2025",
+      ""
+     ]
+    ],
+    "nRows": 2,
+    "nCols": 4
+   },
+   {
+    "page": 25,
+    "index": 46,
+    "rows": [
+     [
+      "IV (96 bits)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Static IV (54 bits)",
+      "",
+      "",
+      "Dynamic IV (42 bits)"
+     ],
+     [
+      "Fixed Value 44 bits",
+      "Ven. ID 4 bits",
+      "Mod. ID 6 bits",
+      "DIV Counter 42 bits"
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 4
+   },
+   {
+    "page": 25,
+    "index": 47,
+    "rows": [
+     [
+      "",
+      "Algorithm or",
+      "",
+      "",
+      "Test",
+      "",
+      "Test",
+      "",
+      "",
+      "Test",
+      "",
+      "Indicator",
+      "Details"
+     ],
+     [
+      "",
+      "Test",
+      "",
+      "",
+      "Properties",
+      "",
+      "Method",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Bypass clear configuration",
+      "",
+      "",
+      "N/A",
+      "",
+      "KAT (output in clear)",
+      "",
+      "",
+      "Bypass",
+      "",
+      "",
+      "Key loading pre- operational Self-Test: CTS signal (stay high in case of failure), pre- operational normal self-test: RX/TX crypto autotest registers",
+      "Configure the mode with \"no security\", check that data are output in clear"
+     ],
+     [
+      "Bypass Authentication only",
+      "",
+      "",
+      "Key length=256b",
+      "",
+      "KAT (MAC only)",
+      "",
+      "",
+      "Bypass",
+      "",
+      "",
+      "Key loading pre- operational Self-Test: CTS signal (stay high in case of failure), pre- operational normal self-test: RX/TX crypto autotest registers",
+      "Configure the mode with \"Authentication only\" and hardcoded parameters (Key, IV, ADD), check that output data match the reference data"
+     ]
+    ],
+    "nRows": 4,
+    "nCols": 13
+   },
+   {
+    "page": 26,
+    "index": 48,
+    "rows": [
+     [
+      "REFERENCE:",
+      "",
+      "ESP-TASF-COH-DD-1004",
+      ""
+     ],
+     [
+      "DATE:",
+      "",
+      "01/07/2025",
+      ""
+     ]
+    ],
+    "nRows": 2,
+    "nCols": 4
+   },
+   {
+    "page": 26,
+    "index": 49,
+    "rows": [
+     [
+      "",
+      "Algorithm or",
+      "",
+      "",
+      "Test",
+      "",
+      "",
+      "Test",
+      "",
+      "",
+      "Test",
+      "",
+      "Indicator",
+      "Details"
+     ],
+     [
+      "",
+      "Test",
+      "",
+      "",
+      "Properties",
+      "",
+      "",
+      "Method",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Bypass Authenticated encryption",
+      "",
+      "",
+      "Key length=256b",
+      "",
+      "",
+      "KAT (MAC + data)",
+      "",
+      "",
+      "Bypass",
+      "",
+      "",
+      "Key loading pre- operational Self-Test: CTS signal (stay high in case of failure), pre- operational normal self-test: RX/TX crypto autotest registers",
+      "Configure the mode with \"Authenticated encryption\" and hardcoded parameters (Key, IV, ADD), check that output data match the reference data"
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 14
+   },
+   {
+    "page": 27,
+    "index": 50,
+    "rows": [
+     [
+      "REFERENCE:",
+      "",
+      "ESP-TASF-COH-DD-1004",
+      ""
+     ],
+     [
+      "DATE:",
+      "",
+      "01/07/2025",
+      ""
+     ]
+    ],
+    "nRows": 2,
+    "nCols": 4
+   },
+   {
+    "page": 27,
+    "index": 51,
+    "rows": [
+     [
+      "",
+      "Algorithm",
+      "",
+      "",
+      "Test",
+      "",
+      "",
+      "Test",
+      "",
+      "",
+      "Test",
+      "",
+      "Indicator",
+      "Details",
+      "Conditions"
+     ],
+     [
+      "",
+      "or Test",
+      "",
+      "",
+      "Properties",
+      "",
+      "",
+      "Method",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "AES-GCM encryption",
+      "",
+      "",
+      "Key length=256b",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Key loading pre- operational Self- Test: CTS signal (stay high in case of failure), pre-operational normal self-test: TX crypto autotest registers",
+      "Encrypt and tag computation",
+      "Automatically done at startup"
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 15
+   },
+   {
+    "page": 28,
+    "index": 52,
+    "rows": [
+     [
+      "REFERENCE:",
+      "",
+      "ESP-TASF-COH-DD-1004",
+      ""
+     ],
+     [
+      "DATE:",
+      "",
+      "01/07/2025",
+      ""
+     ]
+    ],
+    "nRows": 2,
+    "nCols": 4
+   },
+   {
+    "page": 28,
+    "index": 53,
+    "rows": [
+     [
+      "",
+      "Algorithm",
+      "",
+      "",
+      "Test",
+      "",
+      "",
+      "Test",
+      "",
+      "",
+      "Test",
+      "",
+      "Indicator",
+      "Details",
+      "Conditions"
+     ],
+     [
+      "",
+      "or Test",
+      "",
+      "",
+      "Properties",
+      "",
+      "",
+      "Method",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "AES-GCM decryption",
+      "",
+      "",
+      "Key length=256b",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Key loading pre- operational Self- Test: CTS signal (stay high in case of failure), pre-operational normal self-test: RX crypto autotest registers",
+      "Decrypt and tag verification",
+      "Automatically done at startup"
+     ],
+     [
+      "Conditional bypass test",
+      "",
+      "",
+      "Key length=256b",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "Bypass",
+      "",
+      "",
+      "'Anomaly' registrer through 'Show Status service\"\"",
+      "From exclusive bypass to exclusive crypto service, check the cryptographic operation work",
+      "When opening a new session"
+     ],
+     [
+      "Bypass integrity test",
+      "",
+      "",
+      "Key length=256b",
+      "",
+      "",
+      "MAC verification & generation",
+      "",
+      "",
+      "Bypass",
+      "",
+      "",
+      "'Anomaly' registrer through 'Show Status service\"\"",
+      "Verify the MAC on the session configuration registers and generate a new MAC value after modification",
+      "When opening a new session"
+     ]
+    ],
+    "nRows": 5,
+    "nCols": 15
+   },
+   {
+    "page": 29,
+    "index": 54,
+    "rows": [
+     [
+      "REFERENCE:",
+      "",
+      "ESP-TASF-COH-DD-1004",
+      ""
+     ],
+     [
+      "DATE:",
+      "",
+      "01/07/2025",
+      ""
+     ]
+    ],
+    "nRows": 2,
+    "nCols": 4
+   },
+   {
+    "page": 30,
+    "index": 55,
+    "rows": [
+     [
+      "REFERENCE:",
+      "",
+      "ESP-TASF-COH-DD-1004",
+      ""
+     ],
+     [
+      "DATE:",
+      "",
+      "01/07/2025",
+      ""
+     ]
+    ],
+    "nRows": 2,
+    "nCols": 4
+   },
+   {
+    "page": 30,
+    "index": 56,
+    "rows": [
+     [
+      "",
+      "Algorithm or Test",
+      "",
+      "",
+      "Test Method",
+      "",
+      "",
+      "Test Type",
+      "",
+      "",
+      "Period",
+      "",
+      "Periodic Method",
+      ""
+     ],
+     [
+      "Bypass clear configuration",
+      "",
+      "",
+      "KAT (output in clear)",
+      "",
+      "",
+      "Bypass",
+      "",
+      "",
+      "N/A",
+      "",
+      "",
+      "N/A",
+      ""
+     ],
+     [
+      "Bypass Authentication only",
+      "",
+      "",
+      "KAT (MAC only)",
+      "",
+      "",
+      "Bypass",
+      "",
+      "",
+      "N/A",
+      "",
+      "",
+      "N/A",
+      ""
+     ],
+     [
+      "Bypass Authenticated encryption",
+      "",
+      "",
+      "KAT (MAC + data)",
+      "",
+      "",
+      "Bypass",
+      "",
+      "",
+      "N/A",
+      "",
+      "",
+      "N/A",
+      ""
+     ]
+    ],
+    "nRows": 4,
+    "nCols": 14
+   },
+   {
+    "page": 30,
+    "index": 57,
+    "rows": [
+     [
+      "",
+      "Algorithm or Test",
+      "",
+      "",
+      "Test Method",
+      "",
+      "",
+      "Test Type",
+      "",
+      "",
+      "Period",
+      "",
+      "Periodic Method",
+      ""
+     ],
+     [
+      "AES-GCM encryption",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "N/A",
+      "",
+      "",
+      "N/A",
+      ""
+     ],
+     [
+      "AES-GCM decryption",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "N/A",
+      "",
+      "",
+      "N/A",
+      ""
+     ],
+     [
+      "Conditional bypass test",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "Bypass",
+      "",
+      "",
+      "N/A",
+      "",
+      "",
+      "N/A",
+      ""
+     ],
+     [
+      "Bypass integrity test",
+      "",
+      "",
+      "MAC verification & generation",
+      "",
+      "",
+      "Bypass",
+      "",
+      "",
+      "N/A",
+      "",
+      "",
+      "N/A",
+      ""
+     ]
+    ],
+    "nRows": 5,
+    "nCols": 14
+   },
+   {
+    "page": 30,
+    "index": 58,
+    "rows": [
+     [
+      "Name",
+      "Description",
+      "Conditions",
+      "",
+      "Recovery",
+      "Indicator"
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "Method",
+      ""
+     ],
+     [
+      "INJ SELF- TEST ERROR",
+      "State reached if an error occurs during pre-operational self-tests in 'key loading' mode.",
+      "CRC error on key Error on AES- GCM KAT Error on pre- operational bypass self-test",
+      "Power OFF/Power ON",
+      "",
+      "CTS signal remains high in case of failure."
+     ],
+     [
+      "SELF- TEST ERROR",
+      "State reached if an error occurs during pre-operational self-tests in 'nominal' mode, or during conditional self-tests.",
+      "CRC error on key Error on AES- GCM KAT Error on pre-",
+      "Power OFF/Power ON",
+      "",
+      "Register value through \"Show Status\" Service"
+     ]
+    ],
+    "nRows": 4,
+    "nCols": 6
+   },
+   {
+    "page": 31,
+    "index": 59,
+    "rows": [
+     [
+      "REFERENCE:",
+      "",
+      "ESP-TASF-COH-DD-1004",
+      ""
+     ],
+     [
+      "DATE:",
+      "",
+      "01/07/2025",
+      ""
+     ]
+    ],
+    "nRows": 2,
+    "nCols": 4
+   },
+   {
+    "page": 31,
+    "index": 60,
+    "rows": [
+     [
+      "Name",
+      "Description",
+      "Conditions",
+      "",
+      "Recovery",
+      "",
+      "Indicator"
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "Method",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "operational bypass self-test",
+      "",
+      "",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 7
+   },
+   {
+    "page": 32,
+    "index": 61,
+    "rows": [
+     [
+      "REFERENCE:",
+      "",
+      "ESP-TASF-COH-DD-1004",
+      ""
+     ],
+     [
+      "DATE:",
+      "",
+      "01/07/2025",
+      ""
+     ]
+    ],
+    "nRows": 2,
+    "nCols": 4
+   },
+   {
+    "page": 33,
+    "index": 62,
+    "rows": [
+     [
+      "REFERENCE:",
+      "",
+      "ESP-TASF-COH-DD-1004",
+      ""
+     ],
+     [
+      "DATE:",
+      "",
+      "01/07/2025",
+      ""
+     ]
+    ],
+    "nRows": 2,
+    "nCols": 4
+   },
+   {
+    "page": 33,
+    "index": 63,
+    "rows": [
+     [
+      "",
+      "Abbreviation",
+      "",
+      "",
+      "Document Name",
+      ""
+     ],
+     [
+      "[USER_MAN]",
+      "",
+      "",
+      "ESPRIT COM-HUB CRYPTOGRAPHIC MODULE USER MANUAL \u2013 v01",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 2,
+    "nCols": 6
+   },
+   {
+    "page": 34,
+    "index": 64,
+    "rows": [
+     [
+      "REFERENCE:",
+      "",
+      "ESP-TASF-COH-DD-1004",
+      ""
+     ],
+     [
+      "DATE:",
+      "",
+      "01/07/2025",
+      ""
+     ]
+    ],
+    "nRows": 2,
+    "nCols": 4
+   }
+  ],
+  "services": [],
+  "portsAndInterfaces": [],
+  "approvedAlgorithmsDetailed": [],
+  "sensitiveSecurityParameters": [],
+  "securityLevels": [],
+  "revisionHistory": [],
+  "figures": [],
+  "tableProfiles": [],
+  "pdfTablesSha256": "4cd4909bbe1c55774b1e383e5febced0e238dc9ca8731e6f206e16e2366ed9ef"
+ },
+ "extraction": {
+  "level": "metadata+text",
+  "tables": false
+ }
+}

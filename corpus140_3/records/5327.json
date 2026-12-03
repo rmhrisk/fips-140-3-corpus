@@ -1,0 +1,2512 @@
+{
+ "certNumber": 5327,
+ "schemaVersion": "1.0-metadata",
+ "source": {
+  "certificateUrl": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5327",
+  "securityPolicyUrl": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5327.pdf",
+  "securityPolicyPdfSha256": "254937c4b8b910a5c5eaa24ed5b1267b95dcac627679d6de7582e13dde24f030"
+ },
+ "certificate": {
+  "approvedAlgorithms": [
+   {
+    "name": "AES-CBC-CS2",
+    "acvpValidationId": 39944,
+    "acvpCert": "A7334"
+   },
+   {
+    "name": "AES-ECB",
+    "acvpValidationId": 39945,
+    "acvpCert": "A7335"
+   },
+   {
+    "name": "AES-ECB",
+    "acvpValidationId": 39946,
+    "acvpCert": "A7336"
+   },
+   {
+    "name": "HMAC-SHA2-256",
+    "acvpValidationId": 39944,
+    "acvpCert": "A7334"
+   },
+   {
+    "name": "SHA2-256",
+    "acvpValidationId": 39947,
+    "acvpCert": "A7337"
+   },
+   {
+    "name": "SHA2-256",
+    "acvpValidationId": 39948,
+    "acvpCert": "A7338"
+   }
+  ],
+  "moduleName": "MESH SDR Cryptography Module",
+  "standard": "FIPS 140-3",
+  "status": "Active",
+  "sunsetDate": "6/9/2031",
+  "caveat": "No assurance of minimum security of SSPs (e.g., keys, bit strings) that are externally loaded, or of SSPs established with externally loaded SSPs",
+  "moduleType": "Hardware",
+  "embodiment": "SingleChip",
+  "description": "It resides within the BluSDR-90-UL, SDR-C (SDR-H2), SDR-M BluSDR-6, SDR-U BluSDR-30, D1740 NETNode BluSDR-90+, IVAS and Sentry 6161 wireless MESH IP SDR (Software Defined Radio) product lines to provide FIPS140-3 compliant AES-128 and AES-256 encryption and decryption functions, in addition to SHA2-256 and HMAC-SHA2-256 functionalities",
+  "overallLevel": 2,
+  "testedConfigurations": [],
+  "vendor": {
+   "name": "Codan - DTC",
+   "addressLines": [
+    "Fusion 2, 1100 Parkway",
+    "Whiteley, Hampshire, PO15 7AB",
+    "Whiteley, Hampshire PO15 7AB",
+    "United Kingdom"
+   ]
+  },
+  "validationHistory": [
+   {
+    "date": "6/10/2026",
+    "type": "Initial",
+    "lab": "Lightship Security, Inc."
+   }
+  ],
+  "hardwareVersions": [],
+  "firmwareVersions": [],
+  "softwareVersions": [],
+  "allowedAlgorithms": [],
+  "securityLevelExceptions": []
+ },
+ "securityPolicy": {
+  "standard": "FIPS 140-3",
+  "pageCount": 35,
+  "sections": [],
+  "tables": [
+   {
+    "page": 5,
+    "index": 0,
+    "rows": [
+     [
+      "",
+      "Section",
+      "",
+      "",
+      "Title",
+      "",
+      "",
+      "Security Level",
+      ""
+     ],
+     [
+      "1",
+      "",
+      "",
+      "General",
+      "",
+      "",
+      "2",
+      "",
+      ""
+     ],
+     [
+      "2",
+      "",
+      "",
+      "Cryptographic module specification",
+      "",
+      "",
+      "2",
+      "",
+      ""
+     ],
+     [
+      "3",
+      "",
+      "",
+      "Cryptographic module interfaces",
+      "",
+      "",
+      "2",
+      "",
+      ""
+     ],
+     [
+      "4",
+      "",
+      "",
+      "Roles, services, and authentication",
+      "",
+      "",
+      "2",
+      "",
+      ""
+     ],
+     [
+      "5",
+      "",
+      "",
+      "Software/Firmware security",
+      "",
+      "",
+      "2",
+      "",
+      ""
+     ],
+     [
+      "6",
+      "",
+      "",
+      "Operational environment",
+      "",
+      "",
+      "2",
+      "",
+      ""
+     ],
+     [
+      "7",
+      "",
+      "",
+      "Physical security",
+      "",
+      "",
+      "2",
+      "",
+      ""
+     ],
+     [
+      "8",
+      "",
+      "",
+      "Non-invasive security",
+      "",
+      "",
+      "N/A",
+      "",
+      ""
+     ],
+     [
+      "9",
+      "",
+      "",
+      "Sensitive security parameter management",
+      "",
+      "",
+      "2",
+      "",
+      ""
+     ],
+     [
+      "10",
+      "",
+      "",
+      "Self-tests",
+      "",
+      "",
+      "2",
+      "",
+      ""
+     ],
+     [
+      "11",
+      "",
+      "",
+      "Life-cycle assurance",
+      "",
+      "",
+      "2",
+      "",
+      ""
+     ],
+     [
+      "12",
+      "",
+      "",
+      "Mitigation of other attacks",
+      "",
+      "",
+      "N/A",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "Overall Level",
+      "",
+      "",
+      "2",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 14,
+    "nCols": 9
+   },
+   {
+    "page": 6,
+    "index": 1,
+    "rows": [
+     [
+      "",
+      "Waveforms",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Products",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "BluSDR-90- UL",
+      "BluSDR-90-",
+      "",
+      "SDR-C (SDR-H2)",
+      "SDR-C",
+      "",
+      "SDR-M BluSDR-6",
+      "SDR-M",
+      "",
+      "",
+      "SDR-U",
+      "",
+      "",
+      "D1740",
+      "",
+      "IVAS (US DoD Radio)",
+      "IVAS",
+      "",
+      "Sentry Mesh 6161",
+      "Sentry",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "UL",
+      "",
+      "",
+      "(SDR-H2)",
+      "",
+      "",
+      "BluSDR-6",
+      "",
+      "",
+      "BluSDR-30",
+      "",
+      "",
+      "NETNode",
+      "",
+      "",
+      "(US DoD",
+      "",
+      "",
+      "Mesh",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "BluSDR-90+",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "",
+      "Ultra-M",
+      "",
+      "",
+      "X",
+      "",
+      "",
+      "X",
+      "",
+      "",
+      "X",
+      "",
+      "",
+      "X",
+      "",
+      "",
+      "X",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "X",
+      ""
+     ],
+     [
+      "",
+      "Ultra-X",
+      "",
+      "",
+      "X",
+      "",
+      "",
+      "X",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "X",
+      "",
+      "",
+      "X",
+      "",
+      "",
+      "X",
+      "",
+      "",
+      "X",
+      ""
+     ]
+    ],
+    "nRows": 6,
+    "nCols": 24
+   },
+   {
+    "page": 8,
+    "index": 2,
+    "rows": [
+     [
+      "",
+      "Model",
+      "",
+      "Hardware Version",
+      "Firmware Version",
+      "Processors",
+      "Features"
+     ],
+     [
+      "",
+      "and/or Part",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "",
+      "Number",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Xilinx Zynq XC7Z030 FPGA",
+      "",
+      "",
+      "1SBG485",
+      "1.0.0 [SDR 8.5.0]",
+      "MicroBlaze 11.0 (Rev. 4) softcore running on XC7Z030 FPGA",
+      "Running MeshUltra-M waveform bitstream on BluSDR-90-UL device"
+     ],
+     [
+      "Xilinx Zynq XC7Z030 FPGA",
+      "",
+      "",
+      "1SBG485",
+      "1.0.0 [SDR 8.5.0]",
+      "MicroBlaze 11.0 (Rev. 4) softcore running on XC7Z030 FPGA",
+      "Running MeshUltra-X waveform bitstream on BluSDR-90-UL device"
+     ],
+     [
+      "Xilinx Zynq XC7Z030 FPGA",
+      "",
+      "",
+      "1SBG485",
+      "1.0.0 [SDR 8.5.0]",
+      "MicroBlaze 11.0 (Rev. 4) softcore running on XC7Z030 FPGA",
+      "Running MeshUltra-X waveform bitstream on BluSDR-90-UL device"
+     ],
+     [
+      "Xilinx Zynq XC7Z030 FPGA",
+      "",
+      "",
+      "1SBG485",
+      "1.0.0 [SDR 8.5.0]",
+      "MicroBlaze 11.0 (Rev. 4) softcore running on XC7Z030 FPGA",
+      "Running MeshUltra-X waveform bitstream on SDR-C (SDR-H2) device"
+     ]
+    ],
+    "nRows": 7,
+    "nCols": 7
+   },
+   {
+    "page": 9,
+    "index": 3,
+    "rows": [
+     [
+      "",
+      "Model",
+      "",
+      "Hardware Version",
+      "Firmware Version",
+      "Processors",
+      "Features"
+     ],
+     [
+      "",
+      "and/or Part",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "",
+      "Number",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Xilinx Zynq XC7Z030 FPGA",
+      "",
+      "",
+      "1SBG485",
+      "1.0.0 [SDR 8.5.0]",
+      "MicroBlaze 11.0 (Rev. 4) softcore running on XC7Z030 FPGA",
+      "Running MeshUltra-M waveform bitstream on SDR-M BluSDR-6 device"
+     ],
+     [
+      "Xilinx Zynq XC7Z030 FPGA",
+      "",
+      "",
+      "1SBG485",
+      "1.0.0 [SDR 8.5.0]",
+      "MicroBlaze 11.0 (Rev. 4) softcore running on XC7Z030 FPGA",
+      "Running MeshUltra-M waveform bitstream on SDR-U BluSDR-30"
+     ],
+     [
+      "Xilinx Zynq XC7Z030 FPGA",
+      "",
+      "",
+      "1SBG485",
+      "1.0.0 [SDR 8.5.0]",
+      "MicroBlaze 11.0 (Rev. 4) softcore running on XC7Z030 FPGA",
+      "Running MeshUltra-X waveform bitstream on SDR-U BluSDR-30"
+     ],
+     [
+      "Xilinx Zynq XC7Z030 FPGA",
+      "",
+      "",
+      "1SBG485",
+      "1.0.0 [SDR 8.5.0]",
+      "MicroBlaze 11.0 (Rev. 4) softcore running on XC7Z030 FPGA",
+      "Running MeshUltra-M waveform bitstream on Sentry Mesh 6161 device"
+     ],
+     [
+      "Xilinx Zynq XC7Z030 FPGA",
+      "",
+      "",
+      "1SBG485",
+      "1.0.0 [SDR 8.5.0]",
+      "MicroBlaze 11.0 (Rev. 4) softcore running on XC7Z030 FPGA",
+      "Running MeshUltra-X waveform bitstream on Sentry Mesh 6161 device"
+     ],
+     [
+      "Xilinx Zynq XC7Z030 FPGA",
+      "",
+      "",
+      "1FBG484",
+      "1.0.0 [SDR 8.5.0]",
+      "MicroBlaze 11.0 (Rev. 4) softcore running on XC7Z030 FPGA",
+      "Running MeshUltra-X waveform bitstream on D1740 NETNode BluSDR-90+ device"
+     ],
+     [
+      "Xilinx Zynq XC7Z030 FPGA",
+      "",
+      "",
+      "1FBG484",
+      "1.0.0 [SDR 8.5.0]",
+      "MicroBlaze 11.0 (Rev. 4) softcore running on XC7Z030 FPGA",
+      "Running MeshUltra-X waveform bitstream on D1740 NETNode BluSDR-90+ device"
+     ],
+     [
+      "Xilinx Zynq XC7Z030 FPGA",
+      "",
+      "",
+      "1SBG485",
+      "1.0.0 [SDR 8.5.0]",
+      "MicroBlaze 11.0 (Rev. 4) softcore running on XC7Z030 FPGA",
+      "Running MeshUltra-X waveform bitstream on IVAS (US DoD Radio) device"
+     ]
+    ],
+    "nRows": 11,
+    "nCols": 7
+   },
+   {
+    "page": 10,
+    "index": 4,
+    "rows": [
+     [
+      "",
+      "Mode",
+      "",
+      "Description",
+      "Type",
+      "Status Indicator"
+     ],
+     [
+      "",
+      "Name",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Approved mode",
+      "",
+      "",
+      "Approved mode of operation where the module utilizes the services listed in the Approved Algorithms table and Non-Approved, Allowed Algorithms with No Security Claimed table",
+      "Approved",
+      "The module always operates in the approved mode"
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 6
+   },
+   {
+    "page": 10,
+    "index": 5,
+    "rows": [
+     [
+      "",
+      "Algorithm",
+      "",
+      "",
+      "CAVP Cert",
+      "",
+      "",
+      "Properties",
+      "",
+      "",
+      "Reference",
+      ""
+     ],
+     [
+      "AES-CBC-CS2",
+      "",
+      "",
+      "A7334",
+      "",
+      "",
+      "Direction - decrypt, encrypt Key Length - 128, 256",
+      "",
+      "",
+      "SP 800-38A",
+      "",
+      ""
+     ],
+     [
+      "AES-ECB",
+      "",
+      "",
+      "A7335",
+      "",
+      "",
+      "Direction - Decrypt, Encrypt Key Length - 128, 256",
+      "",
+      "",
+      "SP 800-38A",
+      "",
+      ""
+     ],
+     [
+      "AES-ECB",
+      "",
+      "",
+      "A7336",
+      "",
+      "",
+      "Direction - Decrypt, Encrypt Key Length - 128, 256",
+      "",
+      "",
+      "SP 800-38A",
+      "",
+      ""
+     ],
+     [
+      "HMAC-SHA2- 256",
+      "",
+      "",
+      "A7334",
+      "",
+      "",
+      "Key Length - Key Length: 8-256 Increment 8",
+      "",
+      "",
+      "FIPS 198-1",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 5,
+    "nCols": 12
+   },
+   {
+    "page": 11,
+    "index": 6,
+    "rows": [
+     [
+      "",
+      "Algorithm",
+      "",
+      "",
+      "CAVP Cert",
+      "",
+      "",
+      "Properties",
+      "",
+      "",
+      "Reference",
+      ""
+     ],
+     [
+      "SHA2-256",
+      "",
+      "",
+      "A7337",
+      "",
+      "",
+      "Message Length - Message Length: 8-2048 Increment 8 Large Message Sizes - 1, 2, 4, 8",
+      "",
+      "",
+      "FIPS 180-4",
+      "",
+      ""
+     ],
+     [
+      "SHA2-256",
+      "",
+      "",
+      "A7338",
+      "",
+      "",
+      "Message Length - Message Length: 8-2048 Increment 8 Large Message Sizes - 1, 2, 4, 8",
+      "",
+      "",
+      "FIPS 180-4",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 12
+   },
+   {
+    "page": 11,
+    "index": 7,
+    "rows": [
+     [
+      "Name",
+      "Caveat",
+      "",
+      "Use and",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "Function",
+      ""
+     ],
+     [
+      "EDC- 64",
+      "Error Detection Code (EDC) 64 bits in length utilized during the authentication process. When a pin is entered during the authentication process, the module calculates its associated value to compare it with the stored result. Reference: FIPS 140- 3 IG 2.4.A",
+      "MESH SDR Cryptographic Module",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 5
+   },
+   {
+    "page": 11,
+    "index": 8,
+    "rows": [
+     [
+      "",
+      "Name",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "Description",
+      "",
+      "",
+      "Properties",
+      "",
+      "",
+      "Algorithms",
+      ""
+     ],
+     [
+      "Data Encryption/Decryption",
+      "",
+      "",
+      "BC-UnAuth",
+      "",
+      "",
+      "AES Symmetric Encryption and Decryption",
+      "",
+      "",
+      "Publication:NIST SP 800-38A",
+      "",
+      "",
+      "AES-CBC- CS2: (A7334) Key Length: 128, 256 bits AES-ECB: (A7335, A7336) Key Length: 128, 256 bits",
+      "",
+      ""
+     ],
+     [
+      "Message Digest",
+      "",
+      "",
+      "SHA",
+      "",
+      "",
+      "SHA Digest",
+      "",
+      "",
+      "Publication:FIPS 180-4",
+      "",
+      "",
+      "SHA2-256: (A7337) SHA2: SHA2- 256 (s = 256). Large",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 15
+   },
+   {
+    "page": 12,
+    "index": 9,
+    "rows": [
+     [
+      "",
+      "Name",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "Description",
+      "",
+      "",
+      "Properties",
+      "",
+      "",
+      "Algorithms",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Message Sizes: 1, 2, 4, 8gigabytes SHA2-256: (A7338) SHA2: SHA2- 256 (s = 256). Large Message Sizes: 1, 2, 4, 8gigabytes",
+      "",
+      ""
+     ],
+     [
+      "Message Authentication Code",
+      "",
+      "",
+      "MAC",
+      "",
+      "",
+      "MAC generation and verification",
+      "",
+      "",
+      "Publication:FIPS 198-1",
+      "",
+      "",
+      "HMAC-SHA2- 256: (A7334) HMAC-SHA2 [FIPS198-1: SHA2-256 (s = 256)",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 15
+   },
+   {
+    "page": 13,
+    "index": 10,
+    "rows": [
+     [
+      "Physical Port",
+      "",
+      "Logical",
+      "",
+      "Data That Passes"
+     ],
+     [
+      "",
+      "",
+      "Interface(s)",
+      "",
+      ""
+     ],
+     [
+      "Block Random Access Memory (BRAM) Register",
+      "Data Input Data Output Control Input Status Output",
+      "",
+      "",
+      "Data input, Data output, Control input and status output via the AXI data bus to an address register in BRAM"
+     ],
+     [
+      "Fips-irq line",
+      "Status Output",
+      "",
+      "",
+      "Status output is provided by the module by activating the FIPS-irq line"
+     ],
+     [
+      "VCCPINT, VCCPAUX, VCCPLL, VCCO_DDR, VCCO_MIO, VPREF, VPIN, VCCINT, VCCBRAM, VCCAUX, VCCO, VCCAUX_IO pins",
+      "Power",
+      "",
+      "",
+      "Power"
+     ],
+     [
+      "GND pins",
+      "Control Input",
+      "",
+      "",
+      "Ground for power voltage reference"
+     ]
+    ],
+    "nRows": 6,
+    "nCols": 5
+   },
+   {
+    "page": 14,
+    "index": 11,
+    "rows": [
+     [
+      "",
+      "Method",
+      "",
+      "Description",
+      "",
+      "Security",
+      "",
+      "",
+      "Strength Each",
+      "",
+      "Strength per Minute"
+     ],
+     [
+      "",
+      "Name",
+      "",
+      "",
+      "",
+      "Mechanism",
+      "",
+      "",
+      "Attempt",
+      "",
+      ""
+     ],
+     [
+      "Role Pin",
+      "",
+      "",
+      "The module requires entering a unique Role Pin to authenticate to the Crypto Officer and User roles. The module does not store the value of the Role Pin in memory but stores its associated 64-bit value after processing it an EDC. non-approved but allowed mechanism. During authentication the module checks the value of the role pin provided and compares it with 64- bit EDC value",
+      "EDC-64 value",
+      "",
+      "",
+      "The authentication mechanism uses a 64-bit PIN with 2\u2076\u2074 possible values. Since the input to the module is run through an EDC and compared exactly against a stored value. Upon a failed authentication, the module transitions into a hard error state, disallowing any further authentication attempts. Therefore, the probability of a random guess succeeding is 1/2\u2076\u2074 , and no retries are possible",
+      "",
+      "",
+      "The module enforces an effective rate of zero retries per minute. The module transitions to an error state and must be re- installed and re- instantiated (first authentication process) in case of entering an invalid pin during authentication. There is no retry window and an entirely new operational session would need to be initiated."
+     ],
+     [
+      "User Session Pin",
+      "",
+      "",
+      "In addition to the Role pin, to open a session and request cryptographic services the User will be required to provide a User Session Pin. Upon each request for cryptographic services the module will verify the User provided the correct 64-bit binary value associated with the session.",
+      "64-bit binary value",
+      "",
+      "",
+      "The authentication mechanism uses a 64-bit PIN with 2\u2076\u2074 possible values. The module compares the value to the Pin provided when the session was opened. If a valid User Session Pin is not supplied by a User upon request of a service, then an error code will be returned by the Cryptographic Module. The module closes the session and transitions into a hard error state, disallowing any further authentication attempts.",
+      "",
+      "",
+      "The module enforces an effective rate of zero retries per minute. The module transitions to an error state and must be re- installed and re- instantiated (first authentication process) in case of entering an invalid pin during authentication. There is no retry window and an entirely new operational session would need to be initiated."
+     ]
+    ],
+    "nRows": 4,
+    "nCols": 11
+   },
+   {
+    "page": 15,
+    "index": 12,
+    "rows": [
+     [
+      "",
+      "Name",
+      "",
+      "Type",
+      "",
+      "",
+      "Operator Type",
+      "",
+      "",
+      "Authentication Methods",
+      ""
+     ],
+     [
+      "Crypto Officer",
+      "",
+      "",
+      "Role",
+      "",
+      "CO",
+      "",
+      "",
+      "Role Pin",
+      "",
+      ""
+     ],
+     [
+      "User",
+      "",
+      "",
+      "Role",
+      "",
+      "User",
+      "",
+      "",
+      "Role Pin User Session Pin",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 11
+   },
+   {
+    "page": 15,
+    "index": 13,
+    "rows": [
+     [
+      "Name",
+      "",
+      "Descripti",
+      "Indicator",
+      "Inputs",
+      "Outputs",
+      "",
+      "Security",
+      "",
+      "",
+      "SSP",
+      ""
+     ],
+     [
+      "",
+      "",
+      "on",
+      "",
+      "",
+      "",
+      "",
+      "Functions",
+      "",
+      "",
+      "Access",
+      ""
+     ],
+     [
+      "Initialization",
+      "Power-up of the module and initial configurat ion of the default authentic ation data",
+      "",
+      "N/A",
+      "CO Role Pin",
+      "None",
+      "None",
+      "",
+      "",
+      "Crypto Officer - Role Pin: W,E",
+      "",
+      ""
+     ],
+     [
+      "AES Encryption/De cryption",
+      "Execute AES- ECB, AES- CBC-CS2 encrypt or decrypt operation",
+      "",
+      "FIPS_OK",
+      "Plaintext data and key/Ciph ertext data and key",
+      "Cipherte xt data/Plai ntext data",
+      "Data Encryption/De cryption",
+      "",
+      "",
+      "User - AES Key: W,E",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 4,
+    "nCols": 12
+   },
+   {
+    "page": 16,
+    "index": 14,
+    "rows": [
+     [
+      "Name",
+      "",
+      "Descripti",
+      "",
+      "Indicator",
+      "Inputs",
+      "Outputs",
+      "",
+      "Security",
+      "",
+      "",
+      "SSP",
+      ""
+     ],
+     [
+      "",
+      "",
+      "on",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Functions",
+      "",
+      "",
+      "Access",
+      ""
+     ],
+     [
+      "Module Halt",
+      "Decommi ssion or return module to factory state",
+      "",
+      "",
+      "FIPS_MB_ FAULT",
+      "None",
+      "None",
+      "None",
+      "",
+      "",
+      "User - AES Key: Z - MAC Key: Z - User Session Pin: Z - Role Pin: Z Crypto Officer - Role Pin: Z - Module MAC Reference Authentica tion Key: Z - Microblaz e FPGA MAC Reference Authentica tion Key: Z",
+      "",
+      ""
+     ],
+     [
+      "Message digest calculation",
+      "Calculate a SHA2- 256 the message digest of a given input plaintext",
+      "",
+      "",
+      "FIPS_OK",
+      "Input plaintext",
+      "Result of the messag e digest calculati on",
+      "Message Digest",
+      "",
+      "",
+      "User",
+      "",
+      ""
+     ],
+     [
+      "MAC Generation/Ve rification",
+      "Generate/ Verify a HMAC- SHA2- 256 Message Authentic ation Code",
+      "",
+      "",
+      "FIPS_OK",
+      "Plaintext data and key",
+      "Result of the MAC generati on or verificati on",
+      "Message Authentication Code",
+      "",
+      "",
+      "User - MAC Key: W,E",
+      "",
+      ""
+     ],
+     [
+      "Show Module and Version Information",
+      "Return the module",
+      "",
+      "",
+      "FIPS_OK",
+      "None",
+      "Module name",
+      "None",
+      "",
+      "",
+      "Unauthent icated",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 6,
+    "nCols": 13
+   },
+   {
+    "page": 17,
+    "index": 15,
+    "rows": [
+     [
+      "Name",
+      "",
+      "Descripti",
+      "",
+      "Indicator",
+      "Inputs",
+      "Outputs",
+      "",
+      "Security",
+      "",
+      "",
+      "SSP",
+      ""
+     ],
+     [
+      "",
+      "",
+      "on",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Functions",
+      "",
+      "",
+      "Access",
+      ""
+     ],
+     [
+      "",
+      "name and version number",
+      "",
+      "",
+      "",
+      "",
+      "and version",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Show status",
+      "Return the module status",
+      "",
+      "",
+      "N/A",
+      "None",
+      "Module status",
+      "None",
+      "",
+      "",
+      "Unauthent icated",
+      "",
+      ""
+     ],
+     [
+      "On-Demand Self-Test",
+      "Execute the self- tests automatic ally at power-up of the module",
+      "",
+      "",
+      "FIPS_OK",
+      "None",
+      "None",
+      "Data Encryption/De cryption Message Digest Message Authentication Code",
+      "",
+      "",
+      "Unauthent icated",
+      "",
+      ""
+     ],
+     [
+      "Zeroization",
+      "\u2022 Zeroize all SSPs upon module reboot. \u2022 Zeroize AES and MAC SSPs and User Session Pin with close session command s \u2022 Execute the change role pin \u2022 Execute the module halt command",
+      "",
+      "",
+      "\u2022 N/A -The module cannot output any indicator when it is rebooted. \u2022 FIPS_OK for the zeroization related to the close session commands \u2022 FIPS_OK for the zeroization related to the change role pin command \u2022 FIPS_MB_ FAULT",
+      "None",
+      "None",
+      "None",
+      "",
+      "",
+      "User - MAC Key: Z - AES Key: Z - User Session Pin: Z - Role Pin: Z Crypto Officer - Role Pin: Z - Module MAC Reference Authentica tion Key: Z - Microblaz e FPGA MAC Reference Authentica tion Key: Z",
+      "",
+      ""
+     ],
+     [
+      "Change role pin",
+      "Set a new Crypto Officer role pin or a new",
+      "",
+      "",
+      "FIPS_OK",
+      "New Crypto Officer role pin",
+      "None",
+      "None",
+      "",
+      "",
+      "Crypto Officer - Role Pin: W,Z",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 7,
+    "nCols": 13
+   },
+   {
+    "page": 18,
+    "index": 16,
+    "rows": [
+     [
+      "Name",
+      "",
+      "Descripti",
+      "",
+      "Indicator",
+      "Inputs",
+      "Outputs",
+      "",
+      "Security",
+      "",
+      "",
+      "SSP",
+      ""
+     ],
+     [
+      "",
+      "",
+      "on",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Functions",
+      "",
+      "",
+      "Access",
+      ""
+     ],
+     [
+      "",
+      "User Role Pin (When a new User role pin is created the Officer role pin is zeroized)",
+      "",
+      "",
+      "",
+      "or User Role Pin",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Firmware loading",
+      "Executed automatic ally at power-up of the module",
+      "",
+      "",
+      "FIPS_OK",
+      "Bitstrea m image of the Microblz e and firmware of module; Module MAC Referenc e authentic ation key; Microbla ze FPGA MAC Referenc e authentic ation key",
+      "None",
+      "Message Authentication Code",
+      "",
+      "",
+      "Unauthent icated - Module MAC Reference Authentica tion Key: W,E - Microblaz e FPGA MAC Reference Authentica tion Key: W,E",
+      "",
+      ""
+     ],
+     [
+      "Firmware Load test",
+      "Considere d as successfu l executed upon completio n of the Firmware loading test",
+      "",
+      "",
+      "FIPS_OK",
+      "Module MAC Referenc e authentic ation key; Microbla ze FPGA MAC Referenc e authentic ation key",
+      "None",
+      "Message Authentication Code",
+      "",
+      "",
+      "Unauthent icated - Module MAC Reference Authentica tion Key: W,E - Microblaz e FPGA MAC Reference Authentica tion Key: W,E",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 5,
+    "nCols": 13
+   },
+   {
+    "page": 22,
+    "index": 17,
+    "rows": [
+     [
+      "Mechanism",
+      "",
+      "Inspection",
+      "",
+      "Inspection Guidance"
+     ],
+     [
+      "",
+      "",
+      "Frequency",
+      "",
+      ""
+     ],
+     [
+      "Opaque covering",
+      "As often as feasible",
+      "",
+      "",
+      "Inspect perimeter and determine whether gathering of internal components are visible. If tampering is suspected, issue the halt command or power down the module immediately."
+     ],
+     [
+      "Tamper evident IC packaging",
+      "As often as feasible",
+      "",
+      "",
+      "Inspect the damage such as removing epoxy overfill, separation from the PCB of the silicon die, solder ball deterioration (diameter, pitch). If tampering is suspected, the halt command or power down the module immediately."
+     ]
+    ],
+    "nRows": 4,
+    "nCols": 5
+   },
+   {
+    "page": 24,
+    "index": 18,
+    "rows": [
+     [
+      "",
+      "Storage Area Name",
+      "Description",
+      "",
+      "Persistence",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "Type",
+      ""
+     ],
+     [
+      "BRAM",
+      "",
+      "The Block Random Access Memory (BRAM) register through which the information flows into and out of the module.",
+      "Dynamic",
+      "",
+      ""
+     ],
+     [
+      "Microblaze RAM",
+      "",
+      "Microblaze Random Access Memory where SSPs are stored into the module",
+      "Dynamic",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 4,
+    "nCols": 6
+   },
+   {
+    "page": 24,
+    "index": 19,
+    "rows": [
+     [
+      "Name",
+      "From",
+      "To",
+      "Format Type",
+      "Distributio n Type",
+      "",
+      "Entr",
+      "",
+      "SFI or Algorithm"
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "y",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Type",
+      "",
+      ""
+     ],
+     [
+      "AES Key input",
+      "Zynq Processor System located into the TOEPP but outside of the cryptograph ic boundary",
+      "BRAM; Microblaz e RAM",
+      "Plainte xt",
+      "N/A",
+      "N/A",
+      "",
+      "",
+      "Data Encryption/Decrypti on"
+     ],
+     [
+      "MAC Key input",
+      "Zynq Processor System located into the TOEPP but outside of the cryptograph ic boundary",
+      "BRAM; Microblaz e RAM",
+      "Plainte xt",
+      "N/A",
+      "N/A",
+      "",
+      "",
+      "Message Authentication Code"
+     ],
+     [
+      "User Session Pin input",
+      "Zynq Processor System located into the TOEPP but outside of the cryptograph ic boundary",
+      "BRAM; Microblaz e RAM",
+      "Plainte xt",
+      "N/A",
+      "N/A",
+      "",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 6,
+    "nCols": 9
+   },
+   {
+    "page": 25,
+    "index": 20,
+    "rows": [
+     [
+      "Name",
+      "From",
+      "To",
+      "Format Type",
+      "Distributio n Type",
+      "",
+      "Entr",
+      "",
+      "SFI or Algorithm"
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "y",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Type",
+      "",
+      ""
+     ],
+     [
+      "MAC Reference Authenticatio n Key input",
+      "Zynq Processor System located into the TOEPP but outside of the cryptograph ic boundary",
+      "BRAM, Microblaz e RAM",
+      "Plainte xt",
+      "N/A",
+      "N/A",
+      "",
+      "",
+      "Message Authentication Code"
+     ],
+     [
+      "Role pin input",
+      "Zynq Processor System located into the TOEPP but outside of the cryptograph ic boundary",
+      "BRAM, Microblaz e RAM",
+      "Plainte xt",
+      "N/A",
+      "N/A",
+      "",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 5,
+    "nCols": 9
+   },
+   {
+    "page": 25,
+    "index": 21,
+    "rows": [
+     [
+      "",
+      "Zeroization",
+      "",
+      "Description",
+      "Rationale",
+      "",
+      "Operator",
+      ""
+     ],
+     [
+      "",
+      "Method",
+      "",
+      "",
+      "",
+      "",
+      "Initiation",
+      ""
+     ],
+     [
+      "Close session",
+      "",
+      "",
+      "Zeroization of AES and MAC keys, and User Session Pin by closing sessions related to AES Encryption/Decryption and MAC generation services",
+      "Upon completion of AES encryption/decryption or MAC Generation/Verification operations, the module receives a command to close the session associated with those services and their associated keys are zeroized",
+      "User by sending close session commands",
+      "",
+      ""
+     ],
+     [
+      "Reboot",
+      "",
+      "",
+      "Zeroization of all SSPs when the module is rebooted",
+      "SSPs are procedurally zeroized by rebooting the module",
+      "Crypto Officer or User by rebooting the module",
+      "",
+      ""
+     ],
+     [
+      "Change Role",
+      "",
+      "",
+      "Zeroization of Role pin (When it is related to the CO)",
+      "Changing from Crypto Officer to User role causes the zeroization of the Crypto Officer role",
+      "Crypto Officer by executing the change role pin service to set",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 5,
+    "nCols": 8
+   },
+   {
+    "page": 26,
+    "index": 22,
+    "rows": [
+     [
+      "",
+      "Zeroization",
+      "",
+      "Description",
+      "Rationale",
+      "",
+      "Operator",
+      ""
+     ],
+     [
+      "",
+      "Method",
+      "",
+      "",
+      "",
+      "",
+      "Initiation",
+      ""
+     ],
+     [
+      "Module halting",
+      "",
+      "",
+      "eroization of all SSPs including the Role pin and User Session Pins",
+      "All the SSPs are zeroized when the module is halted in the case of error or by executing the module halt command",
+      "Crypto Officer or User by executing the module halt command",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 8
+   },
+   {
+    "page": 26,
+    "index": 23,
+    "rows": [
+     [
+      "Name",
+      "Description",
+      "",
+      "Size -",
+      "",
+      "Type - Category",
+      "Genera ted By",
+      "Establis hed By",
+      "Used By"
+     ],
+     [
+      "",
+      "",
+      "",
+      "Stren",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "gth",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "AES Key",
+      "AES Key utilized to perform encryption/decry ption operations",
+      "128, 256 - 128, 256",
+      "",
+      "",
+      "Symmetric key - CSP",
+      "",
+      "",
+      "Data Encryption/Decr yption"
+     ],
+     [
+      "MAC Key",
+      "MAC Key utilized to perform MAC generation/verifi cation operations",
+      "8, 256 - 8, 256",
+      "",
+      "",
+      "Symmetric key - CSP",
+      "",
+      "",
+      "Message Authentication Code"
+     ],
+     [
+      "Role Pin",
+      "Role pin is utilized to authenticate either the CO or user roles",
+      "64 - 64",
+      "",
+      "",
+      "Authentica tion - CSP",
+      "",
+      "",
+      "EDC-64"
+     ],
+     [
+      "User Session Pin",
+      "MAC Reference Authentication Key input",
+      "64 - 64",
+      "",
+      "",
+      "Authentica tion - CSP",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Module MAC Reference Authentica tion Key",
+      "Module MAC reference authentication key utilized to verify the integrity and authenticity of the module firmware loaded into the module at power-up",
+      "256 - 256",
+      "",
+      "",
+      "Symmetric key - CSP",
+      "",
+      "",
+      "Message Authentication Code"
+     ]
+    ],
+    "nRows": 8,
+    "nCols": 9
+   },
+   {
+    "page": 27,
+    "index": 24,
+    "rows": [
+     [
+      "Name",
+      "Description",
+      "",
+      "Size -",
+      "",
+      "Type - Category",
+      "Genera ted By",
+      "Establis hed By",
+      "Used By"
+     ],
+     [
+      "",
+      "",
+      "",
+      "Stren",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "gth",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Microblaz e FPGA MAC Reference Authentica tion Key",
+      "Microblaze FPGA MAC reference authentication key utilized to verify the integrity and authenticity of the microblaze FPGA image firmware loaded into the module at power-up",
+      "256- 256 - 256- 256",
+      "",
+      "",
+      "Symmetric key - CSP",
+      "",
+      "",
+      "Message Authentication Code"
+     ]
+    ],
+    "nRows": 4,
+    "nCols": 9
+   },
+   {
+    "page": 27,
+    "index": 25,
+    "rows": [
+     [
+      "Name",
+      "Input - Output",
+      "Storage",
+      "",
+      "Storage",
+      "",
+      "Zeroization",
+      "",
+      "Related",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "Duration",
+      "",
+      "",
+      "",
+      "SSPs",
+      ""
+     ],
+     [
+      "AES Key",
+      "AES Key input",
+      "BRAM:Plaintext Microblaze RAM:Plaintext",
+      "Until module reboot, execution of AES close session or module halting commands",
+      "",
+      "",
+      "Close session Reboot Module halting",
+      "",
+      "",
+      ""
+     ],
+     [
+      "MAC Key",
+      "MAC Key input",
+      "BRAM:Plaintext Microblaze RAM:Plaintext",
+      "Until module reboot, execution of MAC close session or module halting commands",
+      "",
+      "",
+      "Close session Reboot Module halting",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Role Pin",
+      "Role pin input",
+      "BRAM:Plaintext Microblaze RAM:Plaintext",
+      "Until module reboot, execution of the change role pin or module halting commands",
+      "",
+      "",
+      "Reboot Change Role Module halting",
+      "",
+      "",
+      ""
+     ],
+     [
+      "User Session Pin",
+      "User Session Pin input",
+      "BRAM:Plaintext Microblaze RAM:Plaintext",
+      "Until module reboot or TBD",
+      "",
+      "",
+      "Reboot Close session Module halting",
+      "",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 6,
+    "nCols": 10
+   },
+   {
+    "page": 28,
+    "index": 26,
+    "rows": [
+     [
+      "Name",
+      "Input - Output",
+      "Storage",
+      "",
+      "Storage",
+      "",
+      "Zeroization",
+      "",
+      "Related",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "Duration",
+      "",
+      "",
+      "",
+      "SSPs",
+      ""
+     ],
+     [
+      "Module MAC Reference Authentication Key",
+      "MAC Reference Authentication Key input",
+      "BRAM:Plaintext Microblaze RAM:Plaintext",
+      "Until module reboot, execution of the MAC close session or module halting command",
+      "",
+      "",
+      "Close session Reboot Module halting",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Microblaze FPGA MAC Reference Authentication Key",
+      "MAC Reference Authentication Key input",
+      "BRAM:Plaintext Microblaze RAM:Plaintext",
+      "Until module reboot, execution of the MAC close session or module halting command",
+      "",
+      "",
+      "Reboot Close session Module halting",
+      "",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 4,
+    "nCols": 10
+   },
+   {
+    "page": 29,
+    "index": 27,
+    "rows": [
+     [
+      "",
+      "Algorithm",
+      "",
+      "",
+      "Test Properties",
+      "Test Method",
+      "",
+      "",
+      "Test",
+      "",
+      "Indicator",
+      "Details"
+     ],
+     [
+      "",
+      "or Test",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      ""
+     ],
+     [
+      "HMAC- SHA2-256 (A7334)",
+      "",
+      "",
+      "256 \u2013 bit key",
+      "",
+      "KAT",
+      "",
+      "SW/FW Integrity",
+      "",
+      "",
+      "FIPS_OK",
+      "Module and Microblaze FPGA firmware images verified on every power-up by performing separate HMAC-SHA2-256 Load Tests"
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 12
+   },
+   {
+    "page": 29,
+    "index": 28,
+    "rows": [
+     [
+      "",
+      "Algorithm",
+      "",
+      "",
+      "Test Properties",
+      "Test Method",
+      "",
+      "",
+      "Test",
+      "",
+      "Indicator",
+      "Details",
+      "Conditions"
+     ],
+     [
+      "",
+      "or Test",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "AES-ECB",
+      "",
+      "",
+      "128 and 256- bit key, encrypt",
+      "",
+      "KAT",
+      "",
+      "CAST",
+      "",
+      "",
+      "FIPS_OK",
+      "Encryption",
+      "During Setup and initialization and after successful first successful User role authentication"
+     ],
+     [
+      "AES-ECB",
+      "",
+      "",
+      "128 and 256- bit key, decryp",
+      "",
+      "KAT",
+      "",
+      "CAST",
+      "",
+      "",
+      "FIPS_OK",
+      "Decryption",
+      "During Setup and initialization and after successful first successful User role authentication"
+     ],
+     [
+      "AES-CBC- CS2",
+      "",
+      "",
+      "128 and 256- bit key, encrypt",
+      "",
+      "KAT",
+      "",
+      "CAST",
+      "",
+      "",
+      "FIPS_OK",
+      "Encryption",
+      "During Setup and initialization and after successful first successful"
+     ]
+    ],
+    "nRows": 5,
+    "nCols": 13
+   },
+   {
+    "page": 30,
+    "index": 29,
+    "rows": [
+     [
+      "",
+      "Algorithm",
+      "",
+      "",
+      "Test",
+      "",
+      "",
+      "Test",
+      "",
+      "",
+      "Test",
+      "",
+      "Indicator",
+      "Details",
+      "Conditions"
+     ],
+     [
+      "",
+      "or Test",
+      "",
+      "",
+      "Properties",
+      "",
+      "",
+      "Method",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "User role authentication"
+     ],
+     [
+      "AES-CBC- CS2",
+      "",
+      "",
+      "128 and 256- bit key, decrypt",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "FIPS_OK",
+      "Decryption",
+      "During Setup and initialization and after successful first successful User role authentication"
+     ],
+     [
+      "SHA2-256",
+      "",
+      "",
+      "256-bit hash",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "FIPS_OK",
+      "Hash",
+      "During Setup and initialization and after first successful User role authentication"
+     ],
+     [
+      "HMAC- SHA2-256 (A7334)",
+      "",
+      "",
+      "256-bit key",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "FIPS_OK",
+      "MAC Generation and Verification",
+      "During Setup and initialization and after first successful User role authentication"
+     ],
+     [
+      "EDC-64",
+      "",
+      "",
+      "64-bit value",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "Critical Function",
+      "",
+      "",
+      "FIPS_OK",
+      "EDC Generation and verification",
+      "During Setup and initialization and after first successful User role authentication"
+     ],
+     [
+      "Module Firmware Load Test",
+      "",
+      "",
+      "HMAC-SHA2- 256 with Module MAC Reference authentication key",
+      "",
+      "",
+      "MAC Verification",
+      "",
+      "",
+      "SW/FW Load",
+      "",
+      "",
+      "FIPS_OK",
+      "Verification of Module firmware at Load Test",
+      "At module power-up after Setup and initialization"
+     ],
+     [
+      "Microblaze FPGA Firmware Load Test",
+      "",
+      "",
+      "HMAC-SHA2- 256 with Microblaze FPGA MAC Reference authentication key",
+      "",
+      "",
+      "MAC Verification",
+      "",
+      "",
+      "SW/FW Load",
+      "",
+      "",
+      "FIPS_OK",
+      "Verification of Microblaze FPGA firmware at Load Test",
+      "At module power-up after Setup and initialization"
+     ]
+    ],
+    "nRows": 9,
+    "nCols": 15
+   },
+   {
+    "page": 31,
+    "index": 30,
+    "rows": [
+     [
+      "",
+      "Algorithm or",
+      "",
+      "Test Method",
+      "Test Type",
+      "Period",
+      "",
+      "Periodic",
+      ""
+     ],
+     [
+      "",
+      "Test",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Method",
+      ""
+     ],
+     [
+      "HMAC-SHA2- 256 (A7334)",
+      "",
+      "",
+      "KAT",
+      "SW/FW Integrity",
+      "On Demand",
+      "Reboot, reset or power cycle",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 9
+   },
+   {
+    "page": 31,
+    "index": 31,
+    "rows": [
+     [
+      "",
+      "Algorithm or",
+      "",
+      "Test Method",
+      "Test Type",
+      "Period",
+      "",
+      "Periodic",
+      ""
+     ],
+     [
+      "",
+      "Test",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Method",
+      ""
+     ],
+     [
+      "AES-ECB",
+      "",
+      "",
+      "KAT",
+      "CAST",
+      "On Demand",
+      "Reboot, reset or power cycle",
+      "",
+      ""
+     ],
+     [
+      "AES-ECB",
+      "",
+      "",
+      "KAT",
+      "CAST",
+      "On Demand",
+      "Reboot, reset or power cycle",
+      "",
+      ""
+     ],
+     [
+      "AES-CBC-CS2",
+      "",
+      "",
+      "KAT",
+      "CAST",
+      "On Demand",
+      "Reboot, reset or power cycle",
+      "",
+      ""
+     ],
+     [
+      "AES-CBC-CS2",
+      "",
+      "",
+      "KAT",
+      "CAST",
+      "On Demand",
+      "Reboot, reset or power cycle",
+      "",
+      ""
+     ],
+     [
+      "SHA2-256",
+      "",
+      "",
+      "KAT",
+      "CAST",
+      "On Demand",
+      "Reboot, reset or power cycle",
+      "",
+      ""
+     ],
+     [
+      "HMAC-SHA2- 256 (A7334)",
+      "",
+      "",
+      "KAT",
+      "CAST",
+      "On Demand",
+      "Reboot, reset or power cycle",
+      "",
+      ""
+     ],
+     [
+      "EDC-64",
+      "",
+      "",
+      "KAT",
+      "Critical Function",
+      "On Demand",
+      "Reboot, reset or power cycle",
+      "",
+      ""
+     ],
+     [
+      "Module Firmware Load Test",
+      "",
+      "",
+      "MAC Verification",
+      "SW/FW Load",
+      "On Demand",
+      "Reboot, reset or power cycle",
+      "",
+      ""
+     ],
+     [
+      "Microblaze FPGA Firmware Load Test",
+      "",
+      "",
+      "MAC Verification",
+      "SW/FW Load",
+      "On Demand",
+      "Reboot, reset or power cycle",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 11,
+    "nCols": 9
+   },
+   {
+    "page": 32,
+    "index": 32,
+    "rows": [
+     [
+      "Name",
+      "Description",
+      "Conditions",
+      "",
+      "Recovery",
+      "",
+      "Indicator"
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "Method",
+      "",
+      ""
+     ],
+     [
+      "Halt state",
+      "The module is halted in case of error",
+      "(1) Failure in SW/FW Load Test, second execution of Cryptographic algorithm KATs, EDC-64 KAT and CO/User authentication or normal operation. (2) First execution of Cryptographic algorithm KATs",
+      "The module can only recover the normal operation after a module reset or reboot",
+      "",
+      "",
+      "(1) Status is set to \u201chalt\u201d, the module is halted and the module outputs the FIPS_MB_FAULT error. (2) Status is set to \u201chalt\u201d, the module is halted, and the module outputs the following error codes: \u2022 FIPS_KAT_HASH64_FAIL in case of error in the EDC-64 KAT \u2022 FIPS_KAT_SHA2_FAIL in case of error in the SHA2-256 KAT \u2022 FIPS_KAT_SHA2_HMAC_FAIL in case of error in the HMAC-SHA256 KAT \u2022 FIPS_KAT_AES_FAIL in case of error in the ECB and CBC-CS2 encryption/decryption KATs"
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 7
+   }
+  ],
+  "services": [],
+  "portsAndInterfaces": [],
+  "approvedAlgorithmsDetailed": [],
+  "sensitiveSecurityParameters": [],
+  "securityLevels": [],
+  "revisionHistory": [],
+  "figures": [],
+  "tableProfiles": [],
+  "pdfTablesSha256": "254937c4b8b910a5c5eaa24ed5b1267b95dcac627679d6de7582e13dde24f030"
+ },
+ "extraction": {
+  "level": "metadata+text",
+  "tables": false
+ }
+}

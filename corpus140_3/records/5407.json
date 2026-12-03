@@ -1,0 +1,2530 @@
+{
+ "certNumber": 5407,
+ "schemaVersion": "1.0-metadata",
+ "source": {
+  "certificateUrl": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5407",
+  "securityPolicyUrl": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5407.pdf",
+  "securityPolicyPdfSha256": "29a9e945becbae9d853c1dac86b08090134be17942e66229496ea0eae154b93f"
+ },
+ "certificate": {
+  "approvedAlgorithms": [
+   {
+    "name": "RSA SigVer (FIPS186-4)",
+    "acvpValidationId": 36377,
+    "acvpCert": "A3767"
+   },
+   {
+    "name": "RSA SigVer (FIPS186-4)",
+    "acvpValidationId": 36378,
+    "acvpCert": "A3768"
+   },
+   {
+    "name": "RSA SigVer (FIPS186-4)",
+    "acvpValidationId": 36618,
+    "acvpCert": "A4008"
+   },
+   {
+    "name": "RSA SigVer (FIPS186-4)",
+    "acvpValidationId": 36619,
+    "acvpCert": "A4009"
+   },
+   {
+    "name": "SHA-1",
+    "acvpValidationId": 36618,
+    "acvpCert": "A4008"
+   },
+   {
+    "name": "SHA-1",
+    "acvpValidationId": 36619,
+    "acvpCert": "A4009"
+   },
+   {
+    "name": "SHA2-256",
+    "acvpValidationId": 36618,
+    "acvpCert": "A4008"
+   },
+   {
+    "name": "SHA2-256",
+    "acvpValidationId": 36619,
+    "acvpCert": "A4009"
+   },
+   {
+    "name": "SHA2-384",
+    "acvpValidationId": 36618,
+    "acvpCert": "A4008"
+   },
+   {
+    "name": "SHA2-384",
+    "acvpValidationId": 36619,
+    "acvpCert": "A4009"
+   },
+   {
+    "name": "SHA2-512",
+    "acvpValidationId": 36618,
+    "acvpCert": "A4008"
+   },
+   {
+    "name": "SHA2-512",
+    "acvpValidationId": 36619,
+    "acvpCert": "A4009"
+   }
+  ],
+  "moduleName": "Secure Kernel Code Integrity",
+  "standard": "FIPS 140-3",
+  "status": "Active",
+  "sunsetDate": "8/19/2031",
+  "caveat": "When installed, initialized and configured as specified in Section 11.1 of the Security Policy. When operated in approved mode with module Windows OS Loader validated to FIPS 140-3 under Cert. #5405 operating in approved mode. No assurance of minimum security of SSPs (e.g., keys, bit strings) that are externally loaded, or of SSPs established with externally loaded SSPs",
+  "moduleType": "Software",
+  "embodiment": "MultiChipStand",
+  "description": null,
+  "overallLevel": 1,
+  "testedConfigurations": [],
+  "vendor": {
+   "name": "Microsoft Corporation",
+   "addressLines": [
+    "One Microsoft Way",
+    "Redmond, WA 98052-6399",
+    "USA"
+   ]
+  },
+  "validationHistory": [
+   {
+    "date": "8/20/2026",
+    "type": "Initial",
+    "lab": "Leidos Accredited Testing & Evaluation (AT&E) Lab"
+   },
+   {
+    "date": "9/17/2026",
+    "type": "Update",
+    "lab": "Leidos Accredited Testing & Evaluation (AT&E) Lab"
+   }
+  ],
+  "hardwareVersions": [],
+  "firmwareVersions": [],
+  "softwareVersions": [],
+  "allowedAlgorithms": [],
+  "securityLevelExceptions": []
+ },
+ "securityPolicy": {
+  "standard": "FIPS 140-3",
+  "pageCount": 36,
+  "sections": [],
+  "tables": [
+   {
+    "page": 1,
+    "index": 0,
+    "rows": [
+     [
+      "Prepared By",
+      "",
+      "",
+      "Microsoft Corporation One Microsoft Way Redmond, WA 98052-6399"
+     ],
+     [
+      "",
+      "Document Version Number",
+      "",
+      "1.0"
+     ],
+     [
+      "",
+      "Updated On",
+      "",
+      "May 4, 2026"
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 4
+   },
+   {
+    "page": 6,
+    "index": 1,
+    "rows": [
+     [
+      "",
+      "Section",
+      "",
+      "",
+      "Title",
+      "",
+      "",
+      "Security Level",
+      ""
+     ],
+     [
+      "1",
+      "",
+      "",
+      "General",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "2",
+      "",
+      "",
+      "Cryptographic module specification",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "3",
+      "",
+      "",
+      "Cryptographic module interfaces",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "4",
+      "",
+      "",
+      "Roles, services, and authentication",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "5",
+      "",
+      "",
+      "Software/Firmware security",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "6",
+      "",
+      "",
+      "Operational environment",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "7",
+      "",
+      "",
+      "Physical security",
+      "",
+      "",
+      "N/A",
+      "",
+      ""
+     ],
+     [
+      "8",
+      "",
+      "",
+      "Non-invasive security",
+      "",
+      "",
+      "N/A",
+      "",
+      ""
+     ],
+     [
+      "9",
+      "",
+      "",
+      "Sensitive security parameter management",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "10",
+      "",
+      "",
+      "Self-tests",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "11",
+      "",
+      "",
+      "Life-cycle assurance",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "12",
+      "",
+      "",
+      "Mitigation of other attacks",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "Overall Level",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 14,
+    "nCols": 9
+   },
+   {
+    "page": 7,
+    "index": 2,
+    "rows": [
+     [
+      "",
+      "Software Component",
+      "",
+      "Description",
+      ""
+     ],
+     [
+      "SKCI.DLL",
+      "",
+      "",
+      "Binary file that contains the module.",
+      ""
+     ]
+    ],
+    "nRows": 2,
+    "nCols": 5
+   },
+   {
+    "page": 8,
+    "index": 3,
+    "rows": [
+     [
+      "",
+      "Windows Product",
+      "",
+      "",
+      "Build",
+      "",
+      "",
+      "Edition(s) in Scope",
+      ""
+     ],
+     [
+      "Windows 11 version 22H2",
+      "",
+      "",
+      "10.0.22621.1",
+      "",
+      "",
+      "",
+      "Enterprise Edition",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Home Edition",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "IoT Enterprise Edition",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Pro Edition",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Education Edition",
+      ""
+     ],
+     [
+      "Windows Server 2022",
+      "",
+      "",
+      "10.0.20348.1668 (including the March 2023 updates)",
+      "",
+      "",
+      "",
+      "Standard Edition",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Datacenter Edition",
+      ""
+     ]
+    ],
+    "nRows": 8,
+    "nCols": 9
+   },
+   {
+    "page": 9,
+    "index": 4,
+    "rows": [
+     [
+      "Package or File Name",
+      "",
+      "Software/ Firmware",
+      "",
+      "Features",
+      "Integrity Test"
+     ],
+     [
+      "",
+      "",
+      "Version",
+      "",
+      "",
+      ""
+     ],
+     [
+      "SKCI.DLL (Windows 11 version 22H2)",
+      "Windows 11 version 22H2, build 10.0.22621.1",
+      "",
+      "",
+      "N/A",
+      "Yes"
+     ],
+     [
+      "SKCI.DLL (Windows Server 2022)",
+      "Windows Server 2022, build 10.0.20348.1668",
+      "",
+      "",
+      "N/A",
+      "Yes"
+     ]
+    ],
+    "nRows": 4,
+    "nCols": 6
+   },
+   {
+    "page": 9,
+    "index": 5,
+    "rows": [
+     [
+      "Operating System",
+      "",
+      "Hardware",
+      "",
+      "Processors",
+      "PAA/PAI",
+      "",
+      "Hypervisor",
+      "",
+      "Version(s)"
+     ],
+     [
+      "",
+      "",
+      "Platform",
+      "",
+      "",
+      "",
+      "",
+      "or Host OS",
+      "",
+      ""
+     ],
+     [
+      "Windows 11 version 22H2, Education Edition",
+      "Dell Latitude 7420",
+      "",
+      "",
+      "11th Gen Intel Core i7-1185G7",
+      "No",
+      "N/A",
+      "",
+      "",
+      "Windows 11 version 22H2, build 10.0.22621.1"
+     ],
+     [
+      "Windows 11 version 22H2, Enterprise Edition",
+      "Microsoft Surface Laptop 5",
+      "",
+      "",
+      "12th Gen Intel Core i7-1265U",
+      "No",
+      "N/A",
+      "",
+      "",
+      "Windows 11 version 22H2, build 10.0.22621.1"
+     ],
+     [
+      "Windows 11 version 22H2, Home Edition",
+      "Microsoft Surface Laptop 5",
+      "",
+      "",
+      "12th Gen Intel Core i7-1265U",
+      "No",
+      "N/A",
+      "",
+      "",
+      "Windows 11 version 22H2, build 10.0.22621.1"
+     ],
+     [
+      "Windows 11 version 22H2, IoT Enterprise Edition",
+      "Microsoft Surface Laptop 5",
+      "",
+      "",
+      "12th Gen Intel Core i7-1265U",
+      "No",
+      "N/A",
+      "",
+      "",
+      "Windows 11 version 22H2, build 10.0.22621.1"
+     ],
+     [
+      "Windows 11 version 22H2, Pro Edition",
+      "HP ZBook Power G8",
+      "",
+      "",
+      "11th Gen Intel Core i5-11500H",
+      "No",
+      "N/A",
+      "",
+      "",
+      "Windows 11 version 22H2, build 10.0.22621.1"
+     ],
+     [
+      "Windows Server 2022 Datacenter, including the March 2023 Updates",
+      "Dell PowerEdge R640",
+      "",
+      "",
+      "Intel Xeon Gold 6130",
+      "No",
+      "N/A",
+      "",
+      "",
+      "Windows Server 2022, build 10.0.20348.1668"
+     ],
+     [
+      "Windows Server 2022 Standard, including the March 2023 Updates",
+      "Dell PowerEdge R640",
+      "",
+      "",
+      "Intel Xeon Gold 6130",
+      "No",
+      "N/A",
+      "",
+      "",
+      "Windows Server 2022, build 10.0.20348.1668"
+     ]
+    ],
+    "nRows": 9,
+    "nCols": 10
+   },
+   {
+    "page": 9,
+    "index": 6,
+    "rows": [
+     [
+      "",
+      "Operating System",
+      "",
+      "",
+      "Hardware Platform",
+      ""
+     ],
+     [
+      "Any Microsoft operating system which is a relabeled version of the operating systems listed in section 2.2.",
+      "",
+      "",
+      "Any UEFI-based x64 computer.",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 2,
+    "nCols": 6
+   },
+   {
+    "page": 10,
+    "index": 7,
+    "rows": [
+     [
+      "",
+      "Mode",
+      "",
+      "Description",
+      "Type",
+      "Status Indicator"
+     ],
+     [
+      "",
+      "Name",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Approved Mode",
+      "",
+      "",
+      "Normal operation of the computer, Windows OS, and module. This is the only mode claimed by the module.",
+      "Approved",
+      "Successful completion of any of the module's services (see Section 3.4.1 Secure Kernel Code Integrity Export Functions and Section 4.3 Approved Services)."
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 6
+   },
+   {
+    "page": 10,
+    "index": 8,
+    "rows": [
+     [
+      "",
+      "Algorithm",
+      "",
+      "",
+      "CAVP Cert",
+      "",
+      "",
+      "Properties",
+      "",
+      "",
+      "Reference"
+     ],
+     [
+      "RSA SigVer (FIPS186-4)",
+      "",
+      "",
+      "A3767",
+      "",
+      "",
+      "Signature Type - PKCS 1.5 Modulo - 2048",
+      "",
+      "",
+      "FIPS 186-4",
+      ""
+     ],
+     [
+      "RSA SigVer (FIPS186-4)",
+      "",
+      "",
+      "A3768",
+      "",
+      "",
+      "Signature Type - PKCS 1.5 Modulo - 2048",
+      "",
+      "",
+      "FIPS 186-4",
+      ""
+     ],
+     [
+      "SHA2-256",
+      "",
+      "",
+      "A4008",
+      "",
+      "",
+      "Message Length - Message Length: 0-65536 Increment 8",
+      "",
+      "",
+      "FIPS 180-4",
+      ""
+     ],
+     [
+      "SHA2-256",
+      "",
+      "",
+      "A4009",
+      "",
+      "",
+      "Message Length - Message Length: 0-65536 Increment 8",
+      "",
+      "",
+      "FIPS 180-4",
+      ""
+     ]
+    ],
+    "nRows": 5,
+    "nCols": 11
+   },
+   {
+    "page": 11,
+    "index": 9,
+    "rows": [
+     [
+      "",
+      "Algorithm",
+      "",
+      "",
+      "CAVP Cert",
+      "",
+      "",
+      "Properties",
+      "",
+      "",
+      "Reference",
+      ""
+     ],
+     [
+      "RSA SigVer (FIPS186-4)",
+      "",
+      "",
+      "A4008",
+      "",
+      "",
+      "Signature Type - PKCS 1.5 Modulo - 1024, 2048, 3072, 4096",
+      "",
+      "",
+      "FIPS 186-4",
+      "",
+      ""
+     ],
+     [
+      "RSA SigVer (FIPS186-4)",
+      "",
+      "",
+      "A4009",
+      "",
+      "",
+      "Signature Type - PKCS 1.5 Modulo - 1024, 2048, 3072, 4096",
+      "",
+      "",
+      "FIPS 186-4",
+      "",
+      ""
+     ],
+     [
+      "SHA-1",
+      "",
+      "",
+      "A4008",
+      "",
+      "",
+      "Message Length - Message Length: 0-65536 Increment 8",
+      "",
+      "",
+      "FIPS 180-4",
+      "",
+      ""
+     ],
+     [
+      "SHA-1",
+      "",
+      "",
+      "A4009",
+      "",
+      "",
+      "Message Length - Message Length: 0-65536 Increment 8",
+      "",
+      "",
+      "FIPS 180-4",
+      "",
+      ""
+     ],
+     [
+      "SHA2-256",
+      "",
+      "",
+      "A4008",
+      "",
+      "",
+      "Message Length - Message Length: 0-65536 Increment 8",
+      "",
+      "",
+      "FIPS 180-4",
+      "",
+      ""
+     ],
+     [
+      "SHA2-256",
+      "",
+      "",
+      "A4009",
+      "",
+      "",
+      "Message Length - Message Length: 0-65536 Increment 8",
+      "",
+      "",
+      "FIPS 180-4",
+      "",
+      ""
+     ],
+     [
+      "SHA2-384",
+      "",
+      "",
+      "A4008",
+      "",
+      "",
+      "Message Length - Message Length: 0-65536 Increment 8",
+      "",
+      "",
+      "FIPS 180-4",
+      "",
+      ""
+     ],
+     [
+      "SHA2-384",
+      "",
+      "",
+      "A4009",
+      "",
+      "",
+      "Message Length - Message Length: 0-65536 Increment 8",
+      "",
+      "",
+      "FIPS 180-4",
+      "",
+      ""
+     ],
+     [
+      "SHA2-512",
+      "",
+      "",
+      "A4008",
+      "",
+      "",
+      "Message Length - Message Length: 0-65536 Increment 8",
+      "",
+      "",
+      "FIPS 180-4",
+      "",
+      ""
+     ],
+     [
+      "SHA2-512",
+      "",
+      "",
+      "A4009",
+      "",
+      "",
+      "Message Length - Message Length: 0-65536 Increment 8",
+      "",
+      "",
+      "FIPS 180-4",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 11,
+    "nCols": 12
+   },
+   {
+    "page": 12,
+    "index": 10,
+    "rows": [
+     [
+      "",
+      "Name",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "Description",
+      "",
+      "",
+      "Properties",
+      "",
+      "Algorithms",
+      ""
+     ],
+     [
+      "DigSig-Legacy",
+      "",
+      "",
+      "DigSig-SigVer",
+      "",
+      "",
+      "Legacy RSA signature verification used by the Verify the Integrity of Executable Code service to verify integrity of digitally signed drivers and other binary components of the OS. SHA secure hash functions support this by verifying the RSA signature.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "RSA SigVer (FIPS186-4): (A4008, A4009) Modulus Size: 1024 bits SHA-1: (A4008, A4009) SHA Size: 160 bits",
+      ""
+     ],
+     [
+      "DigSig1",
+      "",
+      "",
+      "DigSig-SigVer",
+      "",
+      "",
+      "RSA signature verification used by the Verify the Integrity of Executable Code service to verify integrity of digitally signed drivers and other binary components of the OS. SHA secure hash functions support this by verifying the RSA signature.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "RSA SigVer (FIPS186-4): (A4008, A4009) Modulus Size: 2048, 3072, and 4096 bits SHA2-256: (A4008, A4009) SHA Size: 256 bits SHA2-384: (A4008, A4009) SHA Size: 384 bits SHA2-512: (A4008, A4009) SHA Size: 512 bits",
+      ""
+     ],
+     [
+      "DigSig2",
+      "",
+      "",
+      "DigSig-SigVer",
+      "",
+      "",
+      "RSA signature verification used for the module pre- operational software integrity check only, executed by the [EVM] OS Loader module (IG 1.A Documentation Requirements 5). SHA secure hash functions support this by verifying the RSA signature.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "RSA SigVer (FIPS186-4): (A3767, A3768) Modulus Size: 2048 bits SHA2-256: (A4008, A4009) SHA Size: 256 bits",
+      ""
+     ]
+    ],
+    "nRows": 4,
+    "nCols": 14
+   },
+   {
+    "page": 13,
+    "index": 11,
+    "rows": [
+     [
+      "",
+      "Name",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "Description",
+      "",
+      "",
+      "Properties",
+      "",
+      "Algorithms",
+      ""
+     ],
+     [
+      "SHS1",
+      "",
+      "",
+      "SHA",
+      "",
+      "",
+      "Secure hash functions used by the Verify the Integrity of Executable Code service.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "SHA2-256: (A4008, A4009) SHA Size: 256 bits SHA2-384: (A4008, A4009) SHA Size: 384 bits SHA2-512: (A4008, A4009) SHA Size: 512 bits",
+      ""
+     ],
+     [
+      "SHS2",
+      "",
+      "",
+      "SHA",
+      "",
+      "",
+      "Secure hash function used for the module pre-operational software integrity check only, executed by the [EVM] OS Loader module (IG 1.A Documentation Requirements 5).",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "SHA2-256: (A4008, A4009) SHA Size: 256 bits",
+      ""
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 14
+   },
+   {
+    "page": 15,
+    "index": 12,
+    "rows": [
+     [
+      "",
+      "Physical",
+      "",
+      "",
+      "Logical",
+      "",
+      "Data That Passes"
+     ],
+     [
+      "",
+      "Port",
+      "",
+      "",
+      "Interface(s)",
+      "",
+      ""
+     ],
+     [
+      "N/A",
+      "",
+      "",
+      "Data Input",
+      "",
+      "",
+      "The Data Input Interface for the module is the set of exported and callable functions listed in section 3.4.1 Secure Kernel Code Integrity Export Functions, with the exception of the initialization and status functions. Data and options are passed to the interface as input parameters to the export functions. Data Input is kept separate from Control Input by passing Data Input in separate parameters from Control Input."
+     ],
+     [
+      "N/A",
+      "",
+      "",
+      "Data Output",
+      "",
+      "",
+      "The Data Output Interface for the module is the set of exported and callable functions listed in section 3.4.1 Secure Kernel Code Integrity Export Functions, with the exception of the initialization and status functions. Data is returned to the function\u2019s caller via output parameters."
+     ],
+     [
+      "N/A",
+      "",
+      "",
+      "Control Input",
+      "",
+      "",
+      "The module Control Input Interface consists of the exported functions. Options for control operations are passed as input parameters to the export functions."
+     ],
+     [
+      "N/A",
+      "",
+      "",
+      "Status Output",
+      "",
+      "",
+      "The Status Output Interface for the module consists of the exported and callable functions listed in section 3.4.1 Secure Kernel Code Integrity Export Functions. The status information is returned to the caller as the return value of each function (for example, STATUS_SUCCESS, STATUS_UNSUCCESSFUL, STATUS_INVALID_IMAGE_HASH)."
+     ],
+     [
+      "N/A",
+      "",
+      "",
+      "Power",
+      "",
+      "",
+      "N/A"
+     ]
+    ],
+    "nRows": 7,
+    "nCols": 7
+   },
+   {
+    "page": 15,
+    "index": 13,
+    "rows": [
+     [
+      "",
+      "Function",
+      "",
+      "",
+      "Description",
+      ""
+     ],
+     [
+      "SkciInitialize",
+      "",
+      "",
+      "SkciInitialize is the function exported by SKCI for initializing the Secure Kernel version of Code Integrity. During this call, SKCI will get its configuration data from the Secure Kernel loader. See Self-Tests for information regarding cryptographic self-tests. If a self-test fails, SkciInitialize returns STATUS_INVALID_IMAGE_HASH.",
+      "",
+      ""
+     ],
+     [
+      "SkciCreateCodeCatalog",
+      "",
+      "",
+      "This function is called to create a code catalog object. The specified address range corresponds to a secure allocation object. It returns a catalog object. The secure allocation must be freed by SKCI when the catalog object is deleted.",
+      "",
+      ""
+     ],
+     [
+      "SkciCreateSecureImage",
+      "",
+      "",
+      "This function is called when a new secure image section is created. It creates a context for validating an image. The caller specifies the type of hash algorithm that should be used to validate the image. It returns a pointer to the validation context, which is a state block.",
+      "",
+      ""
+     ],
+     [
+      "SkciValidateImageData",
+      "",
+      "",
+      "This function is called to validate image data. When called for a file-hashed file that is still in the loading state, it is expected to generate the contents of page hashes. When in this mode, it will return STATUS_SUCCESS upon success. When page hashes are no-longer being generated and instead, page hashes have been used to verify the supplied pages, STATUS_VALID_IMAGE_HASH will be returned upon success.",
+      "",
+      ""
+     ],
+     [
+      "SkciValidateDynamicCodePages",
+      "",
+      "",
+      "This function is called to validate dynamic code pages that were not part of a signed image.",
+      "",
+      ""
+     ],
+     [
+      "SkciFinalizeSecureImageHash",
+      "",
+      "",
+      "This function is called to finalize (complete) the hash of a secure image. It returns the file or page hash of the image.",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 7,
+    "nCols": 6
+   },
+   {
+    "page": 16,
+    "index": 14,
+    "rows": [
+     [
+      "",
+      "Function",
+      "",
+      "",
+      "Description",
+      ""
+     ],
+     [
+      "SkciFinishImageValidation",
+      "",
+      "",
+      "This function is called when initial validation of the image is complete. It completes the image validation process. The function is responsible to verify that the contents of the image header and/or file hash are correct, and, if successful, should update the image state to enable subsequent validation using page hashes. It is responsible for verifying that the data is verified by the page hashes for the resource section only. It returns information about the signing level; how the image is signed; the catalog ID used to validate the image; the algorithm with which a hash must be recalculated, if necessary; and the type of image the pages may be mapped into.",
+      "",
+      ""
+     ],
+     [
+      "SkciFreeImageContext",
+      "",
+      "",
+      "This function is called when a secure image is unloaded and the context is to be freed.",
+      "",
+      ""
+     ],
+     [
+      "SkciTransferVersionResource",
+      "",
+      "",
+      "This function is called to process the supplied version resource for an image, so that version data can be used during SkciFinishImageValidation.",
+      "",
+      ""
+     ],
+     [
+      "SkciMatchHotPatch",
+      "",
+      "",
+      "This routine compares an image hash with the CI data embedded in a hot patch to determine whether the image matches the expected hash.",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 5,
+    "nCols": 6
+   },
+   {
+    "page": 16,
+    "index": 15,
+    "rows": [
+     [
+      "",
+      "Name",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "Operator Type",
+      "",
+      "",
+      "Authentication Methods",
+      ""
+     ],
+     [
+      "Cryptographic Officer (CO)",
+      "",
+      "",
+      "Role",
+      "",
+      "",
+      "CO",
+      "",
+      "",
+      "None",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 2,
+    "nCols": 12
+   },
+   {
+    "page": 17,
+    "index": 16,
+    "rows": [
+     [
+      "Name",
+      "Descriptio n",
+      "Indicator",
+      "Inputs",
+      "Outputs",
+      "",
+      "Security",
+      "",
+      "SSP Access"
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Functio",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "ns",
+      "",
+      ""
+     ],
+     [
+      "Perform Cryptograp hic Algorithm Self-Tests",
+      "The module provides a power-up self-test service that is automaticall y executed.",
+      "Self-test success is indicated by module and algorithm availability; failure is indicated by an error.",
+      "Executed when the SkciInitialize() function is called and input parameters are provided.",
+      "If any self-test fails, the module will not load and a failure status, STATUS_INVALID_IMAGE_ HASH, is returned and the computer will not complete the boot process. Otherwise, STATUS_SUCCESS is returned and the boot process completes.",
+      "DigSig1 DigSig- Legacy SHS1",
+      "",
+      "",
+      "Cryptograp hic Officer (CO)"
+     ],
+     [
+      "Perform Pre- Operational Software Integrity Test [EVM]",
+      "The pre- operational integrity test is executed by the [EVM] OS Loader (IG 1.A Documentat ion Requiremen ts 5).",
+      "Integrity test success is indicated by module and algorithm availability; failure is indicated by an error.",
+      "This service is fully automatic and executed before the Secure Kernel Code Integrity module is loaded into memory.",
+      "The availability of the module is the service output. See section 10 Self-Tests for more information.",
+      "DigSig2 SHS2",
+      "",
+      "",
+      "Cryptograp hic Officer (CO)"
+     ]
+    ],
+    "nRows": 5,
+    "nCols": 9
+   },
+   {
+    "page": 18,
+    "index": 17,
+    "rows": [
+     [
+      "Name",
+      "Descriptio n",
+      "Indicator",
+      "Inputs",
+      "Outputs",
+      "",
+      "Security",
+      "",
+      "SSP Access"
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Functio",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "ns",
+      "",
+      ""
+     ],
+     [
+      "Perform Zeroization",
+      "Zeroizes cryptographi c material.",
+      "SSPs are zeroized. See Section 9.3 SSP Zeroization Methods for more information.",
+      "Procedural zeroization executed by the user as described in section 9.3 SSP Zeroization Methods.",
+      "The SSPs in non-volatile storage are zeroized.",
+      "DigSig1 DigSig- Legacy DigSig2 SHS1 SHS2",
+      "",
+      "",
+      "Cryptograp hic Officer (CO) - Embedded RSA Signatures for Secure Kernel Code Integrity to Evaluate: Z - Embedded X.509 Certificate for SKCI.DLL (This is not an SSP): Z - Hash Value for SKCI.DLL (This is not an SSP): Z - Hash Values for Secure Kernel Code Integrity to Evaluate: Z"
+     ]
+    ],
+    "nRows": 4,
+    "nCols": 9
+   },
+   {
+    "page": 19,
+    "index": 18,
+    "rows": [
+     [
+      "Name",
+      "Descriptio n",
+      "Indicator",
+      "Inputs",
+      "Outputs",
+      "",
+      "Security",
+      "",
+      "SSP Access"
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Functio",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "ns",
+      "",
+      ""
+     ],
+     [
+      "Show Status",
+      "Implicit in module initialization and status messages returned with function calls.",
+      "Operational status is indicated by successfully initializing the module using SkciInitialize and success status messages using the binary integrity verification functions.",
+      "Executed when any of the exported functions is called and input parameters are provided. For more information on the functions, see section 3.4 Additional Information.",
+      "Status is output across the module\u2019s Status Output logical interface.",
+      "None",
+      "",
+      "",
+      "Cryptograp hic Officer (CO)"
+     ],
+     [
+      "Show Version",
+      "Provides the module version number.",
+      "Version information is provided in the Portable Executable (PE) header of each module binary. The PE header contains Windows-specific fields such as the major and minor version (10.0.22621.1 for Windows 11 and 10.0.20348.1668 for Windows Server). See the PE Format public documentation published on https://learn.microsoft .com for more information.",
+      "Module binary file.",
+      "Version information is embedded in the PE header of the binary.",
+      "None",
+      "",
+      "",
+      "Cryptograp hic Officer (CO)"
+     ]
+    ],
+    "nRows": 5,
+    "nCols": 9
+   },
+   {
+    "page": 20,
+    "index": 19,
+    "rows": [
+     [
+      "Name",
+      "Descriptio n",
+      "Indicator",
+      "Inputs",
+      "Outputs",
+      "",
+      "Security",
+      "",
+      "SSP Access"
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Functio",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "ns",
+      "",
+      ""
+     ],
+     [
+      "Verify the Integrity of Executable Code",
+      "This service is called by the Windows secure kernel to verify the integrity of digitally signed drivers and other critical binary components of the operating system.",
+      "Results of the integrity check are returned via the functions detailed in Section 3.4 Additional Information.",
+      "Executed when one of the following functions is called and input parameters are provided \u2013 for more information on the functions, see 3.4 Additional Information: SkciCreateCodeCatalog() SkciCreateSecureImage() SkciValidateImageDataSkciValidateDynamicCo dePages() SkciFinalizeSecureImageHash() SkciFinishImageValidation() SkciFreeImageContext() SkciTransferVersionResource() SkciMatchHotPatch()",
+      "The cryptographic operation is completed, and status is returned.",
+      "DigSig1 DigSig- Legacy SHS1",
+      "",
+      "",
+      "Cryptograp hic Officer (CO) - Embedded RSA Signatures for Secure Kernel Code Integrity to Evaluate: W,E - Hash Values for Secure Kernel Code Integrity to Evaluate: W,E"
+     ]
+    ],
+    "nRows": 4,
+    "nCols": 9
+   },
+   {
+    "page": 21,
+    "index": 20,
+    "rows": [
+     [
+      "EVM Name",
+      "CMVP Certificate",
+      "Version Details"
+     ],
+     [
+      "Windows OS Loader (Windows 11 v 22H2 and Windows Server 2022)",
+      "#5405",
+      "Windows 11 version 22H2, build 10.0.22621.1 Windows Server 2022, build 10.0.20348.1668"
+     ]
+    ],
+    "nRows": 2,
+    "nCols": 3
+   },
+   {
+    "page": 23,
+    "index": 21,
+    "rows": [
+     [
+      "",
+      "Storage",
+      "",
+      "Description",
+      "Persistence Type"
+     ],
+     [
+      "",
+      "Area",
+      "",
+      "",
+      ""
+     ],
+     [
+      "",
+      "Name",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Hard Disk",
+      "",
+      "",
+      "Persistent SSPs are stored on the operating system volume (see: Hard Disk in the block diagram).",
+      "Static"
+     ],
+     [
+      "RAM",
+      "",
+      "",
+      "Volatile SSPs are temporarily stored in the computer\u2019s memory while the module is powered-on (see: RAM in the block diagram).",
+      "Dynamic"
+     ]
+    ],
+    "nRows": 5,
+    "nCols": 5
+   },
+   {
+    "page": 23,
+    "index": 22,
+    "rows": [
+     [
+      "Name",
+      "From",
+      "To",
+      "",
+      "Format",
+      "",
+      "Distribution Type",
+      "",
+      "",
+      "Entry",
+      "",
+      "",
+      "SFI or",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "Algorithm",
+      ""
+     ],
+     [
+      "Input from non-encrypted non-volatile storage",
+      "Hard Disk",
+      "RAM",
+      "Plaintext",
+      "",
+      "",
+      "Manual",
+      "",
+      "Electronic",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 14
+   },
+   {
+    "page": 24,
+    "index": 23,
+    "rows": [
+     [
+      "",
+      "Zeroization",
+      "",
+      "Description",
+      "Rationale",
+      "Operator Initiation"
+     ],
+     [
+      "",
+      "Method",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Procedural zeroization",
+      "",
+      "",
+      "Operators may choose to overwrite SSPs in non-volatile storage by reformatting and overwriting the storage media for the operating system. Operators may zeroize SSPs in volatile storage by powering off the host General Purpose Computer (GPC).",
+      "Reformatting and overwriting the OS volume at least once ensures adequate zeroization. Operators may choose to overwrite multiple times at their discretion. SSPs in volatile storage are effectively overwritten with zeros when power is lost.",
+      "Operators may use the Format command together with the /P parameter to format and overwrite every sector on the volume with zeros. Operators may specify the number of overwrite passes using the /P parameter. For more information on the command, operators may type \u201cformat /?\u201d at the command prompt. Operators may power off or reboot the host GPC to zeroize SSPs stored in volatile RAM."
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 6
+   },
+   {
+    "page": 25,
+    "index": 24,
+    "rows": [
+     [
+      "Name",
+      "Description",
+      "Size - Strength",
+      "",
+      "Type -",
+      "",
+      "Generated By",
+      "",
+      "Established",
+      "",
+      "",
+      "Used",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "Category",
+      "",
+      "",
+      "",
+      "By",
+      "",
+      "",
+      "By",
+      ""
+     ],
+     [
+      "Embedded RSA Signatures for Secure Kernel Code Integrity to Evaluate",
+      "RSA signatures that Secure Kernel Code Integrity uses to verify the authenticity of digitally signed drivers and binary files.",
+      "Size: 1024 (legacy use only), 2048, 3072, 4096 bits - Strength: 80 (legacy use only), 112, 128, and 152 bits",
+      "Asymmetric public key - PSP",
+      "",
+      "",
+      "Generated external to the module by the Microsoft Windows build process for the Code Integrity catalog.",
+      "",
+      "",
+      "",
+      "DigSig1 DigSig- Legacy",
+      "",
+      ""
+     ],
+     [
+      "Embedded X.509 Certificate for SKCI.DLL (This is not an SSP)",
+      "Public key used for RSA PKCS #1 (v1.5) integrity verification of SKCI.DLL.",
+      "Size: 2048-bit - Strength: 112 bits",
+      "Asymmetric Public Key (RSA) - Neither",
+      "",
+      "",
+      "Generated external to the module by the Microsoft Windows build process.",
+      "",
+      "",
+      "",
+      "DigSig2",
+      "",
+      ""
+     ],
+     [
+      "Hash Value for SKCI.DLL (This is not an SSP)",
+      "File hash used to verify the integrity of SKCI.DLL.",
+      "Size: 256 bits - Strength: 128 bits",
+      "File Hash - Neither",
+      "",
+      "",
+      "Generated external to the module by the Microsoft Windows build process.",
+      "",
+      "",
+      "",
+      "SHS2",
+      "",
+      ""
+     ],
+     [
+      "Hash Values for Secure Kernel Code Integrity to Evaluate",
+      "File hashes that Secure Kernel Code Integrity uses to verify the integrity of digitally signed drivers and binary files.",
+      "Size: 160 (legacy use only), 256, 384, or 512 bits - Strength: 80 (legacy-use only), 128, 192, or 256 bits",
+      "File Hash - PSP",
+      "",
+      "",
+      "Generated external to the module by the Microsoft Windows build process for the Code Integrity catalog.",
+      "",
+      "",
+      "",
+      "SHS1",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 6,
+    "nCols": 13
+   },
+   {
+    "page": 25,
+    "index": 25,
+    "rows": [
+     [
+      "Name",
+      "Input - Output",
+      "Storage",
+      "",
+      "Storage",
+      "",
+      "Zeroization",
+      "",
+      "Related",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "Duration",
+      "",
+      "",
+      "",
+      "SSPs",
+      ""
+     ],
+     [
+      "Embedded RSA Signatures for Secure Kernel Code Integrity to Evaluate",
+      "Input from non-encrypted non- volatile storage",
+      "RAM :Plaintext",
+      "Until zeroized",
+      "",
+      "",
+      "Procedural zeroization",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Embedded X.509 Certificate for SKCI.DLL (This is not an SSP)",
+      "",
+      "Hard Disk :Plaintext",
+      "",
+      "",
+      "",
+      "Procedural zeroization",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Hash Value for SKCI.DLL (This is not an SSP)",
+      "",
+      "Hard Disk :Plaintext",
+      "",
+      "",
+      "",
+      "Procedural zeroization",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Hash Values for Secure Kernel Code Integrity to Evaluate",
+      "Input from non-encrypted non- volatile storage",
+      "RAM :Plaintext",
+      "Until zeroized",
+      "",
+      "",
+      "Procedural zeroization",
+      "",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 6,
+    "nCols": 10
+   },
+   {
+    "page": 26,
+    "index": 26,
+    "rows": [
+     [
+      "",
+      "Algorithm or",
+      "",
+      "Test Properties",
+      "",
+      "Test",
+      "",
+      "",
+      "Test",
+      "",
+      "Indicator",
+      "Details"
+     ],
+     [
+      "",
+      "Test",
+      "",
+      "",
+      "",
+      "Method",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      ""
+     ],
+     [
+      "RSA SigVer (FIPS186-4) (A3767)",
+      "",
+      "",
+      "RSA PKCS#1v1.5 with 2048-bit key and SHA2-256 (Windows 11 version 22H2)",
+      "Software Integrity",
+      "",
+      "",
+      "SW/FW Integrity",
+      "",
+      "",
+      "The Perform Cryptographic Algorithm Self-Tests service runs.",
+      "[EVM] Signature verification"
+     ],
+     [
+      "RSA SigVer (FIPS186-4) (A3768)",
+      "",
+      "",
+      "RSA PKCS#1v1.5 with 2048-bit key and SHA2-256 (Windows Server 2022)",
+      "Software Integrity",
+      "",
+      "",
+      "SW/FW Integrity",
+      "",
+      "",
+      "The Perform Cryptographic Algorithm Self-Tests service runs.",
+      "[EVM] Signature verification"
+     ]
+    ],
+    "nRows": 4,
+    "nCols": 12
+   },
+   {
+    "page": 27,
+    "index": 27,
+    "rows": [
+     [
+      "",
+      "Algorithm",
+      "",
+      "Test Properties",
+      "",
+      "Test",
+      "",
+      "",
+      "Test",
+      "",
+      "Indicator",
+      "Details",
+      "Conditions"
+     ],
+     [
+      "",
+      "or Test",
+      "",
+      "",
+      "",
+      "Method",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "[EVM] RSA SigVer (FIPS186-4) (A3767)",
+      "",
+      "",
+      "RSA PKCS#1v1.5 with 2048-bit key and SHA2-256 (Windows 11 version 22H2)",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "The Perform Cryptographic Algorithm Self-Tests service runs.",
+      "[EVM] signature verification.",
+      "The self-tests are run prior to pre- operational integrity test during module initialization."
+     ],
+     [
+      "[EVM] RSA SigVer (FIPS186-4) (A3768)",
+      "",
+      "",
+      "RSA PKCS#1v1.5 with 2048-bit key and SHA2-256 (Windows Server 2022)",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "The Perform Cryptographic Algorithm Self-Tests service runs.",
+      "[EVM] signature verification.",
+      "The self-tests are run prior to pre- operational integrity test during module initialization."
+     ],
+     [
+      "[EVM] SHA2- 256 (A4008)",
+      "",
+      "",
+      "256 bits (Windows 11 version 22H2)",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "The Perform Cryptographic Algorithm Self-Tests service runs.",
+      "[EVM] Secure hash",
+      "The self-tests are run prior to pre- operational integrity test during module initialization."
+     ],
+     [
+      "[EVM] SHA2- 256 (A4009)",
+      "",
+      "",
+      "256 bits (Windows Server 2022)",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "The Perform Cryptographic Algorithm Self-Tests service runs.",
+      "[EVM] Secure hash",
+      "The self-tests are run prior to pre- operational integrity test during module initialization."
+     ],
+     [
+      "RSA SigVer (FIPS186-4) (A4008)",
+      "",
+      "",
+      "RSA PKCS#1v1.5 with 2048-bit key and SHA2-256 (Windows 11 version 22H2)",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "STATUS_SUCCESS returned to SkciInitialize.",
+      "Signature verification",
+      "Run at every module initialization (when SkciInitialize is called) after the module integrity is verified."
+     ],
+     [
+      "RSA SigVer (FIPS186-4) (A4009)",
+      "",
+      "",
+      "RSA PKCS#1v1.5 with 2048-bit key and SHA2-256 (Windows Server 2022)",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "STATUS_SUCCESS returned to SkciInitialize.",
+      "Signature verification",
+      "Run at every module initialization (when SkciInitialize is called) after the module integrity is verified."
+     ],
+     [
+      "SHA-1 (A4008)",
+      "",
+      "",
+      "160 bits (Windows 11 version 22H2)",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "STATUS_SUCCESS returned to SkciInitialize.",
+      "Secure hash",
+      "Run at every module initialization (when SkciInitialize is called) after the module integrity is verified."
+     ],
+     [
+      "SHA-1 (A4009)",
+      "",
+      "",
+      "160 bits (Windows Server 2022)",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "STATUS_SUCCESS returned to SkciInitialize.",
+      "Secure hash",
+      "Run at every module initialization (when SkciInitialize is called) after the module integrity is verified."
+     ],
+     [
+      "SHA2-256 (A4008)",
+      "",
+      "",
+      "256 bits (Windows 11 version 22H2)",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "STATUS_SUCCESS returned to SkciInitialize.",
+      "Secure hash",
+      "Run at every module initialization (when SkciInitialize is called) after the module integrity is verified."
+     ]
+    ],
+    "nRows": 11,
+    "nCols": 13
+   },
+   {
+    "page": 28,
+    "index": 28,
+    "rows": [
+     [
+      "",
+      "Algorithm",
+      "",
+      "Test Properties",
+      "",
+      "Test",
+      "",
+      "",
+      "Test",
+      "",
+      "Indicator",
+      "Details",
+      "Details",
+      "Conditions"
+     ],
+     [
+      "",
+      "or Test",
+      "",
+      "",
+      "",
+      "Method",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "SHA2-256 (A4009)",
+      "",
+      "",
+      "256 bits (Windows Server 2022)",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "STATUS_SUCCESS returned to SkciInitialize.",
+      "Secure hash",
+      "",
+      "Run at every module initialization (when SkciInitialize is called) after the module integrity is verified."
+     ],
+     [
+      "SHA2-512 (A4008)",
+      "",
+      "",
+      "512 bits (Windows 11 version 22H2)",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "STATUS_SUCCESS returned to SkciInitialize.",
+      "Secure hash",
+      "",
+      "Run at every module initialization (when SkciInitialize is called) after the module integrity is verified."
+     ],
+     [
+      "SHA2-512 (A4009)",
+      "",
+      "",
+      "512 bits (Windows Server 2022)",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "STATUS_SUCCESS returned to SkciInitialize.",
+      "Secure hash",
+      "",
+      "Run at every module initialization (when SkciInitialize is called) after the module integrity is verified."
+     ]
+    ],
+    "nRows": 5,
+    "nCols": 14
+   },
+   {
+    "page": 28,
+    "index": 29,
+    "rows": [
+     [
+      "",
+      "Algorithm or Test",
+      "",
+      "",
+      "Test Method",
+      "",
+      "",
+      "Test Type",
+      "",
+      "",
+      "Period",
+      "",
+      "Periodic Method",
+      ""
+     ],
+     [
+      "RSA SigVer (FIPS186-4) (A3767)",
+      "",
+      "",
+      "Software Integrity",
+      "",
+      "",
+      "SW/FW Integrity",
+      "",
+      "",
+      "Pre-operational integrity test is run at every module initialization before the CASTs (Windows 11 version 22H2).",
+      "",
+      "",
+      "Manual on-demand (operator initiated by rebooting the computer)",
+      ""
+     ],
+     [
+      "RSA SigVer (FIPS186-4) (A3768)",
+      "",
+      "",
+      "Software Integrity",
+      "",
+      "",
+      "SW/FW Integrity",
+      "",
+      "",
+      "Pre-operational integrity test is run at every module initialization before the CASTs (Windows Server 2022).",
+      "",
+      "",
+      "Manual on-demand (operator initiated by rebooting the computer)",
+      ""
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 14
+   },
+   {
+    "page": 28,
+    "index": 30,
+    "rows": [
+     [
+      "",
+      "Algorithm or Test",
+      "",
+      "",
+      "Test Method",
+      "",
+      "",
+      "Test Type",
+      "",
+      "",
+      "Period",
+      "",
+      "Periodic Method",
+      ""
+     ],
+     [
+      "[EVM] RSA SigVer (FIPS186-4) (A3767)",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Conditional CAST is run at every module initialization prior to module's integrity check (Windows 11 version 22H2).",
+      "",
+      "",
+      "Manual on-demand (operator initiated by rebooting the computer)",
+      ""
+     ]
+    ],
+    "nRows": 2,
+    "nCols": 14
+   },
+   {
+    "page": 29,
+    "index": 31,
+    "rows": [
+     [
+      "",
+      "Algorithm or Test",
+      "",
+      "",
+      "Test Method",
+      "",
+      "",
+      "Test Type",
+      "",
+      "",
+      "Period",
+      "",
+      "",
+      "Periodic Method",
+      ""
+     ],
+     [
+      "[EVM] RSA SigVer (FIPS186-4) (A3768)",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Conditional CAST is run at every module initialization prior to module's integrity check (Windows Server 2022).",
+      "",
+      "",
+      "Manual on-demand (operator initiated by rebooting the computer)",
+      "",
+      ""
+     ],
+     [
+      "[EVM] SHA2-256 (A4008)",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Conditional CAST is run at every module initialization prior to module's integrity check (Windows 11 version 22H2).",
+      "",
+      "",
+      "Manual on-demand (operator initiated by rebooting the computer)",
+      "",
+      ""
+     ],
+     [
+      "[EVM] SHA2-256 (A4009)",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Conditional CAST is run at every module initialization prior to module's integrity check (Windows Server 2022).",
+      "",
+      "",
+      "Manual on-demand (operator initiated by rebooting the computer)",
+      "",
+      ""
+     ],
+     [
+      "RSA SigVer (FIPS186-4) (A4008)",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Conditional CASTs are run at every module initialization after the module integrity is verified (Windows 11 version 22H2).",
+      "",
+      "",
+      "Manual on-demand (operator initiated by rebooting the computer)",
+      "",
+      ""
+     ],
+     [
+      "RSA SigVer (FIPS186-4) (A4009)",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Conditional CASTs are run at every module initialization after the module integrity is verified (Windows Server 2022).",
+      "",
+      "",
+      "Manual on-demand (operator initiated by rebooting the computer)",
+      "",
+      ""
+     ],
+     [
+      "SHA-1 (A4008)",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Conditional CASTs are run at every module initialization after the module integrity is verified (Windows 11 version 22H2).",
+      "",
+      "",
+      "Manual on-demand (operator initiated by rebooting the computer)",
+      "",
+      ""
+     ],
+     [
+      "SHA-1 (A4009)",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Conditional CASTs are run at every module initialization after the module integrity is verified (Windows Server 2022).",
+      "",
+      "",
+      "Manual on-demand (operator initiated by rebooting the computer)",
+      "",
+      ""
+     ],
+     [
+      "SHA2-256 (A4008)",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Conditional CASTs are run at every module initialization after the module integrity is verified (Windows 11 version 22H2).",
+      "",
+      "",
+      "Manual on-demand (operator initiated by rebooting the computer)",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 9,
+    "nCols": 15
+   },
+   {
+    "page": 30,
+    "index": 32,
+    "rows": [
+     [
+      "",
+      "Algorithm or Test",
+      "",
+      "",
+      "Test Method",
+      "",
+      "",
+      "Test Type",
+      "",
+      "",
+      "Period",
+      "",
+      "",
+      "Periodic Method",
+      ""
+     ],
+     [
+      "SHA2-256 (A4009)",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Conditional CASTs are run at every module initialization after the module integrity is verified (Windows Server 2022).",
+      "",
+      "",
+      "Manual on-demand (operator initiated by rebooting the computer)",
+      "",
+      ""
+     ],
+     [
+      "SHA2-512 (A4008)",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Conditional CASTs are run at every module initialization after the module integrity is verified (Windows 11 version 22H2).",
+      "",
+      "",
+      "Manual on-demand (operator initiated by rebooting the computer)",
+      "",
+      ""
+     ],
+     [
+      "SHA2-512 (A4009)",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Conditional CASTs are run at every module initialization after the module integrity is verified (Windows Server 2022).",
+      "",
+      "",
+      "Manual on-demand (operator initiated by rebooting the computer)",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 4,
+    "nCols": 15
+   },
+   {
+    "page": 30,
+    "index": 33,
+    "rows": [
+     [
+      "Name",
+      "Description",
+      "Conditions",
+      "Recovery Method",
+      "",
+      "Indicator"
+     ],
+     [
+      "Boot Fail",
+      "Boot failure",
+      "The error state occurs if the module integrity test fails, if any of the cryptographic algorithm self-tests fail, or if any of the binary integrity checks fail.",
+      "Restart the computer",
+      "",
+      "Boot failure blue screen error message"
+     ]
+    ],
+    "nRows": 2,
+    "nCols": 6
+   },
+   {
+    "page": 35,
+    "index": 34,
+    "rows": [
+     [
+      "",
+      "Algorithm",
+      "",
+      "",
+      "Protected Against",
+      "",
+      "",
+      "Mitigation",
+      ""
+     ],
+     [
+      "SHA-1",
+      "",
+      "",
+      "Timing Analysis Attack",
+      "",
+      "",
+      "Constant time implementation.",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "Cache Attack",
+      "",
+      "",
+      "Memory access pattern is independent of any confidential data.",
+      "",
+      ""
+     ],
+     [
+      "SHA2",
+      "",
+      "",
+      "Timing Analysis Attack",
+      "",
+      "",
+      "Constant time implementation.",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "Cache Attack",
+      "",
+      "",
+      "Memory access pattern is independent of any confidential data.",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 5,
+    "nCols": 9
+   }
+  ],
+  "services": [],
+  "portsAndInterfaces": [],
+  "approvedAlgorithmsDetailed": [],
+  "sensitiveSecurityParameters": [],
+  "securityLevels": [],
+  "revisionHistory": [],
+  "figures": [],
+  "tableProfiles": [],
+  "pdfTablesSha256": "29a9e945becbae9d853c1dac86b08090134be17942e66229496ea0eae154b93f"
+ },
+ "extraction": {
+  "level": "metadata+text",
+  "tables": false
+ }
+}

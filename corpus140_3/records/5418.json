@@ -1,0 +1,3226 @@
+{
+ "certNumber": 5418,
+ "schemaVersion": "1.0-metadata",
+ "source": {
+  "certificateUrl": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5418",
+  "securityPolicyUrl": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5418.pdf",
+  "securityPolicyPdfSha256": "48aad3079ed6ac50c7d0e6d4d163f8ab8064fa9b285f0922b8ba314c77a9ec07"
+ },
+ "certificate": {
+  "approvedAlgorithms": [
+   {
+    "name": "AES-CBC-CS3",
+    "acvpValidationId": 40350,
+    "acvpCert": "A7740"
+   },
+   {
+    "name": "AES-ECB",
+    "acvpValidationId": 36890,
+    "acvpCert": "A4280"
+   },
+   {
+    "name": "Counter DRBG",
+    "acvpValidationId": 36890,
+    "acvpCert": "A4280"
+   },
+   {
+    "name": "KDF KMAC Sp800-108r1",
+    "acvpValidationId": 40350,
+    "acvpCert": "A7740"
+   },
+   {
+    "name": "KMAC-256",
+    "acvpValidationId": 40350,
+    "acvpCert": "A7740"
+   },
+   {
+    "name": "SHA3-256",
+    "acvpValidationId": 40350,
+    "acvpCert": "A7740"
+   }
+  ],
+  "moduleName": "Stinger Encryption Module",
+  "standard": "FIPS 140-3",
+  "status": "Active",
+  "sunsetDate": "7/15/2031",
+  "caveat": "No assurance of minimum security of SSPs (e.g., keys, bit strings) that are externally loaded, or of SSPs established with externally loaded SSPs",
+  "moduleType": "Hardware",
+  "embodiment": "MultiChipEmbed",
+  "description": "The Stinger Encryption Module is a cryptographic module designed for installation in Datum Systems modems, radios, and other communications equipment to provide secure Transmission Security (TRANSEC) for satellite, troposcatter and other wireless communication devices.",
+  "overallLevel": 2,
+  "testedConfigurations": [],
+  "vendor": {
+   "name": "Datum Systems, Inc.",
+   "addressLines": [
+    "7211 E. Southern Ave, Suite #102",
+    "Mesa, AZ 85209",
+    "USA"
+   ]
+  },
+  "validationHistory": [
+   {
+    "date": "7/16/2026",
+    "type": "Initial",
+    "lab": "DEKRA Cybersecurity Certification Laboratory"
+   }
+  ],
+  "hardwareVersions": [],
+  "firmwareVersions": [],
+  "softwareVersions": [],
+  "allowedAlgorithms": [],
+  "securityLevelExceptions": []
+ },
+ "securityPolicy": {
+  "standard": "FIPS 140-3",
+  "pageCount": 36,
+  "sections": [],
+  "tables": [
+   {
+    "page": 5,
+    "index": 0,
+    "rows": [
+     [
+      "",
+      "Section",
+      "",
+      "",
+      "Title",
+      "",
+      "",
+      "Security Level",
+      ""
+     ],
+     [
+      "1",
+      "",
+      "",
+      "General",
+      "",
+      "",
+      "2",
+      "",
+      ""
+     ],
+     [
+      "2",
+      "",
+      "",
+      "Cryptographic module specification",
+      "",
+      "",
+      "2",
+      "",
+      ""
+     ],
+     [
+      "3",
+      "",
+      "",
+      "Cryptographic module interfaces",
+      "",
+      "",
+      "2",
+      "",
+      ""
+     ],
+     [
+      "4",
+      "",
+      "",
+      "Roles, services, and authentication",
+      "",
+      "",
+      "2",
+      "",
+      ""
+     ],
+     [
+      "5",
+      "",
+      "",
+      "Software/Firmware security",
+      "",
+      "",
+      "N/A",
+      "",
+      ""
+     ],
+     [
+      "6",
+      "",
+      "",
+      "Operational environment",
+      "",
+      "",
+      "N/A",
+      "",
+      ""
+     ],
+     [
+      "7",
+      "",
+      "",
+      "Physical security",
+      "",
+      "",
+      "2",
+      "",
+      ""
+     ],
+     [
+      "8",
+      "",
+      "",
+      "Non-invasive security",
+      "",
+      "",
+      "N/A",
+      "",
+      ""
+     ],
+     [
+      "9",
+      "",
+      "",
+      "Sensitive security parameter management",
+      "",
+      "",
+      "2",
+      "",
+      ""
+     ],
+     [
+      "10",
+      "",
+      "",
+      "Self-tests",
+      "",
+      "",
+      "2",
+      "",
+      ""
+     ],
+     [
+      "11",
+      "",
+      "",
+      "Life-cycle assurance",
+      "",
+      "",
+      "2",
+      "",
+      ""
+     ],
+     [
+      "12",
+      "",
+      "",
+      "Mitigation of other attacks",
+      "",
+      "",
+      "2",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "Overall Level",
+      "",
+      "",
+      "2",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 14,
+    "nCols": 9
+   },
+   {
+    "page": 9,
+    "index": 1,
+    "rows": [
+     [
+      "Power Distrubution AMD/Xilinx Artix7 ATECC608C Cyphertext [Entropy] [DRGB] AES Encrypt Engine 1 Channel Plaintext Context Compare Engine Test nI AES Encrypt et Engine 2 afr ec MRAM e n n o C BRAM [Keys] K K D M K A D C F [Pa [K ss D w K o ] rd] otc [Key Indices] r AES Decrypt Engine 1 Channel Compare Cyphertext Context Test Engine AES Decrypt FLASH Engine 2 [Firmware] FLASH Plaintext (Blank) FLASH (Blank) Serial Messages FIPS Controller FLASH (Blank) Flash Program (Factory Only)",
+      ""
+     ]
+    ],
+    "nRows": 1,
+    "nCols": 2
+   },
+   {
+    "page": 9,
+    "index": 2,
+    "rows": [
+     [
+      "FLASH [Firmware]",
+      ""
+     ],
+     [
+      "FLASH (Blank)",
+      ""
+     ],
+     [
+      "FLASH (Blank)",
+      ""
+     ],
+     [
+      "FLASH (Blank)",
+      ""
+     ]
+    ],
+    "nRows": 4,
+    "nCols": 2
+   },
+   {
+    "page": 10,
+    "index": 3,
+    "rows": [
+     [
+      "",
+      "Model and/or",
+      "",
+      "",
+      "Hardware",
+      "",
+      "",
+      "Firmware",
+      "",
+      "Processors",
+      "Features"
+     ],
+     [
+      "",
+      "Part Number",
+      "",
+      "",
+      "Version",
+      "",
+      "",
+      "Version",
+      "",
+      "",
+      ""
+     ],
+     [
+      "FIPS24-001-1",
+      "",
+      "",
+      "Rev C",
+      "",
+      "",
+      "0x251109102609",
+      "",
+      "",
+      "Xilinx Artix7",
+      ""
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 11
+   },
+   {
+    "page": 11,
+    "index": 4,
+    "rows": [
+     [
+      "",
+      "Bit(s)",
+      "",
+      "",
+      "Value",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "Description",
+      ""
+     ],
+     [
+      "7-0",
+      "",
+      "",
+      "0x77",
+      "",
+      "",
+      "Hex",
+      "",
+      "",
+      "Serial Response Header for \u201cget_name\u201d Command",
+      "",
+      ""
+     ],
+     [
+      "15-8",
+      "",
+      "",
+      "0x00",
+      "",
+      "",
+      "Hex",
+      "",
+      "",
+      "Always Zero",
+      "",
+      ""
+     ],
+     [
+      "111-16",
+      "",
+      "",
+      "\u201cFIPS24-001-1\u201d",
+      "",
+      "",
+      "ASCII",
+      "",
+      "",
+      "Model/Part Number",
+      "",
+      ""
+     ],
+     [
+      "119-112",
+      "",
+      "",
+      "\u201c \u201c",
+      "",
+      "",
+      "ASCII",
+      "",
+      "",
+      "ASCII Space Character",
+      "",
+      ""
+     ],
+     [
+      "151-120",
+      "",
+      "",
+      "\u201cRev C\u201d",
+      "",
+      "",
+      "ASCII",
+      "",
+      "",
+      "Hardware Version",
+      "",
+      ""
+     ],
+     [
+      "279-152",
+      "",
+      "",
+      "[Ignore]",
+      "",
+      "",
+      "N/A",
+      "",
+      "",
+      "Ignore these bits",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 7,
+    "nCols": 12
+   },
+   {
+    "page": 11,
+    "index": 5,
+    "rows": [
+     [
+      "Bit(s)",
+      "Value",
+      "",
+      "Typ",
+      "",
+      "Description"
+     ],
+     [
+      "",
+      "",
+      "",
+      "e",
+      "",
+      ""
+     ],
+     [
+      "7-0",
+      "0x76",
+      "Hex",
+      "",
+      "",
+      "Serial Response Header for \u201cget_id\u201d Command"
+     ],
+     [
+      "15-8",
+      "0x00",
+      "Hex",
+      "",
+      "",
+      "Always Zero"
+     ],
+     [
+      "87-16",
+      "Varies",
+      "Dec",
+      "",
+      "",
+      "Module Serial Number"
+     ],
+     [
+      "145-88",
+      "Varies",
+      "Dec",
+      "",
+      "",
+      "FPGA Serial Number"
+     ],
+     [
+      "191-146",
+      "0",
+      "Dec",
+      "",
+      "",
+      "All zeros \u20180\u2019"
+     ],
+     [
+      "239-192",
+      "0x251109102609",
+      "Hex",
+      "",
+      "",
+      "Firmware Version"
+     ],
+     [
+      "247-240",
+      "0x10",
+      "Hex",
+      "",
+      "",
+      "Build Code"
+     ],
+     [
+      "271-248",
+      "0x300082",
+      "Hex",
+      "",
+      "",
+      "PCB ID"
+     ],
+     [
+      "279-272",
+      "[Ignore]",
+      "N/A",
+      "",
+      "",
+      "Ignore these bits"
+     ]
+    ],
+    "nRows": 11,
+    "nCols": 6
+   },
+   {
+    "page": 11,
+    "index": 6,
+    "rows": [
+     [
+      "",
+      "Mode Name",
+      "",
+      "",
+      "Description",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "Status Indicator",
+      ""
+     ],
+     [
+      "Approved Mode",
+      "",
+      "",
+      "TRANSEC",
+      "",
+      "",
+      "Approved",
+      "",
+      "",
+      "Operational Pin='1'. Operational LED=On",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 2,
+    "nCols": 12
+   },
+   {
+    "page": 12,
+    "index": 7,
+    "rows": [
+     [
+      "Algorithm",
+      "",
+      "CAVP",
+      "",
+      "Properties",
+      "Reference"
+     ],
+     [
+      "",
+      "",
+      "Cert",
+      "",
+      "",
+      ""
+     ],
+     [
+      "AES-CBC-CS3",
+      "A7740",
+      "",
+      "",
+      "Direction - decrypt, encrypt Key Length - 128, 192, 256",
+      "SP 800-38A"
+     ],
+     [
+      "AES-ECB",
+      "A4280",
+      "",
+      "",
+      "Direction - Decrypt, Encrypt Key Length - 128",
+      "SP 800-38A"
+     ],
+     [
+      "Counter DRBG",
+      "A4280",
+      "",
+      "",
+      "Prediction Resistance - No Mode - AES-128 Derivation Function Enabled - Yes",
+      "SP 800-90A Rev. 1"
+     ],
+     [
+      "KDF KMAC Sp800-108r1",
+      "A7740",
+      "",
+      "",
+      "Derived Key Length - Derived Key Length: 128, Derived Key Length: 192, Derived Key Length: 256",
+      "SP 800-108 Rev. 1"
+     ],
+     [
+      "KMAC-256",
+      "A7740",
+      "",
+      "",
+      "Message Length - Message Length: 16 Key Data Length - Key Data Length: 128, 192, 256",
+      "SP 800-185"
+     ],
+     [
+      "SHA3-256",
+      "A7740",
+      "",
+      "",
+      "Message Length - Message Length: 128-256 Increment 64",
+      "FIPS 202"
+     ]
+    ],
+    "nRows": 8,
+    "nCols": 6
+   },
+   {
+    "page": 12,
+    "index": 8,
+    "rows": [
+     [
+      "",
+      "Name",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "Description",
+      "",
+      "",
+      "Properties",
+      "",
+      "",
+      "Algorithms",
+      ""
+     ],
+     [
+      "Encryption",
+      "",
+      "",
+      "BC- UnAuthEncrypt",
+      "",
+      "",
+      "Block Cipher Symmetric Encryption Non- Authenticated",
+      "",
+      "",
+      "Key Size:128, 192, 256",
+      "",
+      "",
+      "AES-CBC-CS3: (A7740)",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 2,
+    "nCols": 15
+   },
+   {
+    "page": 13,
+    "index": 9,
+    "rows": [
+     [
+      "",
+      "Name",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "Description",
+      "",
+      "",
+      "Properties",
+      "",
+      "",
+      "Algorithms",
+      ""
+     ],
+     [
+      "Decryption",
+      "",
+      "",
+      "BC- UnAuthDecrypt",
+      "",
+      "",
+      "Block Cipher Symmetric Decryption Non- Authenticated",
+      "",
+      "",
+      "Key Size:128, 192, 256",
+      "",
+      "",
+      "AES-CBC-CS3: (A7740)",
+      "",
+      ""
+     ],
+     [
+      "Key Roll",
+      "",
+      "",
+      "KBKDF",
+      "",
+      "",
+      "Derive a new key when a channel block count approaches 2^32 blocks. Derive first key when a new key is loaded",
+      "",
+      "",
+      "Key Size:128, 192, 256",
+      "",
+      "",
+      "KDF KMAC Sp800-108r1: (A7740) KMAC-256: (A7740)",
+      "",
+      ""
+     ],
+     [
+      "KDK Hash",
+      "",
+      "",
+      "SHA",
+      "",
+      "",
+      "Output KDK Hash for entry verification",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "SHA3-256: (A7740)",
+      "",
+      ""
+     ],
+     [
+      "DRBG",
+      "",
+      "",
+      "DRBG",
+      "",
+      "",
+      "Random Number Generation",
+      "",
+      "",
+      "Derivation Function: Enabled",
+      "",
+      "",
+      "Counter DRBG: (A4280) AES-ECB: (A4280)",
+      "",
+      ""
+     ],
+     [
+      "Authentication",
+      "",
+      "",
+      "UNK",
+      "",
+      "",
+      "Operator credential authentication",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 6,
+    "nCols": 15
+   },
+   {
+    "page": 13,
+    "index": 10,
+    "rows": [
+     [
+      "",
+      "Cert",
+      "",
+      "Vendor Name"
+     ],
+     [
+      "",
+      "Number",
+      "",
+      ""
+     ],
+     [
+      "E46",
+      "",
+      "",
+      "Microchip Technology Inc"
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 4
+   },
+   {
+    "page": 13,
+    "index": 11,
+    "rows": [
+     [
+      "Name",
+      "Type",
+      "Operational Environment",
+      "Sample Size",
+      "",
+      "Entropy",
+      "",
+      "Conditioning Component"
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "per",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Sample",
+      "",
+      ""
+     ],
+     [
+      "ECC608 NRBG Entropy Source",
+      "Physical",
+      "ATECC608C",
+      "1",
+      "0.5071",
+      "",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 4,
+    "nCols": 8
+   },
+   {
+    "page": 15,
+    "index": 12,
+    "rows": [
+     [
+      "Physical Port",
+      "",
+      "Logical",
+      "",
+      "Data That Passes"
+     ],
+     [
+      "",
+      "",
+      "Interface(s)",
+      "",
+      ""
+     ],
+     [
+      "A2, A4, A5, A6, A7 (TxPText)",
+      "Data Input",
+      "",
+      "",
+      "Tx Plaintext Data"
+     ],
+     [
+      "B2, B4, B5, B6, B7 (RxCText)",
+      "Data Input",
+      "",
+      "",
+      "Rx Encrypted Data"
+     ],
+     [
+      "C2, C4, C5, C6, C7 (TxCText)",
+      "Data Output",
+      "",
+      "",
+      "Tx Encrypted Data"
+     ],
+     [
+      "D2, D4, D5, D6, D7 (RxPTextD)",
+      "Data Output",
+      "",
+      "",
+      "Rx Plaintext Data"
+     ],
+     [
+      "A17 (CpuWr)",
+      "Control Input",
+      "",
+      "",
+      "Serial Message"
+     ],
+     [
+      "A16 (KeyWr)",
+      "Data Input",
+      "",
+      "",
+      "Key Entry"
+     ],
+     [
+      "B17 (nPgmCfg)",
+      "Control Input",
+      "",
+      "",
+      "Module Reset"
+     ],
+     [
+      "C19 (MasterClk)",
+      "Control Input",
+      "",
+      "",
+      "Module Clock Ref"
+     ],
+     [
+      "A18, B18 (PgmSel)",
+      "Control Input",
+      "",
+      "",
+      "Mode Select"
+     ],
+     [
+      "A19, A20, B20, D17 (PgmCtl)",
+      "Control Input",
+      "",
+      "",
+      "Flash Programming"
+     ],
+     [
+      "B16 (Done)",
+      "Status Output",
+      "",
+      "",
+      "Init Error"
+     ],
+     [
+      "C16 (Error)",
+      "Status Output",
+      "",
+      "",
+      "HW Error"
+     ],
+     [
+      "D16 (Operational)",
+      "Status Output",
+      "",
+      "",
+      "Operational"
+     ],
+     [
+      "D18 (GND)",
+      "Status Output",
+      "",
+      "",
+      "Module Installed"
+     ],
+     [
+      "C17 (CpuRd)",
+      "Status Output",
+      "",
+      "",
+      "Serial Message"
+     ],
+     [
+      "DS1 (Init Error LED)",
+      "Status Output",
+      "",
+      "",
+      "Initialization Error Indicator"
+     ],
+     [
+      "DS2 (HW Error LED)",
+      "Status Output",
+      "",
+      "",
+      "Hardware Error Indicator"
+     ],
+     [
+      "DS3 (Operational LED)",
+      "Status Output",
+      "",
+      "",
+      "Operating in Approved Mode"
+     ],
+     [
+      "A1, B1, C1, D1, A3, B3, C3, D3, A8, B8, C8, D8, A11, B11, C11, D11, A13, B13, C13, D13, A15, B15, C15, D15, C18, B19, D19, C20, D20 (GND)",
+      "Power",
+      "",
+      "",
+      "GND"
+     ],
+     [
+      "A9, B9, C9, D9, A10, B10, C10, D10 (Power)",
+      "Power",
+      "",
+      "",
+      "+1.0V DC"
+     ],
+     [
+      "A12, B12, C12, D12 (Power)",
+      "Power",
+      "",
+      "",
+      "+2.5V DC"
+     ],
+     [
+      "A14, B14, C14, D14 (Power)",
+      "Power",
+      "",
+      "",
+      "+3.3V DC"
+     ]
+    ],
+    "nRows": 24,
+    "nCols": 5
+   },
+   {
+    "page": 16,
+    "index": 13,
+    "rows": [
+     [
+      "Method Name",
+      "Description",
+      "Security Mechanism",
+      "Strength Each Attempt",
+      "",
+      "Strength",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "per",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Minute",
+      ""
+     ],
+     [
+      "Password",
+      "Password authentication mechanism",
+      "Memorized Secret",
+      "2.93E^-39 (module enforces 16-byte identifier)",
+      "1.19E^- 31",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 4,
+    "nCols": 7
+   },
+   {
+    "page": 17,
+    "index": 14,
+    "rows": [
+     [
+      "",
+      "Name",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "Operator Type",
+      "",
+      "",
+      "Authentication Methods",
+      ""
+     ],
+     [
+      "Crypto Officer",
+      "",
+      "",
+      "Role",
+      "",
+      "",
+      "Crypto Officer",
+      "",
+      "",
+      "Password",
+      "",
+      ""
+     ],
+     [
+      "User",
+      "",
+      "",
+      "Role",
+      "",
+      "",
+      "User",
+      "",
+      "",
+      "Password",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 12
+   },
+   {
+    "page": 18,
+    "index": 15,
+    "rows": [
+     [
+      "Name",
+      "",
+      "Descriptio",
+      "",
+      "Indicator",
+      "Inputs",
+      "",
+      "Output",
+      "",
+      "",
+      "Security",
+      "",
+      "SSP Access"
+     ],
+     [
+      "",
+      "",
+      "n",
+      "",
+      "",
+      "",
+      "",
+      "s",
+      "",
+      "",
+      "Functions",
+      "",
+      ""
+     ],
+     [
+      "set_user",
+      "Configure User Password",
+      "",
+      "",
+      "Serial Message Response",
+      "Command and New User Password",
+      "OK or ERR",
+      "",
+      "",
+      "None",
+      "",
+      "",
+      "Unauthenticat ed - User Password: W"
+     ],
+     [
+      "set_co",
+      "Configure CO Password",
+      "",
+      "",
+      "Serial Message Response",
+      "Command and New CO Password",
+      "OK or ERR",
+      "",
+      "",
+      "None",
+      "",
+      "",
+      "Unauthenticat ed - CO Password: W"
+     ],
+     [
+      "zero_all",
+      "Zeroize All SSPs (KDKs, Key Indices, User Password, and CO Password)",
+      "",
+      "",
+      "Serial Message Response",
+      "Command",
+      "OK or ERR",
+      "",
+      "",
+      "None",
+      "",
+      "",
+      "Unauthenticat ed - CO Password: Z - User Password: Z - KDK: Z - KDK Hash: Z - Key Index: Z - AES Key: Z - AES IV: Z"
+     ],
+     [
+      "self_test",
+      "Perform Self-Test",
+      "",
+      "",
+      "Serial Message Response",
+      "Command",
+      "OK or ERR",
+      "",
+      "",
+      "None",
+      "",
+      "",
+      "Unauthenticat ed"
+     ],
+     [
+      "get_id",
+      "Get Module Firmware Version",
+      "",
+      "",
+      "Serial Message Response",
+      "Command",
+      "Firmwar e Identifie r",
+      "",
+      "",
+      "None",
+      "",
+      "",
+      "Unauthenticat ed"
+     ],
+     [
+      "get_name",
+      "Get Module Part Number and Hardware Version",
+      "",
+      "",
+      "Serial Message Response",
+      "Command",
+      "Hardwa re Identifie rs",
+      "",
+      "",
+      "None",
+      "",
+      "",
+      "Unauthenticat ed"
+     ],
+     [
+      "zero_tx",
+      "Zeroize Encryption Channel KDK and Key Index",
+      "",
+      "",
+      "Serial Message Response",
+      "Command & Channel",
+      "OK or ERR",
+      "",
+      "",
+      "None",
+      "",
+      "",
+      "User - KDK: Z - AES Key: Z - Key Index: Z - User Password: E"
+     ],
+     [
+      "zero_rx",
+      "Zeroize Decryption Channel",
+      "",
+      "",
+      "Serial Message Response",
+      "Command & Channel",
+      "OK or ERR",
+      "",
+      "",
+      "None",
+      "",
+      "",
+      "User - KDK: Z - AES Key: Z - Key Index:"
+     ]
+    ],
+    "nRows": 10,
+    "nCols": 13
+   },
+   {
+    "page": 19,
+    "index": 16,
+    "rows": [
+     [
+      "Name",
+      "",
+      "Descriptio",
+      "",
+      "Indicator",
+      "Inputs",
+      "",
+      "Output",
+      "",
+      "",
+      "Security",
+      "",
+      "SSP Access"
+     ],
+     [
+      "",
+      "",
+      "n",
+      "",
+      "",
+      "",
+      "",
+      "s",
+      "",
+      "",
+      "Functions",
+      "",
+      ""
+     ],
+     [
+      "",
+      "KDK and Key Index",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Z - User Password: E"
+     ],
+     [
+      "set_rx_ind ex",
+      "Set One Decryption Channel's Key Index, Derive and Load new Key",
+      "",
+      "",
+      "Serial Message Response",
+      "Command, Channel & new Key Index",
+      "OK or ERR",
+      "",
+      "",
+      "Key Roll Authenticati on",
+      "",
+      "",
+      "User - AES Key: G,E - Key Index: W - User Password: E"
+     ],
+     [
+      "get_status",
+      "Get Module Status",
+      "",
+      "",
+      "Serial Message Response",
+      "Command",
+      "Status Code",
+      "",
+      "",
+      "Authenticati on",
+      "",
+      "",
+      "User - User Password: E"
+     ],
+     [
+      "get_tx_has h",
+      "Get One Encryption Channel KDK Hash",
+      "",
+      "",
+      "Serial Message Response",
+      "Command & Channel",
+      "KDK Hash or ERR",
+      "",
+      "",
+      "KDK Hash Authenticati on",
+      "",
+      "",
+      "User - KDK Hash: G,R - User Password: E"
+     ],
+     [
+      "get_tx_ind ex",
+      "Get One Encryption Channel Key Index",
+      "",
+      "",
+      "Serial Message Response",
+      "Command & Channel",
+      "Key Index or ERR",
+      "",
+      "",
+      "Authenticati on",
+      "",
+      "",
+      "User - Key Index: R - User Password: E"
+     ],
+     [
+      "get_rx_ha sh",
+      "Get One Decryption Channel KDK Hash",
+      "",
+      "",
+      "Serial Message Response",
+      "Command",
+      "KDK Hash or ERR",
+      "",
+      "",
+      "KDK Hash Authenticati on",
+      "",
+      "",
+      "User - KDK Hash: G,R"
+     ],
+     [
+      "get_rx_ind ex",
+      "Get One Decryption Channel Key Index",
+      "",
+      "",
+      "Serial Message Response",
+      "Command & Channel",
+      "Key Index or ERR",
+      "",
+      "",
+      "Authenticati on",
+      "",
+      "",
+      "User - Key Index: R - User Password: E"
+     ],
+     [
+      "get_trn",
+      "Get 256-bit Random Number",
+      "",
+      "",
+      "Serial Message Response",
+      "Command",
+      "OK or ERR",
+      "",
+      "",
+      "DRBG Authenticati on",
+      "",
+      "",
+      "User - User Password: E - Entropy Input: G,E - DRBG Seed: G,E - DRBG V: G,E - DRBG Key: G,E"
+     ],
+     [
+      "co_valid",
+      "Validate CO Password",
+      "",
+      "",
+      "Serial Message Response",
+      "Command/ CO Password",
+      "OK or ERR",
+      "",
+      "",
+      "Authenticati on",
+      "",
+      "",
+      "Crypto Officer - CO Password: E - User Password: E"
+     ]
+    ],
+    "nRows": 11,
+    "nCols": 13
+   },
+   {
+    "page": 20,
+    "index": 17,
+    "rows": [
+     [
+      "Name",
+      "",
+      "Descriptio",
+      "",
+      "Indicator",
+      "Inputs",
+      "",
+      "Output",
+      "",
+      "",
+      "Security",
+      "",
+      "SSP Access"
+     ],
+     [
+      "",
+      "",
+      "n",
+      "",
+      "",
+      "",
+      "",
+      "s",
+      "",
+      "",
+      "Functions",
+      "",
+      ""
+     ],
+     [
+      "set_tx_key",
+      "Load One Encryption Channel KDK",
+      "",
+      "",
+      "Serial Message Response",
+      "Command & KDK",
+      "OK or ERR",
+      "",
+      "",
+      "Key Roll Authenticati on",
+      "",
+      "",
+      "Crypto Officer - KDK: W - AES Key: G - Key Index: W - CO Password: E"
+     ],
+     [
+      "set_tx_roll",
+      "Increment One Encryption Channel Key Index, Derive and Load new Key",
+      "",
+      "",
+      "Serial Message Response",
+      "Command",
+      "OK or ERR",
+      "",
+      "",
+      "Key Roll Authenticati on",
+      "",
+      "",
+      "Crypto Officer - AES Key: G - Key Index: W - CO Password: E"
+     ],
+     [
+      "set_rx_key",
+      "Load One Decryption Channel KDK",
+      "",
+      "",
+      "Serial Message Response",
+      "Command & KDK",
+      "OK or ERR",
+      "",
+      "",
+      "Key Roll Authenticati on",
+      "",
+      "",
+      "Crypto Officer - KDK: W - AES Key: G - Key Index: W - CO Password: E"
+     ],
+     [
+      "Datapath Encryption",
+      "Encrypt Tx Channel plaintext. Automatica lly performed when KDK and Key Index are provisione d for a channel using serial command message, and Tx Plaintext Data Packet loaded into module on Data Input interface.",
+      "",
+      "",
+      "Bits 126- 119 of the get_status serial command response.",
+      "Tx Channel plaintext data packets",
+      "Tx Channe l cipherte xt data packets",
+      "",
+      "",
+      "Encryption",
+      "",
+      "",
+      "Crypto Officer - AES Key: E"
+     ],
+     [
+      "Datapath Decryption",
+      "Decrypt Rx Channel - Automatica",
+      "",
+      "",
+      "Bits 189- 126 of the get_status",
+      "Rx Channel plaintext",
+      "Rx Channe l",
+      "",
+      "",
+      "Decryption",
+      "",
+      "",
+      "Crypto Officer - AES Key: E"
+     ]
+    ],
+    "nRows": 7,
+    "nCols": 13
+   },
+   {
+    "page": 21,
+    "index": 18,
+    "rows": [
+     [
+      "Name",
+      "",
+      "Descriptio",
+      "",
+      "Indicator",
+      "Inputs",
+      "",
+      "Output",
+      "",
+      "",
+      "Security",
+      "",
+      "SSP Access"
+     ],
+     [
+      "",
+      "",
+      "n",
+      "",
+      "",
+      "",
+      "",
+      "s",
+      "",
+      "",
+      "Functions",
+      "",
+      ""
+     ],
+     [
+      "",
+      "lly performed when KDK and Key Index are provisione d for a channel using serial command message, and Rx Ciphertext Data Packet is loaded into module on Data Input interface",
+      "",
+      "",
+      "serial command response.",
+      "data packets",
+      "cipherte xt data packets",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Automatic Tx Key Roll",
+      "Tx Channel Key Roll - Automatica lly performed when number of encrypted blocks for a channel is 2^32 blocks to prevent key exhaustion .",
+      "",
+      "",
+      "Bits 118- 115 of the get_status serial command response. get_tx_ind ex serial response message.",
+      "None",
+      "New AES Key",
+      "",
+      "",
+      "Key Roll",
+      "",
+      "",
+      "Unauthenticat ed - AES Key: G,W - Key Index: W"
+     ]
+    ],
+    "nRows": 4,
+    "nCols": 13
+   },
+   {
+    "page": 24,
+    "index": 19,
+    "rows": [
+     [
+      "",
+      "Mechanism",
+      "",
+      "",
+      "Inspection Frequency",
+      "Inspection Guidance",
+      ""
+     ],
+     [
+      "Tamper-proof encapsulating material",
+      "",
+      "",
+      "Inspected at factory. Module is completely enclosed by the Datum radio chassis, and is not accessible by the operator of the radio. If the operator suspects the radio has been tampered with, the operator should immediately take the radio out of service and contact Datum Systems.",
+      "",
+      "Factory only inspection: Look for damage to the metal covers on the module's PCB. If the metal covers are missing or damaged, look for any damage to the epoxy coating. If the metal covers are missing or damaged, or the epoxy is damaged and the module is still functioning, zeroize the module and securely destroy the module.",
+      ""
+     ]
+    ],
+    "nRows": 2,
+    "nCols": 7
+   },
+   {
+    "page": 24,
+    "index": 20,
+    "rows": [
+     [
+      "",
+      "Storage",
+      "",
+      "Description",
+      "",
+      "Persistence",
+      ""
+     ],
+     [
+      "",
+      "Area Name",
+      "",
+      "",
+      "",
+      "Type",
+      ""
+     ],
+     [
+      "MRAM",
+      "",
+      "",
+      "Magnetroresistive RAM",
+      "Static",
+      "",
+      ""
+     ],
+     [
+      "FPGA BRAM",
+      "",
+      "",
+      "FPGA Block RAM/Registers",
+      "Dynamic",
+      "",
+      ""
+     ],
+     [
+      "ATECC608C",
+      "",
+      "",
+      "Security IC",
+      "Dynamic",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 5,
+    "nCols": 7
+   },
+   {
+    "page": 24,
+    "index": 21,
+    "rows": [
+     [
+      "Name",
+      "From",
+      "To",
+      "Format Type",
+      "Distribution Type",
+      "",
+      "",
+      "Entry",
+      "",
+      "",
+      "SFI or",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "Algorithm",
+      ""
+     ],
+     [
+      "SSP Input",
+      "Datum radio motherboard",
+      "MRAM",
+      "Plaintext",
+      "Manual",
+      "",
+      "Electronic",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "SSP Output",
+      "FPGA BRAM",
+      "Datum radio motherboard",
+      "Plaintext",
+      "Manual",
+      "",
+      "Electronic",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 4,
+    "nCols": 12
+   },
+   {
+    "page": 25,
+    "index": 22,
+    "rows": [
+     [
+      "",
+      "Zeroization",
+      "",
+      "Description",
+      "Rationale",
+      "",
+      "Operator",
+      ""
+     ],
+     [
+      "",
+      "Method",
+      "",
+      "",
+      "",
+      "",
+      "Initiation",
+      ""
+     ],
+     [
+      "Serial Command",
+      "",
+      "",
+      "The zeroization is performed by the module overwriting zeroes to the memory location occupied by the SSP. Successful Zeroization is indicated by an OK response from the serial command.",
+      "The operator (Datum radio), interacting with the module, is responsible for calling the appropriate zeroization serial command messages listed in the above table to zeroize the SSPs. The completion of a zeroization serial command with an OK serial response will indicate that a zeroization procedure succeeded.",
+      "By invocation through serial command message.",
+      "",
+      ""
+     ],
+     [
+      "Incorrect User Credentials",
+      "",
+      "",
+      "Any User serial message command received with incorrect User credentials will zeroize the module, with the exception of the get_status serial command message.",
+      "Incorrect user credentials are not allowed, with the exception of the get_status serial command message. Zeroization of the module is indicated by the ERR response message.",
+      "Send any serial command message that requires user credentials with the incorrect user credentials.",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 4,
+    "nCols": 8
+   },
+   {
+    "page": 26,
+    "index": 23,
+    "rows": [
+     [
+      "Name",
+      "Description",
+      "",
+      "Size -",
+      "",
+      "",
+      "Type -",
+      "",
+      "Generated By",
+      "Establish ed By",
+      "Used By"
+     ],
+     [
+      "",
+      "",
+      "",
+      "Strengt",
+      "",
+      "",
+      "Categor",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "h",
+      "",
+      "",
+      "y",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "User Passwo rd",
+      "User Password",
+      "128 - 128",
+      "",
+      "",
+      "Memoriz ed Secret - CSP",
+      "",
+      "",
+      "",
+      "",
+      "Authenticati on"
+     ],
+     [
+      "CO Passwo rd",
+      "Crypto Officer Password",
+      "128 - 128",
+      "",
+      "",
+      "Memoriz ed Secret - CSP",
+      "",
+      "",
+      "",
+      "",
+      "Authenticati on"
+     ],
+     [
+      "KDK",
+      "AES key used as input for KBKDF KMAC",
+      "128, 192, 256 - 128, 192, 256",
+      "",
+      "",
+      "Symmetri c Key - CSP",
+      "",
+      "",
+      "",
+      "",
+      "KDF KMAC Sp800- 108r1 (A7740)"
+     ],
+     [
+      "AES Key",
+      "AES key used for Encryption and Decryption",
+      "128, 192, 256 - 128, 192, 256",
+      "",
+      "",
+      "Symmetri c Key - CSP",
+      "",
+      "",
+      "KDF KMAC Sp800- 108r1 (A7740)",
+      "",
+      "Encryption Decryption"
+     ],
+     [
+      "AES IV",
+      "DRBG output truncated to 128 bits and used internally as initialization vector",
+      "128 - 128",
+      "",
+      "",
+      "Random Bits - PSP",
+      "",
+      "",
+      "DRBG",
+      "",
+      "Encryption Decryption"
+     ],
+     [
+      "KDK Hash",
+      "Hash Used for KDK Entry Verification",
+      "256 - 256",
+      "",
+      "",
+      "Hash - PSP",
+      "",
+      "",
+      "KDK Hash SHA3-256 (A7740)",
+      "",
+      "KDK Hash"
+     ],
+     [
+      "Key Index",
+      "Index used by KDF to Generate AES Key used for Encryption/Decrypt ion",
+      "16 -",
+      "",
+      "",
+      "KDF Input - PSP",
+      "",
+      "",
+      "Key Roll",
+      "",
+      "Key Roll"
+     ],
+     [
+      "Entropy Input",
+      "Entropy material for DRBG",
+      "256 - 256",
+      "",
+      "",
+      "Entropy Input - CSP",
+      "",
+      "",
+      "ATECC60 8C",
+      "",
+      "DRBG"
+     ],
+     [
+      "DRBG Seed",
+      "Seeding material for DRBG",
+      "384 - 256",
+      "",
+      "",
+      "Seed - CSP",
+      "",
+      "",
+      "DRBG",
+      "",
+      "DRBG"
+     ],
+     [
+      "DRBG V",
+      "DRBG internal state value",
+      "256 - 256",
+      "",
+      "",
+      "Internal State Value - CSP",
+      "",
+      "",
+      "DRBG",
+      "",
+      "DRBG"
+     ],
+     [
+      "DRBG Key",
+      "DRBG internal state value",
+      "128 - 128",
+      "",
+      "",
+      "Internal State Value - CSP",
+      "",
+      "",
+      "DRBG",
+      "",
+      "DRBG"
+     ]
+    ],
+    "nRows": 14,
+    "nCols": 11
+   },
+   {
+    "page": 27,
+    "index": 24,
+    "rows": [
+     [
+      "Name",
+      "",
+      "Input -",
+      "",
+      "Storage",
+      "",
+      "Storage",
+      "",
+      "Zeroization",
+      "Related SSPs"
+     ],
+     [
+      "",
+      "",
+      "Output",
+      "",
+      "",
+      "",
+      "Duration",
+      "",
+      "",
+      ""
+     ],
+     [
+      "User Password",
+      "SSP Input",
+      "",
+      "",
+      "MRAM:Plaintext",
+      "",
+      "",
+      "",
+      "Serial Command Incorrect User Credentials",
+      ""
+     ],
+     [
+      "CO Password",
+      "SSP Input",
+      "",
+      "",
+      "MRAM:Plaintext",
+      "",
+      "",
+      "",
+      "Serial Command Incorrect User Credentials",
+      ""
+     ],
+     [
+      "KDK",
+      "SSP Input",
+      "",
+      "",
+      "MRAM:Plaintext",
+      "",
+      "",
+      "",
+      "Serial Command Incorrect User Credentials",
+      "AES Key:Derives"
+     ],
+     [
+      "AES Key",
+      "",
+      "",
+      "",
+      "FPGA BRAM:Plaintext",
+      "",
+      "",
+      "",
+      "Serial Command Incorrect User Credentials",
+      "KDK:Derived From"
+     ],
+     [
+      "AES IV",
+      "",
+      "",
+      "",
+      "FPGA BRAM:Plaintext",
+      "Ephemeral",
+      "",
+      "",
+      "Serial Command Incorrect User Credentials",
+      "AES Key:Used With"
+     ],
+     [
+      "KDK Hash",
+      "SSP Output",
+      "",
+      "",
+      "FPGA BRAM:Plaintext",
+      "",
+      "",
+      "",
+      "Serial Command Incorrect User Credentials",
+      "KDK:Paired With"
+     ],
+     [
+      "Key Index",
+      "SSP Input SSP Output",
+      "",
+      "",
+      "MRAM:Plaintext",
+      "",
+      "",
+      "",
+      "Serial Command Incorrect User Credentials",
+      "AES Key:Derives"
+     ],
+     [
+      "Entropy Input",
+      "",
+      "",
+      "",
+      "ATECC608C:Plaintext",
+      "Ephemeral",
+      "",
+      "",
+      "Serial Command Incorrect User Credentials",
+      "DRBG Seed:Derives"
+     ],
+     [
+      "DRBG Seed",
+      "",
+      "",
+      "",
+      "ATECC608C:Plaintext",
+      "Ephemeral",
+      "",
+      "",
+      "Serial Command Incorrect User Credentials",
+      "Entropy Input:Derived From DRBG V Value:Derives DRBG Key Value:Derives"
+     ],
+     [
+      "DRBG V",
+      "",
+      "",
+      "",
+      "ATECC608C:Plaintext",
+      "Ephemeral",
+      "",
+      "",
+      "Serial Command Incorrect User Credentials",
+      "DRBG Seed:Derived From"
+     ],
+     [
+      "DRBG Key",
+      "",
+      "",
+      "",
+      "ATECC608C:Plaintext",
+      "Ephemeral",
+      "",
+      "",
+      "Serial Command Incorrect User Credentials",
+      "DRBG Seed:Derived From"
+     ]
+    ],
+    "nRows": 13,
+    "nCols": 10
+   },
+   {
+    "page": 28,
+    "index": 25,
+    "rows": [
+     [
+      "",
+      "Algorithm or",
+      "",
+      "Test Properties",
+      "",
+      "Test",
+      "",
+      "",
+      "Test",
+      "",
+      "Indicator",
+      "Details"
+     ],
+     [
+      "",
+      "Test",
+      "",
+      "",
+      "",
+      "Method",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      ""
+     ],
+     [
+      "CRC32",
+      "",
+      "",
+      "32 bits",
+      "EDC",
+      "",
+      "",
+      "SW/FW Integrity",
+      "",
+      "",
+      "LED",
+      "EDC for FPGA configuration per [IG 10.3.F]"
+     ],
+     [
+      "Entropy Start- up Health Tests",
+      "",
+      "",
+      "False positive rates of 2^-20 (APT) and 2^-50 (RCT)",
+      "APT and RCT",
+      "",
+      "",
+      "Critical Function",
+      "",
+      "",
+      "LED",
+      "Sp 800-90B power-up health tests"
+     ]
+    ],
+    "nRows": 4,
+    "nCols": 12
+   },
+   {
+    "page": 28,
+    "index": 26,
+    "rows": [
+     [
+      "",
+      "Algorithm",
+      "",
+      "",
+      "Test",
+      "",
+      "",
+      "Test",
+      "",
+      "",
+      "Test",
+      "",
+      "Indicator",
+      "Details",
+      "Conditions"
+     ],
+     [
+      "",
+      "or Test",
+      "",
+      "",
+      "Properties",
+      "",
+      "",
+      "Method",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "SHA3",
+      "",
+      "",
+      "256",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Serial Response Message, HW Error LED=Off, HW Error pin='0'",
+      "KDK Hash",
+      "Reset, Periodic"
+     ],
+     [
+      "AES Encrypt 1",
+      "",
+      "",
+      "128, 192, 256",
+      "",
+      "",
+      "Comparison",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Serial Response Message, HW Error LED=Off, HW Error pin='0'",
+      "Encryption for Encryption Engine Instance 1",
+      "Reset, self_test serial command, Periodic"
+     ],
+     [
+      "AES Encrypt 2",
+      "",
+      "",
+      "128, 192, 256",
+      "",
+      "",
+      "Comparison",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Serial Response Message, HW Error LED=Off,",
+      "Encryption for Encryption Engine Instance 2",
+      "Reset, self_test serial command, Periodic"
+     ]
+    ],
+    "nRows": 5,
+    "nCols": 15
+   },
+   {
+    "page": 29,
+    "index": 27,
+    "rows": [
+     [
+      "",
+      "Algorithm",
+      "",
+      "",
+      "Test",
+      "",
+      "",
+      "Test",
+      "",
+      "",
+      "Test",
+      "",
+      "Indicator",
+      "Details",
+      "Conditions"
+     ],
+     [
+      "",
+      "or Test",
+      "",
+      "",
+      "Properties",
+      "",
+      "",
+      "Method",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "HW Error pin='0'",
+      "",
+      ""
+     ],
+     [
+      "AES Decrypt 1",
+      "",
+      "",
+      "128, 192, 256",
+      "",
+      "",
+      "Comparison",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Serial Response Message, HW Error LED=Off, HW Error pin='0'",
+      "Decryption for Decryption Engine Instance 1",
+      "Reset, self_test serial command, Periodic"
+     ],
+     [
+      "AES Decrypt 2",
+      "",
+      "",
+      "128, 192, 256",
+      "",
+      "",
+      "Comparison",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Serial Response Message, HW Error LED=Off, HW Error pin='0'",
+      "Decryption for Decryption Engine Instance 2",
+      "Reset, self_test serial command, Periodic"
+     ],
+     [
+      "KBKDF KMAC",
+      "",
+      "",
+      "256",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Serial Response Message, HW Error LED=Off, HW Error pin='0'",
+      "Key Roll Derive New Key",
+      "Reset, self_test serial command, Periodic"
+     ],
+     [
+      "Round Key Expansion",
+      "",
+      "",
+      "AES key expands into round keys",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "Critical Function",
+      "",
+      "",
+      "Serial Response Message, HW Error LED=Off, HW Error pin='0'",
+      "Key Expansion Test",
+      "Reset, self_test serial command, Periodic"
+     ],
+     [
+      "DRBG",
+      "",
+      "",
+      "Instantiate and Generate",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Serial Response Message, HW Error LED=Off, HW Error pin='0'",
+      "DRBG Test",
+      "Reset, self_test serial command, Periodic"
+     ],
+     [
+      "Entropy Continuous Health Tests",
+      "",
+      "",
+      "False positive rates of 2^- 20 (APT) and 2^-50 (RCT)",
+      "",
+      "",
+      "APT and RCT",
+      "",
+      "",
+      "Critical Function",
+      "",
+      "",
+      "Serial Response Message, HW Error LED=Off, HW Error pin='0'",
+      "Health Tests",
+      "Reset, self_test serial command, Periodic"
+     ],
+     [
+      "AES-ECB Encrypt",
+      "",
+      "",
+      "128",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "Serial Response Message, HW Error",
+      "Encryption known answer test",
+      "Reset, self_test serial"
+     ]
+    ],
+    "nRows": 10,
+    "nCols": 15
+   },
+   {
+    "page": 30,
+    "index": 28,
+    "rows": [
+     [
+      "",
+      "Algorithm",
+      "",
+      "",
+      "Test",
+      "",
+      "",
+      "Test",
+      "",
+      "",
+      "Test",
+      "",
+      "Indicator",
+      "Details",
+      "Conditions"
+     ],
+     [
+      "",
+      "or Test",
+      "",
+      "",
+      "Properties",
+      "",
+      "",
+      "Method",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "LED=Off, HW Error pin='0'",
+      "",
+      "command, Periodic"
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 15
+   },
+   {
+    "page": 30,
+    "index": 29,
+    "rows": [
+     [
+      "",
+      "Algorithm or",
+      "",
+      "Test Method",
+      "Test Type",
+      "Period",
+      "",
+      "Periodic",
+      ""
+     ],
+     [
+      "",
+      "Test",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Method",
+      ""
+     ],
+     [
+      "CRC32",
+      "",
+      "",
+      "EDC",
+      "SW/FW Integrity",
+      "Every time the module is reset",
+      "Reset the module",
+      "",
+      ""
+     ],
+     [
+      "Entropy Start-up Health Tests",
+      "",
+      "",
+      "APT and RCT",
+      "Critical Function",
+      "Every time the module is reset",
+      "Reset the module",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 4,
+    "nCols": 9
+   },
+   {
+    "page": 30,
+    "index": 30,
+    "rows": [
+     [
+      "",
+      "Algorithm or",
+      "",
+      "Test Method",
+      "Test Type",
+      "Period",
+      "Periodic Method"
+     ],
+     [
+      "",
+      "Test",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "SHA3",
+      "",
+      "",
+      "KAT",
+      "CAST",
+      "24 hours",
+      "Programmatically, self_test Serial Command Message"
+     ],
+     [
+      "AES Encrypt 1",
+      "",
+      "",
+      "Comparison",
+      "CAST",
+      "Continuous",
+      ""
+     ],
+     [
+      "AES Encrypt 2",
+      "",
+      "",
+      "Comparison",
+      "CAST",
+      "Continuous",
+      ""
+     ],
+     [
+      "AES Decrypt 1",
+      "",
+      "",
+      "Comparison",
+      "CAST",
+      "Continuous",
+      ""
+     ],
+     [
+      "AES Decrypt 2",
+      "",
+      "",
+      "Comparison",
+      "CAST",
+      "Continuous",
+      ""
+     ],
+     [
+      "KBKDF KMAC",
+      "",
+      "",
+      "KAT",
+      "CAST",
+      "24 hours",
+      "Programmatically, self_test Serial Command Message"
+     ],
+     [
+      "Round Key Expansion",
+      "",
+      "",
+      "KAT",
+      "Critical Function",
+      "24 hours",
+      "Programmatically, self_test Serial Command Message"
+     ],
+     [
+      "DRBG",
+      "",
+      "",
+      "KAT",
+      "CAST",
+      "24 hours",
+      "Programmatically, self_test Serial Command Message"
+     ],
+     [
+      "Entropy Continuous Health Tests",
+      "",
+      "",
+      "APT and RCT",
+      "Critical Function",
+      "Continuous",
+      "Programmatically, self_test or get_trn Serial Command Message."
+     ],
+     [
+      "AES-ECB Encrypt",
+      "",
+      "",
+      "KAT",
+      "CAST",
+      "24 hours",
+      "Programmatically, self_test Serial Command Message"
+     ]
+    ],
+    "nRows": 12,
+    "nCols": 7
+   },
+   {
+    "page": 31,
+    "index": 31,
+    "rows": [
+     [
+      "Name",
+      "Description",
+      "Conditions",
+      "",
+      "Recovery",
+      "",
+      "Indicator"
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "Method",
+      "",
+      ""
+     ],
+     [
+      "Init Error",
+      "Module cannot initialize",
+      "FPGA configuration error",
+      "Reset the module",
+      "",
+      "",
+      "After Reset, Init Error pin remains asserted and Init Error LED remains on"
+     ],
+     [
+      "HW Error",
+      "Any self-test failure",
+      "Powerup self-test failure, Conditional self-test failure, Periodic self-test failure",
+      "Reset the module",
+      "",
+      "",
+      "HW Error Pin Asserted, HW Error LED Illuminated, Fault Status Serial Message"
+     ],
+     [
+      "EFP Error",
+      "EFP",
+      "Supply voltages or FPGA die temperature outside of approved range",
+      "Reset the module",
+      "",
+      "",
+      "HW Error Pin Asserted, HW Error LED Illuminated, Fault Status Serial Message"
+     ]
+    ],
+    "nRows": 5,
+    "nCols": 7
+   },
+   {
+    "page": 32,
+    "index": 32,
+    "rows": [
+     [
+      "",
+      "Status Bit",
+      "",
+      "",
+      "Name",
+      "",
+      "",
+      "Description",
+      ""
+     ],
+     [
+      "7-0",
+      "",
+      "",
+      "Response Code",
+      "",
+      "",
+      "0x21 = get_status response message.",
+      "",
+      ""
+     ],
+     [
+      "23-8",
+      "",
+      "",
+      "Stored Error Log",
+      "",
+      "",
+      "Stored Error Log (Stored when entering the Error State) Bit 23: CO Authentication Not Loaded Bit 22: Operational / Operational LED On Bit 21: HW Fault Error / Fault LED On Bit 20: 3.3V Power Supply Out of Range Bit 19: 2.5V Power Supply Out of Range Bit 18: 1.8V Power Supply Out of Range Bit 17: 1.0V Power Supply Out of Range Bit 16: Temperature Out of Range Bit 15: ATECC608C Cryptographic IC Fault Bit 14: SHA3-256 Self-Test Error Bit 13: KMAC256 Self-Test Error Bit 12: KDF KMAC Self-Test Error Bit 11: AES-CBC3 Encryption Self-Test Error Bit 10: AES-CBC3 Encryption Comparison Test Error Bit 9: AES-CBC3 Decryption Self-Test Error Bit 8: AES-CBC3 Decryption Comparison Test Error",
+      "",
+      ""
+     ],
+     [
+      "39-24",
+      "",
+      "",
+      "Current Errors",
+      "",
+      "",
+      "Bit 39: CO Authentication Not Loaded Bit 38: Operational / Operational LED On Bit 37: HW Fault Error / Fault LED On Bit 36: 3.3V Power Supply Out of Range Bit 35: 2.5V Power Supply Out of Range Bit 34: 1.8V Power Supply Out of Range Bit 33: 1.0V Power Supply Out of Range Bit 32: Temperature Out of Range Bit 31: ATECC608C Cryptographic IC Fault Bit 30: SHA3-256 Self-Test Error Bit 29: KMAC256 Self-Test Error Bit 28: KDF KMAC Self-Test Error Bit 27: AES-CBC3 Encryption Self-Test Error Bit 26: AES-CBC3 Encryption Comparison Test Error Bit 25: AES-CBC3 Decryption Self-Test Error Bit 24: AES-CBC3 Decryption Comparison Test Error",
+      "",
+      ""
+     ],
+     [
+      "53-40",
+      "",
+      "",
+      "VMon3v3",
+      "",
+      "",
+      "3.3V Power Supply Monitor Value.",
+      "",
+      ""
+     ],
+     [
+      "67-54",
+      "",
+      "",
+      "VMon2v5",
+      "",
+      "",
+      "2.5V Power Supply Monitor Value.",
+      "",
+      ""
+     ],
+     [
+      "81-68",
+      "",
+      "",
+      "Vaux",
+      "",
+      "",
+      "1.8V Power Supply Monitor Value.",
+      "",
+      ""
+     ],
+     [
+      "95-82",
+      "",
+      "",
+      "VInt",
+      "",
+      "",
+      "1.0V Power Supply Monitor Value.",
+      "",
+      ""
+     ],
+     [
+      "109-96",
+      "",
+      "",
+      "Temp",
+      "",
+      "",
+      "FPGA Junction temperature monitor value.",
+      "",
+      ""
+     ],
+     [
+      "110",
+      "",
+      "",
+      "SelfTestRd",
+      "",
+      "",
+      "ATECC608C Self-Test Complete Since Last get_status Command.",
+      "",
+      ""
+     ],
+     [
+      "111",
+      "",
+      "",
+      "TestActive",
+      "",
+      "",
+      "Module in Factory Test Mode.",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 11,
+    "nCols": 9
+   },
+   {
+    "page": 33,
+    "index": 33,
+    "rows": [
+     [
+      "",
+      "Status Bit",
+      "",
+      "",
+      "Name",
+      "",
+      "",
+      "Description",
+      ""
+     ],
+     [
+      "112",
+      "",
+      "",
+      "FlashLocked",
+      "",
+      "",
+      "Bitstream File / Flash Write Protected.",
+      "",
+      ""
+     ],
+     [
+      "113",
+      "",
+      "",
+      "CfgLocked",
+      "",
+      "",
+      "ATECC608C Configuration Locked / Write Protected.",
+      "",
+      ""
+     ],
+     [
+      "114",
+      "",
+      "",
+      "OtpLocked",
+      "",
+      "",
+      "ATECC608C OTP Memory Locked.",
+      "",
+      ""
+     ],
+     [
+      "118-115",
+      "",
+      "",
+      "ERollRqstBus",
+      "",
+      "",
+      "Encryption Channel 4:1 KeyRoll requested.",
+      "",
+      ""
+     ],
+     [
+      "122-119",
+      "",
+      "",
+      "E-RK/IV Alarms",
+      "",
+      "",
+      "Encryption Channel 4:1 round key or IV buffer empty",
+      "",
+      ""
+     ],
+     [
+      "126-123",
+      "",
+      "",
+      "EKeyZeroBus",
+      "",
+      "",
+      "Encryption Channel 4:1 KDK is Zero.",
+      "",
+      ""
+     ],
+     [
+      "157-126",
+      "",
+      "",
+      "D-RK/IV Alarms",
+      "",
+      "",
+      "Decryption Channel 32:1 round key or IV buffer empty",
+      "",
+      ""
+     ],
+     [
+      "189-158",
+      "",
+      "",
+      "EKeyZeroBus",
+      "",
+      "",
+      "Encryption Channel 4:1 KDK is Zero.",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 9,
+    "nCols": 9
+   },
+   {
+    "page": 34,
+    "index": 34,
+    "rows": [
+     [
+      "Temp/Voltage Type",
+      "",
+      "Temperature or",
+      "",
+      "Specify EFP or EFT",
+      "",
+      "Specify if this condition",
+      ""
+     ],
+     [
+      "",
+      "",
+      "Voltage",
+      "",
+      "",
+      "",
+      "results in a shutdown or",
+      ""
+     ],
+     [
+      "",
+      "",
+      "measurement",
+      "",
+      "",
+      "",
+      "zeroization",
+      ""
+     ],
+     [
+      "Junction Low Temperature",
+      "<= -40C",
+      "",
+      "",
+      "EFP",
+      "Shutdown (EFP Error State)",
+      "",
+      ""
+     ],
+     [
+      "Junction High Temperature",
+      ">= +100C",
+      "",
+      "",
+      "EFP",
+      "Shutdown (EFP Error State)",
+      "",
+      ""
+     ],
+     [
+      "Low Voltage (1.0V supply)",
+      "<= 0.950V",
+      "",
+      "",
+      "EFP",
+      "Shutdown (EFP Error State)",
+      "",
+      ""
+     ],
+     [
+      "High Voltage (1.0V supply)",
+      ">= 1.050V",
+      "",
+      "",
+      "EFP",
+      "Shutdown (EFP Error State)",
+      "",
+      ""
+     ],
+     [
+      "Low Voltage (1.8V supply)",
+      "<= 1.710V",
+      "",
+      "",
+      "EFP",
+      "Shutdown (EFP Error State)",
+      "",
+      ""
+     ],
+     [
+      "High Voltage (1.8V supply)",
+      ">= 1.890V",
+      "",
+      "",
+      "EFP",
+      "Shutdown (EFP Error State)",
+      "",
+      ""
+     ],
+     [
+      "Low Voltage (2.5V supply)",
+      "<= 2.375V",
+      "",
+      "",
+      "EFP",
+      "Shutdown (EFP Error State)",
+      "",
+      ""
+     ],
+     [
+      "High Voltage (2.5V supply)",
+      ">= 2.625V",
+      "",
+      "",
+      "EFP",
+      "Shutdown (EFP Error State)",
+      "",
+      ""
+     ],
+     [
+      "Low Voltage (3.3V supply)",
+      "<= 3.135V",
+      "",
+      "",
+      "EFP",
+      "Shutdown (EFP Error State)",
+      "",
+      ""
+     ],
+     [
+      "High Voltage (3.3V supply)",
+      ">= 3.465V",
+      "",
+      "",
+      "EFP",
+      "Shutdown (EFP Error State)",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 13,
+    "nCols": 8
+   },
+   {
+    "page": 35,
+    "index": 35,
+    "rows": [
+     [
+      "Abbreviation",
+      "Full Specification Name"
+     ],
+     [
+      "[NIST]",
+      "National Institute of Standards and Technology"
+     ],
+     [
+      "[FIPS140\u20103]",
+      "Security Requirements for Cryptographic Modules, March 22, 2019"
+     ],
+     [
+      "[IG]",
+      "Implementation Guidance for FIPS PUB 140\u20103 and the Cryptographic Module Validation Program"
+     ],
+     [
+      "[ISO19790]",
+      "Information technology \u2013 Security techniques \u2013 Security requirements for cryptographic modules, 2012(2014)"
+     ],
+     [
+      "[38A]",
+      "NIST Special Publication 800-38A, Recommendation for Block Cipher Modes of Operation, December 2001"
+     ],
+     [
+      "[38B]",
+      "NIST Special Publication 800\u201038B, Recommendation for Block Cipher Modes of Operation: The CMAC Mode for Authentication, May 2005"
+     ]
+    ],
+    "nRows": 7,
+    "nCols": 2
+   }
+  ],
+  "services": [],
+  "portsAndInterfaces": [],
+  "approvedAlgorithmsDetailed": [],
+  "sensitiveSecurityParameters": [],
+  "securityLevels": [],
+  "revisionHistory": [],
+  "figures": [],
+  "tableProfiles": [],
+  "pdfTablesSha256": "48aad3079ed6ac50c7d0e6d4d163f8ab8064fa9b285f0922b8ba314c77a9ec07"
+ },
+ "extraction": {
+  "level": "metadata+text",
+  "tables": false
+ }
+}

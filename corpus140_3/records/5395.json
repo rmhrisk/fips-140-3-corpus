@@ -1,0 +1,2054 @@
+{
+ "certNumber": 5395,
+ "schemaVersion": "1.0-metadata",
+ "source": {
+  "certificateUrl": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5395",
+  "securityPolicyUrl": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5395.pdf",
+  "securityPolicyPdfSha256": "40122d1de4f84a08601dbb374b77ce5862ae2cb764fa33bbf0d4150fa9aec772"
+ },
+ "certificate": {
+  "approvedAlgorithms": [
+   {
+    "name": "AES-CTR",
+    "acvpValidationId": 40281,
+    "acvpCert": "A7671"
+   },
+   {
+    "name": "AES-KW",
+    "acvpValidationId": 40281,
+    "acvpCert": "A7671"
+   },
+   {
+    "name": "Counter DRBG",
+    "acvpValidationId": 40281,
+    "acvpCert": "A7671"
+   },
+   {
+    "name": "HMAC-SHA2-256",
+    "acvpValidationId": 40281,
+    "acvpCert": "A7671"
+   },
+   {
+    "name": "SHA2-256",
+    "acvpValidationId": 40281,
+    "acvpCert": "A7671"
+   }
+  ],
+  "moduleName": "Purity Encryption Module",
+  "standard": "FIPS 140-3",
+  "status": "Active",
+  "sunsetDate": "7/11/2031",
+  "caveat": "No assurance of the minimum strength of generated SSPs (e.g., keys); No assurance of minimum security of SSPs (e.g., keys, bit strings) that are externally loaded, or of SSPs established with externally loaded SSPs.",
+  "moduleType": "Software",
+  "embodiment": "MultiChipStand",
+  "description": "Purity Encryption Module is a standalone cryptographic module for the Purity Operating Environment for FlashArray (Purity//FA). Purity//FA powers Pure Storage's FlashArray family of products which provide economical all-flash storage. Purity Encryption Module enables FlashArray to support always-on, inline encryption of data with an internal key management scheme that requires no user intervention.",
+  "overallLevel": 1,
+  "testedConfigurations": [],
+  "vendor": {
+   "name": "Pure Storage, Inc.",
+   "addressLines": [
+    "2555 Augustine Drive",
+    "Santa Clara, California 94054",
+    "USA"
+   ]
+  },
+  "validationHistory": [
+   {
+    "date": "7/12/2026",
+    "type": "Initial",
+    "lab": "Teron Labs"
+   }
+  ],
+  "hardwareVersions": [],
+  "firmwareVersions": [],
+  "softwareVersions": [],
+  "allowedAlgorithms": [],
+  "securityLevelExceptions": []
+ },
+ "securityPolicy": {
+  "standard": "FIPS 140-3",
+  "pageCount": 28,
+  "sections": [],
+  "tables": [
+   {
+    "page": 5,
+    "index": 0,
+    "rows": [
+     [
+      "",
+      "Section",
+      "",
+      "",
+      "Title",
+      "",
+      "",
+      "Security Level",
+      ""
+     ],
+     [
+      "1",
+      "",
+      "",
+      "General",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "2",
+      "",
+      "",
+      "Cryptographic module specification",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "3",
+      "",
+      "",
+      "Cryptographic module interfaces",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "4",
+      "",
+      "",
+      "Roles, services, and authentication",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "5",
+      "",
+      "",
+      "Software/Firmware security",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "6",
+      "",
+      "",
+      "Operational environment",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "7",
+      "",
+      "",
+      "Physical security",
+      "",
+      "",
+      "N/A",
+      "",
+      ""
+     ],
+     [
+      "8",
+      "",
+      "",
+      "Non-invasive security",
+      "",
+      "",
+      "N/A",
+      "",
+      ""
+     ],
+     [
+      "9",
+      "",
+      "",
+      "Sensitive security parameter management",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "10",
+      "",
+      "",
+      "Self-tests",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "11",
+      "",
+      "",
+      "Life-cycle assurance",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "12",
+      "",
+      "",
+      "Mitigation of other attacks",
+      "",
+      "",
+      "N/A",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "Overall Level",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 14,
+    "nCols": 9
+   },
+   {
+    "page": 7,
+    "index": 1,
+    "rows": [
+     [
+      "Package or File Name",
+      "",
+      "Software/ Firmware",
+      "",
+      "Features",
+      "Integrity Test"
+     ],
+     [
+      "",
+      "",
+      "Version",
+      "",
+      "",
+      ""
+     ],
+     [
+      "libps_fips.so, libps_fips.hash",
+      "FA-2.0",
+      "",
+      "",
+      "",
+      "Yes"
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 6
+   },
+   {
+    "page": 8,
+    "index": 2,
+    "rows": [
+     [
+      "Operating System",
+      "Hardware Platform",
+      "Processors",
+      "PAA/PAI",
+      "",
+      "Hypervisor",
+      "",
+      "Version(s)"
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "or Host",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "OS",
+      "",
+      ""
+     ],
+     [
+      "Purity OS 6.10",
+      "FlashArray X90R3",
+      "Intel Xeon Gold 6252",
+      "Yes",
+      "",
+      "",
+      "",
+      "FA-2.0"
+     ],
+     [
+      "Purity OS 6.10",
+      "FlashArray X90R3",
+      "Intel Xeon Gold 6252",
+      "No",
+      "",
+      "",
+      "",
+      "FA-2.0"
+     ],
+     [
+      "Purity OS 6.10",
+      "FlashArray XL170R5",
+      "Intel Xeon PLATINUM 8568Y+",
+      "Yes",
+      "",
+      "",
+      "",
+      "FA-2.0"
+     ],
+     [
+      "Purity OS 6.10",
+      "FlashArray XL170R5",
+      "Intel Xeon PLATINUM 8568Y+",
+      "No",
+      "",
+      "",
+      "",
+      "FA-2.0"
+     ]
+    ],
+    "nRows": 7,
+    "nCols": 8
+   },
+   {
+    "page": 8,
+    "index": 3,
+    "rows": [
+     [
+      "",
+      "Operating",
+      "",
+      "Hardware Platform"
+     ],
+     [
+      "",
+      "System",
+      "",
+      ""
+     ],
+     [
+      "Purity OS 6.9",
+      "",
+      "",
+      "FlashArray X20 R4 with Intel\u00ae Xeon\u00ae Silver 4410Y"
+     ],
+     [
+      "Purity OS 6.9",
+      "",
+      "",
+      "FlashArray X50 R4 with Intel\u00ae Xeon\u00ae Silver 4410Y"
+     ],
+     [
+      "Purity OS 6.9",
+      "",
+      "",
+      "FlashArray X70 R4 with Intel\u00ae Xeon\u00ae Gold 5416S"
+     ],
+     [
+      "Purity OS 6.9",
+      "",
+      "",
+      "FlashArray X90 R4 with Intel\u00ae Xeon\u00ae Gold 5418N"
+     ],
+     [
+      "Purity OS 6.9",
+      "",
+      "",
+      "FlashArray C20 R4 with Intel\u00ae Xeon\u00ae Silver 4410Y"
+     ],
+     [
+      "Purity OS 6.9",
+      "",
+      "",
+      "FlashArray C50 R4 with Intel\u00ae Xeon\u00ae Silver 4410Y"
+     ],
+     [
+      "Purity OS 6.9",
+      "",
+      "",
+      "FlashArray C70 R4 with Intel\u00ae Xeon\u00ae Gold 5416S"
+     ],
+     [
+      "Purity OS 6.9",
+      "",
+      "",
+      "FlashArray C90 R4 with Intel\u00ae Xeon\u00ae Gold 5418N"
+     ],
+     [
+      "Purity OS 6.9",
+      "",
+      "",
+      "FlashArray C10 R3 with Intel\u00ae Xeon\u00ae Silver 4208"
+     ],
+     [
+      "Purity OS 6.9",
+      "",
+      "",
+      "FlashArray X20 R3 with Intel\u00ae Xeon\u00ae Silver 4210R"
+     ],
+     [
+      "Purity OS 6.9",
+      "",
+      "",
+      "FlashArray X50 R3 with Intel\u00ae Xeon\u00ae Silver 4214Y"
+     ],
+     [
+      "Purity OS 6.9",
+      "",
+      "",
+      "FlashArray X70 R3 with Intel\u00ae Xeon\u00ae Silver 6230"
+     ],
+     [
+      "Purity OS 6.9",
+      "",
+      "",
+      "FlashArray X90 R3 with Intel\u00ae Xeon\u00ae Silver 6252"
+     ],
+     [
+      "Purity OS 6.9",
+      "",
+      "",
+      "FlashArray C60 R3 with Intel\u00ae Xeon\u00ae Gold 6230"
+     ],
+     [
+      "Purity OS 6.9",
+      "",
+      "",
+      "FlashArray C40 R3 with Intel\u00ae Xeon\u00ae Silver 4210R"
+     ],
+     [
+      "Purity OS 6.9",
+      "",
+      "",
+      "FlashArray XL130 with Intel\u00ae Xeon\u00ae Gold 6338"
+     ],
+     [
+      "Purity OS 6.9",
+      "",
+      "",
+      "FlashArray XL170 with Intel\u00ae Xeon\u00ae Platinum 8368"
+     ],
+     [
+      "Purity OS 6.9",
+      "",
+      "",
+      "FlashArray XL130 R5 with Intel\u00ae Xeon\u00ae Gold 6554S"
+     ],
+     [
+      "Purity OS 6.9",
+      "",
+      "",
+      "FlashArray XL170 R5 with Intel\u00ae Xeon\u00ae Platinum 8568Y+"
+     ]
+    ],
+    "nRows": 21,
+    "nCols": 4
+   },
+   {
+    "page": 9,
+    "index": 4,
+    "rows": [
+     [
+      "",
+      "Operating",
+      "",
+      "Hardware Platform"
+     ],
+     [
+      "",
+      "System",
+      "",
+      ""
+     ],
+     [
+      "Purity OS 6.9",
+      "",
+      "",
+      "FlashArray X20 R5 with Intel\u00ae Xeon\u00ae Silver 4514Y"
+     ],
+     [
+      "Purity OS 6.9",
+      "",
+      "",
+      "FlashArray X50 R5 with Intel\u00ae Xeon\u00ae Silver 4514Y"
+     ],
+     [
+      "Purity OS 6.9",
+      "",
+      "",
+      "FlashArray X70 R5 with Intel\u00ae Xeon\u00ae Silver 4516Y+"
+     ],
+     [
+      "Purity OS 6.9",
+      "",
+      "",
+      "FlashArray X90 R5 with Intel\u00ae Xeon\u00ae Gold 5520+"
+     ],
+     [
+      "Purity OS 6.9",
+      "",
+      "",
+      "FlashArray C50 R5 with Intel\u00ae Xeon\u00ae Silver 4514Y"
+     ],
+     [
+      "Purity OS 6.9",
+      "",
+      "",
+      "FlashArray C70 R5 with Intel\u00ae Xeon\u00ae Silver 4516Y"
+     ],
+     [
+      "Purity OS 6.9",
+      "",
+      "",
+      "FlashArray C90 R5 with Intel\u00ae Xeon\u00ae Gold 5520+"
+     ],
+     [
+      "Purity OS 6.10",
+      "",
+      "",
+      "FlashArray X20 R4 with Intel\u00ae Xeon\u00ae Silver 4410Y"
+     ],
+     [
+      "Purity OS 6.10",
+      "",
+      "",
+      "FlashArray X50 R4 with Intel\u00ae Xeon\u00ae Silver 4410Y"
+     ],
+     [
+      "Purity OS 6.10",
+      "",
+      "",
+      "FlashArray X70 R4 with Intel\u00ae Xeon\u00ae Gold 5416S"
+     ],
+     [
+      "Purity OS 6.10",
+      "",
+      "",
+      "FlashArray X90 R4 with Intel\u00ae Xeon\u00ae Gold 5418N"
+     ],
+     [
+      "Purity OS 6.10",
+      "",
+      "",
+      "FlashArray C20 R4 with Intel\u00ae Xeon\u00ae Silver 4410Y"
+     ],
+     [
+      "Purity OS 6.10",
+      "",
+      "",
+      "FlashArray C50 R4 with Intel\u00ae Xeon\u00ae Silver 4410Y"
+     ],
+     [
+      "Purity OS 6.10",
+      "",
+      "",
+      "FlashArray C70 R4 with Intel\u00ae Xeon\u00ae Gold 5416S"
+     ],
+     [
+      "Purity OS 6.10",
+      "",
+      "",
+      "FlashArray C90 R4 with Intel\u00ae Xeon\u00ae Gold 5418N"
+     ],
+     [
+      "Purity OS 6.10",
+      "",
+      "",
+      "FlashArray C10 R3 with Intel\u00ae Xeon\u00ae Silver 4208"
+     ],
+     [
+      "Purity OS 6.10",
+      "",
+      "",
+      "FlashArray X20 R3 with Intel\u00ae Xeon\u00ae Silver 4210R"
+     ],
+     [
+      "Purity OS 6.10",
+      "",
+      "",
+      "FlashArray X50 R3 with Intel\u00ae Xeon\u00ae Silver 4214Y"
+     ],
+     [
+      "Purity OS 6.10",
+      "",
+      "",
+      "FlashArray X70 R3 with Intel\u00ae Xeon\u00ae Silver 6230"
+     ],
+     [
+      "Purity OS 6.10",
+      "",
+      "",
+      "FlashArray X90 R3 with Intel\u00ae Xeon\u00ae Silver 6252"
+     ],
+     [
+      "Purity OS 6.10",
+      "",
+      "",
+      "FlashArray C60 R3 with Intel\u00ae Xeon\u00ae Gold 6230"
+     ],
+     [
+      "Purity OS 6.10",
+      "",
+      "",
+      "FlashArray C40 R3 with Intel\u00ae Xeon\u00ae Silver 4210R"
+     ],
+     [
+      "Purity OS 6.10",
+      "",
+      "",
+      "FlashArray XL130 with Intel\u00ae Xeon\u00ae Gold 6338"
+     ],
+     [
+      "Purity OS 6.10",
+      "",
+      "",
+      "FlashArray XL170 with Intel\u00ae Xeon\u00ae Platinum 8368"
+     ],
+     [
+      "Purity OS 6.10",
+      "",
+      "",
+      "FlashArray XL130 R5 with Intel\u00ae Xeon\u00ae Gold 6554S"
+     ],
+     [
+      "Purity OS 6.10",
+      "",
+      "",
+      "FlashArray XL170 R5 with Intel\u00ae Xeon\u00ae Platinum 8568Y+"
+     ],
+     [
+      "Purity OS 6.10",
+      "",
+      "",
+      "FlashArray X20 R5 with Intel\u00ae Xeon\u00ae Silver 4514Y"
+     ],
+     [
+      "Purity OS 6.10",
+      "",
+      "",
+      "FlashArray X50 R5 with Intel\u00ae Xeon\u00ae Silver 4514Y"
+     ],
+     [
+      "Purity OS 6.10",
+      "",
+      "",
+      "FlashArray X70 R5 with Intel\u00ae Xeon\u00ae Silver 4516Y+"
+     ],
+     [
+      "Purity OS 6.10",
+      "",
+      "",
+      "FlashArray X90 R5 with Intel\u00ae Xeon\u00ae Gold 5520+"
+     ],
+     [
+      "Purity OS 6.10",
+      "",
+      "",
+      "FlashArray C50 R5 with Intel\u00ae Xeon\u00ae Silver 4514Y"
+     ],
+     [
+      "Purity OS 6.10",
+      "",
+      "",
+      "FlashArray C70 R5 with Intel\u00ae Xeon\u00ae Silver 4516Y"
+     ],
+     [
+      "Purity OS 6.10",
+      "",
+      "",
+      "FlashArray C90 R5 with Intel\u00ae Xeon\u00ae Gold 5520+"
+     ]
+    ],
+    "nRows": 35,
+    "nCols": 4
+   },
+   {
+    "page": 10,
+    "index": 5,
+    "rows": [
+     [
+      "",
+      "Mode Name",
+      "",
+      "",
+      "Description",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "Status Indicator",
+      ""
+     ],
+     [
+      "Approved Mode",
+      "",
+      "",
+      "The Approved mode is enabled upon successful start-up of the module.",
+      "",
+      "",
+      "Approved",
+      "",
+      "",
+      "Module is operational",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 2,
+    "nCols": 12
+   },
+   {
+    "page": 10,
+    "index": 6,
+    "rows": [
+     [
+      "",
+      "Algorithm",
+      "",
+      "",
+      "CAVP Cert",
+      "",
+      "",
+      "Properties",
+      "",
+      "",
+      "Reference",
+      ""
+     ],
+     [
+      "AES-CTR",
+      "",
+      "",
+      "A7671",
+      "",
+      "",
+      "Direction - Decrypt, Encrypt Key Length - 128, 256",
+      "",
+      "",
+      "SP 800-38A",
+      "",
+      ""
+     ],
+     [
+      "AES-KW",
+      "",
+      "",
+      "A7671",
+      "",
+      "",
+      "Direction - Decrypt, Encrypt Key Length - 128, 256",
+      "",
+      "",
+      "SP 800-38F",
+      "",
+      ""
+     ],
+     [
+      "Counter DRBG",
+      "",
+      "",
+      "A7671",
+      "",
+      "",
+      "Prediction Resistance - Yes Mode - AES-256 Derivation Function Enabled - Yes",
+      "",
+      "",
+      "SP 800-90A Rev. 1",
+      "",
+      ""
+     ],
+     [
+      "HMAC-SHA2- 256",
+      "",
+      "",
+      "A7671",
+      "",
+      "",
+      "Key Length - Key Length: 512-2048 Increment 512",
+      "",
+      "",
+      "FIPS 198-1",
+      "",
+      ""
+     ],
+     [
+      "SHA2-256",
+      "",
+      "",
+      "A7671",
+      "",
+      "",
+      "Message Length - Message Length: 0-51200 Increment 8",
+      "",
+      "",
+      "FIPS 180-4",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 6,
+    "nCols": 12
+   },
+   {
+    "page": 11,
+    "index": 7,
+    "rows": [
+     [
+      "",
+      "Name",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "Description",
+      "",
+      "",
+      "Properties",
+      "",
+      "",
+      "Algorithms",
+      ""
+     ],
+     [
+      "AES for Symmetric Encryption",
+      "",
+      "",
+      "BC-UnAuthEncrypt",
+      "",
+      "",
+      "The AES key is used for the symmetric encryption of data",
+      "",
+      "",
+      "Standard:SP 800- 38A",
+      "",
+      "",
+      "AES-CTR: (A7671)",
+      "",
+      ""
+     ],
+     [
+      "AES for Symmetric Decryption",
+      "",
+      "",
+      "BC-UnAuthDecrypt",
+      "",
+      "",
+      "The AES key is used for the symmetric decryption of data",
+      "",
+      "",
+      "Standard:SP 800- 38A",
+      "",
+      "",
+      "AES-CTR: (A7671)",
+      "",
+      ""
+     ],
+     [
+      "AES for Key Wrapping",
+      "",
+      "",
+      "BC-AuthEncrypt",
+      "",
+      "",
+      "The AES key is used for Key Wrapping",
+      "",
+      "",
+      "Standard:SP 800- 38F",
+      "",
+      "",
+      "AES-CTR: (A7671) AES-KW: (A7671)",
+      "",
+      ""
+     ],
+     [
+      "AES for Key Unwrapping",
+      "",
+      "",
+      "BC-AuthDecrypt",
+      "",
+      "",
+      "The AES key is used for Key Unwrapping",
+      "",
+      "",
+      "Standard:SP 800- 38F",
+      "",
+      "",
+      "AES-CTR: (A7671) AES-KW: (A7671)",
+      "",
+      ""
+     ],
+     [
+      "DRBG",
+      "",
+      "",
+      "DRBG",
+      "",
+      "",
+      "Random Number Generation",
+      "",
+      "",
+      "Standard:SP 800- 90A Rev1",
+      "",
+      "",
+      "Counter DRBG: (A7671)",
+      "",
+      ""
+     ],
+     [
+      "Keyed Hash Verification",
+      "",
+      "",
+      "MAC",
+      "",
+      "",
+      "Keyed Hash Verification",
+      "",
+      "",
+      "Standard:FIPS 198- 1",
+      "",
+      "",
+      "HMAC-SHA2-256: (A7671)",
+      "",
+      ""
+     ],
+     [
+      "Message Digest",
+      "",
+      "",
+      "SHA",
+      "",
+      "",
+      "Message Digest",
+      "",
+      "",
+      "Standard:FIPS 180- 4",
+      "",
+      "",
+      "SHA2-256: (A7671)",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 8,
+    "nCols": 15
+   },
+   {
+    "page": 13,
+    "index": 8,
+    "rows": [
+     [
+      "",
+      "Physical",
+      "",
+      "",
+      "Logical",
+      "",
+      "Data That Passes"
+     ],
+     [
+      "",
+      "Port",
+      "",
+      "",
+      "Interface(s)",
+      "",
+      ""
+     ],
+     [
+      "N/A",
+      "",
+      "",
+      "Data Input",
+      "",
+      "",
+      "The data read from memory area(s) provided to the invoked API functions via input parameters that point to the memory area(s), including plaintext, ciphertext, key data, checksums."
+     ],
+     [
+      "N/A",
+      "",
+      "",
+      "Data Output",
+      "",
+      "",
+      "The data written to memory area(s) provided to the invoked API functions via output parameters that point to the memory area(s), including plaintext, ciphertext, checksums."
+     ],
+     [
+      "N/A",
+      "",
+      "",
+      "Control Input",
+      "",
+      "",
+      "The API function invoked, and API function parameters designated as control inputs."
+     ],
+     [
+      "N/A",
+      "",
+      "",
+      "Control Output",
+      "",
+      "",
+      "N/A"
+     ],
+     [
+      "N/A",
+      "",
+      "",
+      "Status Output",
+      "",
+      "",
+      "The return value of the invoked API functions; Console log messages."
+     ]
+    ],
+    "nRows": 7,
+    "nCols": 7
+   },
+   {
+    "page": 14,
+    "index": 9,
+    "rows": [
+     [
+      "",
+      "Name",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "Operator Type",
+      "Authentication Methods",
+      ""
+     ],
+     [
+      "Cryptographic Officer",
+      "",
+      "",
+      "Role",
+      "",
+      "",
+      "CO",
+      "",
+      "None",
+      ""
+     ]
+    ],
+    "nRows": 2,
+    "nCols": 10
+   },
+   {
+    "page": 14,
+    "index": 10,
+    "rows": [
+     [
+      "Name",
+      "Description",
+      "Indicator",
+      "Inputs",
+      "Outputs",
+      "",
+      "Security",
+      "",
+      "SSP Access"
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Functions",
+      "",
+      ""
+     ],
+     [
+      "AES Encrypt",
+      "Perform AES encryption",
+      "Success/Failure",
+      "Key, IV, Plaintext, optional checksum",
+      "Ciphertext, optional checksum, optional RAID-6 parity shards",
+      "AES for Symmetric Encryption",
+      "",
+      "",
+      "Cryptographic Officer - AES Key: W,E"
+     ],
+     [
+      "AES decrypt",
+      "Perform AES decryption",
+      "Success/Failure",
+      "Key, IV, Ciphertext, optional checksum",
+      "Plaintext, optional checksum",
+      "AES for Symmetric Decryption",
+      "",
+      "",
+      "Cryptographic Officer - AES Key: W,E"
+     ]
+    ],
+    "nRows": 4,
+    "nCols": 9
+   },
+   {
+    "page": 15,
+    "index": 11,
+    "rows": [
+     [
+      "Name",
+      "Description",
+      "Indicator",
+      "Inputs",
+      "Outputs",
+      "",
+      "Security",
+      "",
+      "SSP Access"
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Functions",
+      "",
+      ""
+     ],
+     [
+      "AES key wrap",
+      "Perform AES key wrap",
+      "Success/Failure",
+      "Wrapping key, plaintext key",
+      "Wrapped key",
+      "AES for Key Wrapping",
+      "",
+      "",
+      "Cryptographic Officer - AES Key Wrapping Key: W,E - AES Key: W,E"
+     ],
+     [
+      "AES key unwrap",
+      "Perform AES key unwrap",
+      "Success/Failure",
+      "Wrapping key, wrapped key",
+      "Plaintext key",
+      "AES for Key Unwrapping",
+      "",
+      "",
+      "Cryptographic Officer - AES Key Wrapping Key: W,E - AES Key: W,E"
+     ],
+     [
+      "Random Byte Generation",
+      "Generate random bytes from the module DRBG",
+      "Success/Failure",
+      "Entropy source callback, DRBG input parameters",
+      "Random bytes",
+      "DRBG",
+      "",
+      "",
+      "Cryptographic Officer - DRBG Entropy Input: G,E,Z - DRBG Seed: G,E,Z - DRBG \u2018V\u2019 value: G,E,Z - DRBG \u2018Key\u2019 value: G,E,Z"
+     ],
+     [
+      "Perform self-tests",
+      "On-demand self tests via power- cycling the host device.",
+      "N/A",
+      "Manual power cycle",
+      "Pass/fail",
+      "Keyed Hash Verification Message Digest",
+      "",
+      "",
+      "Cryptographic Officer"
+     ],
+     [
+      "Zeroization",
+      "Zeroize/ destroy all CSPs via power off/cycle the host device.",
+      "N/A",
+      "Manual power cycle",
+      "None (completion indicator is implicitly provided by the module rebooting)",
+      "None",
+      "",
+      "",
+      "Cryptographic Officer - AES Key: Z - AES Key Wrapping Key: Z - DRBG Entropy Input: Z - DRBG Seed: Z - DRBG \u2018V\u2019 value: Z - DRBG \u2018Key\u2019 value: Z"
+     ]
+    ],
+    "nRows": 7,
+    "nCols": 9
+   },
+   {
+    "page": 16,
+    "index": 12,
+    "rows": [
+     [
+      "Name",
+      "Description",
+      "Indicator",
+      "Inputs",
+      "Outputs",
+      "",
+      "Security",
+      "",
+      "SSP Access"
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Functions",
+      "",
+      ""
+     ],
+     [
+      "Show status",
+      "Return code for each API call",
+      "N/A",
+      "None",
+      "Return code",
+      "None",
+      "",
+      "",
+      "Cryptographic Officer"
+     ],
+     [
+      "Show version",
+      "Display the version of the module",
+      "N/A",
+      "None",
+      "Name and version information",
+      "None",
+      "",
+      "",
+      "Cryptographic Officer"
+     ]
+    ],
+    "nRows": 4,
+    "nCols": 9
+   },
+   {
+    "page": 21,
+    "index": 13,
+    "rows": [
+     [
+      "",
+      "Storage",
+      "",
+      "Description",
+      "Persistence Type"
+     ],
+     [
+      "",
+      "Area",
+      "",
+      "",
+      ""
+     ],
+     [
+      "",
+      "Name",
+      "",
+      "",
+      ""
+     ],
+     [
+      "RAM",
+      "",
+      "",
+      "Random Access Memory",
+      "Dynamic"
+     ]
+    ],
+    "nRows": 4,
+    "nCols": 5
+   },
+   {
+    "page": 21,
+    "index": 14,
+    "rows": [
+     [
+      "Name",
+      "From",
+      "To",
+      "",
+      "Format",
+      "",
+      "",
+      "Distribution",
+      "",
+      "",
+      "Entry",
+      "",
+      "",
+      "SFI or",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "Algorithm",
+      ""
+     ],
+     [
+      "API input parameters",
+      "Calling application (External)",
+      "RAM",
+      "Plaintext",
+      "",
+      "",
+      "Manual",
+      "",
+      "",
+      "Electronic",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "API output parameters",
+      "RAM",
+      "Calling application (External)",
+      "Encrypted",
+      "",
+      "",
+      "Manual",
+      "",
+      "",
+      "Direct",
+      "",
+      "",
+      "AES-KW (A7671)",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 4,
+    "nCols": 15
+   },
+   {
+    "page": 21,
+    "index": 15,
+    "rows": [
+     [
+      "",
+      "Zeroization",
+      "",
+      "Description",
+      "Rationale",
+      "Operator Initiation"
+     ],
+     [
+      "",
+      "Method",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Power off/cycle",
+      "",
+      "",
+      "Zeroization of SSPs in RAM via invocation of manual power off/cycle",
+      "RAM is volatile and all data is lost when power is taken off. Zeroization is practically instantaneous.",
+      "Via invocation of manual power off/cycle"
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 6
+   },
+   {
+    "page": 22,
+    "index": 16,
+    "rows": [
+     [
+      "Name",
+      "Description",
+      "",
+      "Size -",
+      "",
+      "",
+      "Type -",
+      "",
+      "",
+      "Generated",
+      "",
+      "",
+      "Established",
+      "",
+      "Used By"
+     ],
+     [
+      "",
+      "",
+      "",
+      "Strength",
+      "",
+      "",
+      "Category",
+      "",
+      "",
+      "By",
+      "",
+      "",
+      "By",
+      "",
+      ""
+     ],
+     [
+      "AES Key",
+      "Symmetric Encryption and Decryption",
+      "128 and 256 bits - 128 and 256 bits",
+      "",
+      "",
+      "Symmetric Key - CSP",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "AES for Symmetric Encryption AES for Symmetric Decryption"
+     ],
+     [
+      "AES Key Wrapping Key",
+      "Key Transport",
+      "128 and 256 bits - 128 and 256 bits",
+      "",
+      "",
+      "Symmetric Key - CSP",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "AES for Key Wrapping AES for Key Unwrapping"
+     ],
+     [
+      "DRBG Entropy Input",
+      "DRBG entropy material",
+      "256 - 256",
+      "",
+      "",
+      "Entropy source output - CSP",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "DRBG"
+     ],
+     [
+      "DRBG Seed",
+      "DRBG state value",
+      "256 - 256",
+      "",
+      "",
+      "DRBG internal state - CSP",
+      "",
+      "",
+      "DRBG",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "DRBG"
+     ],
+     [
+      "DRBG \u2018V\u2019 value",
+      "DRBG state value",
+      "256 - 256",
+      "",
+      "",
+      "DRBG internal state - CSP",
+      "",
+      "",
+      "DRBG",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "DRBG"
+     ],
+     [
+      "DRBG \u2018Key\u2019 value",
+      "DRBG state value",
+      "256 - 256",
+      "",
+      "",
+      "DRBG internal state - CSP",
+      "",
+      "",
+      "DRBG",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "DRBG"
+     ]
+    ],
+    "nRows": 8,
+    "nCols": 15
+   },
+   {
+    "page": 22,
+    "index": 17,
+    "rows": [
+     [
+      "Name",
+      "Input - Output",
+      "Storage",
+      "Storage Duration",
+      "Zeroization",
+      "",
+      "Related",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "SSPs",
+      ""
+     ],
+     [
+      "AES Key",
+      "API input parameters API output parameters",
+      "RAM:Plaintext",
+      "Until power off/cycle",
+      "Power off/cycle",
+      "",
+      "",
+      ""
+     ],
+     [
+      "AES Key Wrapping Key",
+      "API input parameters",
+      "RAM:Plaintext",
+      "Until power off/cycle",
+      "Power off/cycle",
+      "",
+      "",
+      ""
+     ],
+     [
+      "DRBG Entropy Input",
+      "API input parameters",
+      "RAM:Plaintext",
+      "Until power off/cycle",
+      "Power off/cycle",
+      "",
+      "",
+      ""
+     ],
+     [
+      "DRBG Seed",
+      "",
+      "RAM:Plaintext",
+      "Until power off/cycle",
+      "Power off/cycle",
+      "",
+      "",
+      ""
+     ],
+     [
+      "DRBG \u2018V\u2019 value",
+      "",
+      "RAM:Plaintext",
+      "Until power off/cycle",
+      "Power off/cycle",
+      "",
+      "",
+      ""
+     ],
+     [
+      "DRBG \u2018Key\u2019 value",
+      "",
+      "RAM:Plaintext",
+      "Until power off/cycle",
+      "Power off/cycle",
+      "",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 8,
+    "nCols": 8
+   },
+   {
+    "page": 24,
+    "index": 18,
+    "rows": [
+     [
+      "Algorithm or Test",
+      "Test Properties",
+      "",
+      "Test",
+      "",
+      "Test Type",
+      "Indicator",
+      "Details"
+     ],
+     [
+      "",
+      "",
+      "",
+      "Method",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "HMAC-SHA2-256 (A7671)",
+      "HMAC-SHA2- 256",
+      "KAT",
+      "",
+      "",
+      "SW/FW Integrity",
+      "PASS/FAIL console output",
+      ""
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 8
+   },
+   {
+    "page": 24,
+    "index": 19,
+    "rows": [
+     [
+      "",
+      "Algorithm or",
+      "",
+      "Test Properties",
+      "",
+      "Test",
+      "",
+      "",
+      "Test",
+      "",
+      "Indicator",
+      "Details",
+      "Conditions"
+     ],
+     [
+      "",
+      "Test",
+      "",
+      "",
+      "",
+      "Method",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "AES-CTR Encrypt",
+      "",
+      "",
+      "Key Sizes: 128, 256",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "PASS/FAIL console output",
+      "Encrypt",
+      "On power- up"
+     ],
+     [
+      "AES-CTR Decrypt",
+      "",
+      "",
+      "Key Sizes: 128, 256",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "PASS/FAIL console output",
+      "Decrypt",
+      "On power- up"
+     ],
+     [
+      "AES-KW Wrap",
+      "",
+      "",
+      "Key Sizes: 128, 256",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "PASS/FAIL console output",
+      "Encrypt",
+      "On power- up"
+     ],
+     [
+      "AES-KW Unwrap",
+      "",
+      "",
+      "Key Sizes: 128, 256",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "PASS/FAIL console output",
+      "Decrypt",
+      "On power- up"
+     ],
+     [
+      "Counter DRBG",
+      "",
+      "",
+      "256 bits",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "PASS/FAIL console output",
+      "Instantiate, Reseed, Generate",
+      "On power- up"
+     ],
+     [
+      "HMAC- SHA2-256",
+      "",
+      "",
+      "Key size: 256 bits, = 256",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "PASS/FAIL console output",
+      "Verify",
+      "On power- up"
+     ],
+     [
+      "SHA2-256",
+      "",
+      "",
+      "n/a",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "PASS/FAIL console output",
+      "Hash",
+      "On power- up"
+     ]
+    ],
+    "nRows": 9,
+    "nCols": 13
+   },
+   {
+    "page": 25,
+    "index": 20,
+    "rows": [
+     [
+      "",
+      "Algorithm or Test",
+      "",
+      "",
+      "Test Method",
+      "",
+      "",
+      "Test Type",
+      "",
+      "",
+      "Period",
+      "",
+      "",
+      "Periodic Method",
+      ""
+     ],
+     [
+      "HMAC-SHA2-256 (A7671)",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "SW/FW Integrity",
+      "",
+      "",
+      "On demand",
+      "",
+      "",
+      "Manually",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 2,
+    "nCols": 15
+   },
+   {
+    "page": 25,
+    "index": 21,
+    "rows": [
+     [
+      "",
+      "Algorithm or Test",
+      "",
+      "",
+      "Test Method",
+      "",
+      "",
+      "Test Type",
+      "",
+      "",
+      "Period",
+      "",
+      "",
+      "Periodic Method",
+      ""
+     ],
+     [
+      "AES-CTR Encrypt",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "On demand",
+      "",
+      "",
+      "Manually",
+      "",
+      ""
+     ],
+     [
+      "AES-CTR Decrypt",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "On demand",
+      "",
+      "",
+      "Manually",
+      "",
+      ""
+     ],
+     [
+      "AES-KW Wrap",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "On demand",
+      "",
+      "",
+      "Manually",
+      "",
+      ""
+     ],
+     [
+      "AES-KW Unwrap",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "On demand",
+      "",
+      "",
+      "Manually",
+      "",
+      ""
+     ],
+     [
+      "Counter DRBG",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "On demand",
+      "",
+      "",
+      "Manually",
+      "",
+      ""
+     ],
+     [
+      "HMAC-SHA2-256",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "On demand",
+      "",
+      "",
+      "Manually",
+      "",
+      ""
+     ],
+     [
+      "SHA2-256",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "On demand",
+      "",
+      "",
+      "Manually",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 8,
+    "nCols": 15
+   },
+   {
+    "page": 25,
+    "index": 22,
+    "rows": [
+     [
+      "Name",
+      "Description",
+      "Conditions",
+      "",
+      "Recovery",
+      "",
+      "Indicator"
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "Method",
+      "",
+      ""
+     ],
+     [
+      "Error State",
+      "The module reports an error message indicating the failure and enters the Error State. No services are available in this state.",
+      "On any pre-operational or conditional self-test failure",
+      "Power cycle",
+      "",
+      "",
+      "Error log message"
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 7
+   }
+  ],
+  "services": [],
+  "portsAndInterfaces": [],
+  "approvedAlgorithmsDetailed": [],
+  "sensitiveSecurityParameters": [],
+  "securityLevels": [],
+  "revisionHistory": [],
+  "figures": [],
+  "tableProfiles": [],
+  "pdfTablesSha256": "40122d1de4f84a08601dbb374b77ce5862ae2cb764fa33bbf0d4150fa9aec772"
+ },
+ "extraction": {
+  "level": "metadata+text",
+  "tables": false
+ }
+}

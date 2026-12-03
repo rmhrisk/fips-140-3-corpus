@@ -1,0 +1,1378 @@
+{
+ "certNumber": 5533,
+ "schemaVersion": "1.0-metadata",
+ "source": {
+  "certificateUrl": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5533",
+  "securityPolicyUrl": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5533.pdf",
+  "securityPolicyPdfSha256": "d594d3e38fc78cb4d4d76d15528307e73c1b559e9af0cc1e3273af27ff71439f"
+ },
+ "certificate": {
+  "approvedAlgorithms": [
+   {
+    "name": "AES-CBC",
+    "acvpValidationId": 40393,
+    "acvpCert": "A7783"
+   },
+   {
+    "name": "HMAC-SHA2-256",
+    "acvpValidationId": 40393,
+    "acvpCert": "A7783"
+   },
+   {
+    "name": "KDF SP800-108",
+    "acvpValidationId": 40393,
+    "acvpCert": "A7783"
+   },
+   {
+    "name": "SHA2-256",
+    "acvpValidationId": 40393,
+    "acvpCert": "A7783"
+   }
+  ],
+  "moduleName": "MolecuLightDX Cryptographic Module",
+  "standard": "FIPS 140-3",
+  "status": "Active",
+  "sunsetDate": "9/27/2031",
+  "caveat": "No assurance of minimum security of SSPs (e.g., keys, bit strings) that are externally loaded, or of SSPs established with externally loaded SSPs",
+  "moduleType": "Software",
+  "embodiment": "MultiChipStand",
+  "description": "The MolecuLightDX Cryptographic Module (\"the module\") is defined as a software module in a multi-chip standalone embodiment. The module includes Cryptographic library, Security library, and hash digests.",
+  "overallLevel": 1,
+  "testedConfigurations": [],
+  "vendor": {
+   "name": "MolecuLight Inc.",
+   "addressLines": [
+    "425 University Ave., Suite 700",
+    "Toronto, Ontario M5G 1T6",
+    "Canada"
+   ]
+  },
+  "validationHistory": [
+   {
+    "date": "9/28/2026",
+    "type": "Initial",
+    "lab": "Penumbra Security, Inc."
+   }
+  ],
+  "hardwareVersions": [],
+  "firmwareVersions": [],
+  "softwareVersions": [],
+  "allowedAlgorithms": [],
+  "securityLevelExceptions": []
+ },
+ "securityPolicy": {
+  "standard": "FIPS 140-3",
+  "pageCount": 19,
+  "sections": [],
+  "tables": [
+   {
+    "page": 5,
+    "index": 0,
+    "rows": [
+     [
+      "",
+      "Section",
+      "",
+      "",
+      "Title",
+      "",
+      "",
+      "Security Level",
+      ""
+     ],
+     [
+      "1",
+      "",
+      "",
+      "General",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "2",
+      "",
+      "",
+      "Cryptographic module specification",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "3",
+      "",
+      "",
+      "Cryptographic module interfaces",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "4",
+      "",
+      "",
+      "Roles, services, and authentication",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "5",
+      "",
+      "",
+      "Software/Firmware security",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "6",
+      "",
+      "",
+      "Operational environment",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "7",
+      "",
+      "",
+      "Physical security",
+      "",
+      "",
+      "N/A",
+      "",
+      ""
+     ],
+     [
+      "8",
+      "",
+      "",
+      "Non-invasive security",
+      "",
+      "",
+      "N/A",
+      "",
+      ""
+     ],
+     [
+      "9",
+      "",
+      "",
+      "Sensitive security parameter management",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "10",
+      "",
+      "",
+      "Self-tests",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "11",
+      "",
+      "",
+      "Life-cycle assurance",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "12",
+      "",
+      "",
+      "Mitigation of other attacks",
+      "",
+      "",
+      "N/A",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "Overall Level",
+      "",
+      "",
+      "1",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 14,
+    "nCols": 9
+   },
+   {
+    "page": 7,
+    "index": 1,
+    "rows": [
+     [
+      "Package or File Name",
+      "",
+      "Software",
+      "",
+      "Feature s",
+      "Integrit y Test"
+     ],
+     [
+      "",
+      "",
+      "/",
+      "",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "Firmware",
+      "",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "Version",
+      "",
+      "",
+      ""
+     ],
+     [
+      "/system/lib64/libcrypto.so, /system/lib/libcrypto.so, /system/lib64/libcrypto_utils.so, /system/lib/libcrypto_utils.so, /system/apex/com.android.vndk.current/lib/libcrypto.so, /system/apex/com.android.vndk.current/lib64/libcrypto.so, /system/apex/com.android.vndk.current/lib64/libcrypto_utils .so, /system/apex/com.android.vndk.current/lib/libcrypto_utils.s o, /system/apex/com.android.conscrypt/lib64/libjavacrypto.so, /system/apex/com.android.conscrypt/lib/libjavacrypto.so, /system/apex/com.android.conscrypt/javalib/conscrypt.jar, /system/apex/com.android.art.release/javalib/core-oj.jar, /system/priv- app/MliSecurityServiceApp/MliSecurityServiceApp.apk, /system/framework/com.android.mlisecurityservice.jar, apkChecksumFile.dat",
+      "1.0.854f5 1",
+      "",
+      "",
+      "N/A",
+      "SHA2- 256"
+     ]
+    ],
+    "nRows": 5,
+    "nCols": 6
+   },
+   {
+    "page": 7,
+    "index": 2,
+    "rows": [
+     [
+      "",
+      "Operating",
+      "",
+      "",
+      "Hardware",
+      "",
+      "Processors",
+      "PAA/PAI",
+      "",
+      "Hypervisor",
+      "",
+      "Version(s)"
+     ],
+     [
+      "",
+      "System",
+      "",
+      "",
+      "Platform",
+      "",
+      "",
+      "",
+      "",
+      "or Host OS",
+      "",
+      ""
+     ],
+     [
+      "MolecuLightDX- v11.1.25335",
+      "",
+      "",
+      "Qualcomm Open-Q\u2122 626 \u00b5SOM",
+      "",
+      "",
+      "Snapdragon 626 64-bit",
+      "No",
+      "N/A",
+      "",
+      "",
+      "1.0.854f51"
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 12
+   },
+   {
+    "page": 8,
+    "index": 3,
+    "rows": [
+     [
+      "",
+      "Mode",
+      "",
+      "Description",
+      "",
+      "Types of",
+      "",
+      "Status Indicator"
+     ],
+     [
+      "",
+      "Name",
+      "",
+      "",
+      "",
+      "Services",
+      "",
+      ""
+     ],
+     [
+      "Approved mode",
+      "",
+      "",
+      "Automatically entered whenever a service is requested",
+      "Approved",
+      "",
+      "",
+      "Equivalent to the indicator of the requested service as defined in section 4.3"
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 8
+   },
+   {
+    "page": 8,
+    "index": 4,
+    "rows": [
+     [
+      "Algorithm",
+      "",
+      "CAVP",
+      "",
+      "Properties",
+      "Reference"
+     ],
+     [
+      "",
+      "",
+      "Cert",
+      "",
+      "",
+      ""
+     ],
+     [
+      "AES-CBC",
+      "A7783",
+      "",
+      "",
+      "Direction - Decrypt, Encrypt Key Length - 256",
+      "SP 800-38A"
+     ],
+     [
+      "HMAC-SHA2- 256",
+      "A7783",
+      "",
+      "",
+      "MAC - MAC: 256 Key Length - Key Length: 256",
+      "FIPS 198-1"
+     ],
+     [
+      "KDF SP800- 108",
+      "A7783",
+      "",
+      "",
+      "KDF Mode - Counter MAC Mode - HMAC-SHA2-256 Supported Lengths - Supported Lengths: 256 Fixed Data Order - After Fixed Data Counter Length - 8 Supports Empty IV - No Requires Empty IV - No Custom Key In Length - 0",
+      "SP 800-108 Rev. 1"
+     ],
+     [
+      "SHA2-256",
+      "A7783",
+      "",
+      "",
+      "Message Length - Message Length: 0- 65536 Increment 8",
+      "FIPS 180-4"
+     ]
+    ],
+    "nRows": 6,
+    "nCols": 6
+   },
+   {
+    "page": 9,
+    "index": 5,
+    "rows": [
+     [
+      "",
+      "Name",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "Description",
+      "",
+      "",
+      "Properties",
+      "",
+      "",
+      "Algorithms",
+      ""
+     ],
+     [
+      "AES Encryption",
+      "",
+      "",
+      "BC- UnAuthEncrypt",
+      "",
+      "",
+      "Encrypt a plaintext with AES",
+      "",
+      "",
+      "Standard:FIPS 197, NIST SP 800-38A",
+      "",
+      "",
+      "AES-CBC: (A7783) Key Length: 256",
+      "",
+      ""
+     ],
+     [
+      "AES Decryption",
+      "",
+      "",
+      "BC- UnAuthDecrypt",
+      "",
+      "",
+      "Decrypt a ciphertext with AES",
+      "",
+      "",
+      "Standard:FIPS 197, NIST SP 800-38A",
+      "",
+      "",
+      "AES-CBC: (A7783) Key Length: 256",
+      "",
+      ""
+     ],
+     [
+      "SHA",
+      "",
+      "",
+      "SHA",
+      "",
+      "",
+      "Compute a message digest",
+      "",
+      "",
+      "Standard:FIPS PUB 180-4",
+      "",
+      "",
+      "SHA2-256: (A7783) Message Length: 0-65536 Increment 8",
+      "",
+      ""
+     ],
+     [
+      "Key Derivation",
+      "",
+      "",
+      "KBKDF",
+      "",
+      "",
+      "Key-Based Key Derivation Function",
+      "",
+      "",
+      "Standard:NIST SP 800-108r1",
+      "",
+      "",
+      "KDF SP800-108: (A7783) KDF Mode: Counter MAC Mode: HMAC-SHA2-256 Supported Lengths: 256 Fixed Data Order: After Fixed Data Counter Length: 8 Custom Key In Length: 0 HMAC-SHA2- 256: (A7783) MAC: 256 Key Length: 256",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 5,
+    "nCols": 15
+   },
+   {
+    "page": 10,
+    "index": 6,
+    "rows": [
+     [
+      "",
+      "Physical Port",
+      "",
+      "",
+      "Logical Interface(s)",
+      "",
+      "",
+      "Data That Passes",
+      ""
+     ],
+     [
+      "N/A",
+      "",
+      "",
+      "Data Input",
+      "",
+      "",
+      "API data input parameters",
+      "",
+      ""
+     ],
+     [
+      "N/A",
+      "",
+      "",
+      "Data Output",
+      "",
+      "",
+      "API output parameters",
+      "",
+      ""
+     ],
+     [
+      "N/A",
+      "",
+      "",
+      "Control Input",
+      "",
+      "",
+      "API function calls, API control input parameters",
+      "",
+      ""
+     ],
+     [
+      "N/A",
+      "",
+      "",
+      "Status Output",
+      "",
+      "",
+      "API return values",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 5,
+    "nCols": 9
+   },
+   {
+    "page": 11,
+    "index": 7,
+    "rows": [
+     [
+      "",
+      "Name",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "Operator Type",
+      "",
+      "",
+      "Authentication Methods",
+      ""
+     ],
+     [
+      "Crypto Officer",
+      "",
+      "",
+      "Role",
+      "",
+      "",
+      "Crypto Officer",
+      "",
+      "",
+      "None",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 2,
+    "nCols": 12
+   },
+   {
+    "page": 11,
+    "index": 8,
+    "rows": [
+     [
+      "Name",
+      "Descriptio n",
+      "Indicator",
+      "Inputs",
+      "Outputs",
+      "",
+      "Security",
+      "",
+      "SSP Access"
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Function",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "s",
+      "",
+      ""
+     ],
+     [
+      "Symmetri c Encryptio n",
+      "Encrypt sensitive data",
+      "Service completio n",
+      "AES key, message",
+      "Encrypted message or null",
+      "AES Encryptio n",
+      "",
+      "",
+      "Crypto Officer - Derived AES Key: W,E"
+     ],
+     [
+      "Symmetri c Decryptio n",
+      "Decrypt sensitive data",
+      "Service completio n",
+      "AES key, encrypte d message",
+      "Decrypted message or null",
+      "AES Decryptio n",
+      "",
+      "",
+      "Crypto Officer - Derived AES Key: W,E"
+     ],
+     [
+      "Hashing",
+      "Create message digest",
+      "Service completio n",
+      "Message",
+      "Message digest or null",
+      "SHA",
+      "",
+      "",
+      "Crypto Officer"
+     ],
+     [
+      "Key Derivation",
+      "Perform key-based key derivation",
+      "Service completio n",
+      "Key",
+      "Key or null",
+      "Key Derivation",
+      "",
+      "",
+      "Crypto Officer - Referenc e Key: W,E - Derived AES Key: G,R"
+     ]
+    ],
+    "nRows": 7,
+    "nCols": 9
+   },
+   {
+    "page": 12,
+    "index": 9,
+    "rows": [
+     [
+      "Name",
+      "Descriptio n",
+      "Indicator",
+      "Inputs",
+      "Outputs",
+      "",
+      "Security",
+      "",
+      "SSP Access"
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Function",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "s",
+      "",
+      ""
+     ],
+     [
+      "Self-Test",
+      "Run self- tests on demand",
+      "Service completio n",
+      "None",
+      "True if all tests pass (Normal status). False (error status), otherwise",
+      "None",
+      "",
+      "",
+      "Crypto Officer"
+     ],
+     [
+      "Show Status",
+      "Get the module status - one of: UNKNOWN , STARTUP, NORMAL, ERROR",
+      "Service completio n",
+      "None",
+      "Module status - one of: UNKNOWN, STARTUP, NORMAL, ERROR",
+      "None",
+      "",
+      "",
+      "Crypto Officer"
+     ],
+     [
+      "Show Version",
+      "Output the module identifier and version",
+      "Service completio n",
+      "None",
+      "Module identifier/versio n or null",
+      "None",
+      "",
+      "",
+      "Crypto Officer"
+     ],
+     [
+      "Power off / Zeroize",
+      "Power off the module and zeroize temporary SSPs stored in RAM",
+      "Service completio n",
+      "None",
+      "None",
+      "None",
+      "",
+      "",
+      "Crypto Officer - Derived AES Key: Z - Referenc e Key: Z"
+     ]
+    ],
+    "nRows": 7,
+    "nCols": 9
+   },
+   {
+    "page": 14,
+    "index": 10,
+    "rows": [
+     [
+      "",
+      "Storage",
+      "",
+      "Description",
+      "",
+      "Persistence",
+      ""
+     ],
+     [
+      "",
+      "Area Name",
+      "",
+      "",
+      "",
+      "Type",
+      ""
+     ],
+     [
+      "RAM",
+      "",
+      "",
+      "Temporary storage used by the module as part of service execution. This storage area only stores data while the operating environment is powered on.",
+      "Dynamic",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 7
+   },
+   {
+    "page": 14,
+    "index": 11,
+    "rows": [
+     [
+      "Name",
+      "From",
+      "To",
+      "",
+      "Format",
+      "",
+      "",
+      "Distribution",
+      "",
+      "",
+      "Entry",
+      "",
+      "",
+      "SFI or",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "Algorithm",
+      ""
+     ],
+     [
+      "Plaintext Input",
+      "Outside the module",
+      "RAM",
+      "Plaintext",
+      "",
+      "",
+      "Manual",
+      "",
+      "",
+      "Electronic",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Plaintext Output",
+      "RAM",
+      "Outside the module",
+      "Plaintext",
+      "",
+      "",
+      "Manual",
+      "",
+      "",
+      "Electronic",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 4,
+    "nCols": 15
+   },
+   {
+    "page": 15,
+    "index": 12,
+    "rows": [
+     [
+      "",
+      "Zeroization",
+      "",
+      "Description",
+      "Rationale",
+      "Operator Initiation",
+      ""
+     ],
+     [
+      "",
+      "Method",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Power-cycle",
+      "",
+      "",
+      "Zeroizes the volatile memory",
+      "All SSPs stored in volatile memory are overwritten when power is removed. Successfully power-cycling the module implicitly indicates that the zeroization is complete.",
+      "Power- cycle",
+      ""
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 7
+   },
+   {
+    "page": 15,
+    "index": 13,
+    "rows": [
+     [
+      "Name",
+      "Description",
+      "",
+      "Size -",
+      "",
+      "",
+      "Type -",
+      "",
+      "",
+      "Generated By",
+      "Established By",
+      "Used By"
+     ],
+     [
+      "",
+      "",
+      "",
+      "Strength",
+      "",
+      "",
+      "Category",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Reference Key",
+      "AES key used for key derivation",
+      "256 bits - 256 bits",
+      "",
+      "",
+      "Symmetric Key - CSP",
+      "",
+      "",
+      "Externally",
+      "",
+      "",
+      "Key Derivation"
+     ],
+     [
+      "Derived AES Key",
+      "AES key derived by KBKDF",
+      "256 bits - 256 bits",
+      "",
+      "",
+      "Symmetric Key - CSP",
+      "",
+      "",
+      "",
+      "",
+      "Key Derivation",
+      "AES Encryption AES Decryption"
+     ]
+    ],
+    "nRows": 4,
+    "nCols": 12
+   },
+   {
+    "page": 15,
+    "index": 14,
+    "rows": [
+     [
+      "Name",
+      "",
+      "Input -",
+      "",
+      "Storage",
+      "",
+      "Storage Duration",
+      "Zeroization",
+      "Related",
+      ""
+     ],
+     [
+      "",
+      "",
+      "Output",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "SSPs",
+      ""
+     ],
+     [
+      "Reference Key",
+      "Plaintext Input Plaintext Output",
+      "",
+      "",
+      "RAM:Plaintext",
+      "Until power- cycling",
+      "",
+      "Power- cycle",
+      "",
+      ""
+     ],
+     [
+      "Derived AES Key",
+      "Plaintext Input Plaintext Output",
+      "",
+      "",
+      "RAM:Plaintext",
+      "Until power- cycling",
+      "",
+      "Power- cycle",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 4,
+    "nCols": 10
+   },
+   {
+    "page": 16,
+    "index": 15,
+    "rows": [
+     [
+      "",
+      "Algorithm or",
+      "",
+      "",
+      "Test",
+      "",
+      "Test Method",
+      "Test Type",
+      "Indicator",
+      "Details"
+     ],
+     [
+      "",
+      "Test",
+      "",
+      "",
+      "Properties",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Software Integrity Test",
+      "",
+      "",
+      "N/A",
+      "",
+      "SHA2-256 hash",
+      "",
+      "SW/FW Integrity",
+      "Return value",
+      "SHA2-256 hash"
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 10
+   },
+   {
+    "page": 16,
+    "index": 16,
+    "rows": [
+     [
+      "",
+      "Algorithm",
+      "",
+      "",
+      "Test",
+      "",
+      "",
+      "Test",
+      "",
+      "",
+      "Test",
+      "Indicator",
+      "Details",
+      "Conditions"
+     ],
+     [
+      "",
+      "or Test",
+      "",
+      "",
+      "Properties",
+      "",
+      "",
+      "Method",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      ""
+     ],
+     [
+      "AES-CBC Encrypt",
+      "",
+      "",
+      "Key length: 256 bits",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "Return value",
+      "Encrypt KAT",
+      "On startup and on-demand"
+     ],
+     [
+      "AES-CBC Decrypt",
+      "",
+      "",
+      "Key length: 256 bits",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "Return value",
+      "Decrypt KAT",
+      "On startup and on-demand"
+     ],
+     [
+      "SHA2-256",
+      "",
+      "",
+      "N/A",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "Return value",
+      "SHA2- 256 KAT",
+      "On startup and on-demand"
+     ],
+     [
+      "KBKDF",
+      "",
+      "",
+      "KDF Mode: Counter",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "Return value",
+      "KBKDF KAT",
+      "On startup and on-demand"
+     ]
+    ],
+    "nRows": 6,
+    "nCols": 14
+   },
+   {
+    "page": 16,
+    "index": 17,
+    "rows": [
+     [
+      "",
+      "Algorithm or",
+      "",
+      "",
+      "Test",
+      "",
+      "Test Type",
+      "",
+      "Periodic Method"
+     ],
+     [
+      "",
+      "Test",
+      "",
+      "",
+      "Method",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Software Integrity Test",
+      "",
+      "",
+      "SHA2-256 hash",
+      "",
+      "",
+      "SW/FW Integrity",
+      "On startup and on- demand",
+      "Invocation of Self- Test service"
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 9
+   },
+   {
+    "page": 16,
+    "index": 18,
+    "rows": [
+     [
+      "",
+      "Algorithm or Test",
+      "",
+      "",
+      "Test Method",
+      "",
+      "Test Type",
+      "",
+      "P",
+      "eriod",
+      "",
+      "",
+      "Periodic Method",
+      ""
+     ],
+     [
+      "AES-CBC Encrypt",
+      "",
+      "",
+      "KAT",
+      "",
+      "CAST",
+      "",
+      "",
+      "On-demand",
+      "",
+      "",
+      "Invocation of Self-Test service",
+      "",
+      ""
+     ],
+     [
+      "AES-CBC Decrypt",
+      "",
+      "",
+      "KAT",
+      "",
+      "CAST",
+      "",
+      "",
+      "On-demand",
+      "",
+      "",
+      "Invocation of Self-Test service",
+      "",
+      ""
+     ],
+     [
+      "SHA2-256",
+      "",
+      "",
+      "KAT",
+      "",
+      "CAST",
+      "",
+      "",
+      "On-demand",
+      "",
+      "",
+      "Invocation of Self-Test service",
+      "",
+      ""
+     ],
+     [
+      "KBKDF",
+      "",
+      "",
+      "KAT",
+      "",
+      "CAST",
+      "",
+      "",
+      "On-demand",
+      "",
+      "",
+      "Invocation of Self-Test service",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 5,
+    "nCols": 14
+   },
+   {
+    "page": 16,
+    "index": 19,
+    "rows": [
+     [
+      "",
+      "Name",
+      "",
+      "",
+      "Description",
+      "",
+      "Conditions",
+      "Recovery Method",
+      "",
+      "",
+      "Indicator",
+      ""
+     ],
+     [
+      "Error State",
+      "",
+      "",
+      "The module enters the error state if one or more of the self-tests fail",
+      "",
+      "Self-test failure",
+      "",
+      "Restart the application or re- attempt the self-tests on demand",
+      "",
+      "Show Status service indicates ERROR state",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 2,
+    "nCols": 12
+   }
+  ],
+  "services": [],
+  "portsAndInterfaces": [],
+  "approvedAlgorithmsDetailed": [],
+  "sensitiveSecurityParameters": [],
+  "securityLevels": [],
+  "revisionHistory": [],
+  "figures": [],
+  "tableProfiles": [],
+  "pdfTablesSha256": "d594d3e38fc78cb4d4d76d15528307e73c1b559e9af0cc1e3273af27ff71439f"
+ },
+ "extraction": {
+  "level": "metadata+text",
+  "tables": false
+ }
+}

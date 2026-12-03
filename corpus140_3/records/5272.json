@@ -1,0 +1,3824 @@
+{
+ "certNumber": 5272,
+ "schemaVersion": "1.0-metadata",
+ "source": {
+  "certificateUrl": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5272",
+  "securityPolicyUrl": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5272.pdf",
+  "securityPolicyPdfSha256": "9a411d33e82e75ac93427b93eea990e9346d22d8e6bac09ef01e2d53103ad412"
+ },
+ "certificate": {
+  "approvedAlgorithms": [
+   {
+    "name": "AES-GCM",
+    "acvpValidationId": 39156,
+    "acvpCert": "A6546"
+   },
+   {
+    "name": "ECDSA KeyGen (FIPS186-5)",
+    "acvpValidationId": 39156,
+    "acvpCert": "A6546"
+   },
+   {
+    "name": "ECDSA SigGen (FIPS186-5)",
+    "acvpValidationId": 39156,
+    "acvpCert": "A6546"
+   },
+   {
+    "name": "ECDSA SigVer (FIPS186-5)",
+    "acvpValidationId": 39156,
+    "acvpCert": "A6546"
+   },
+   {
+    "name": "HMAC DRBG",
+    "acvpValidationId": 39156,
+    "acvpCert": "A6546"
+   },
+   {
+    "name": "HMAC-SHA2-256",
+    "acvpValidationId": 39156,
+    "acvpCert": "A6546"
+   },
+   {
+    "name": "KAS-ECC-SSC Sp800-56Ar3",
+    "acvpValidationId": 39156,
+    "acvpCert": "A6546"
+   },
+   {
+    "name": "KDF SP800-108",
+    "acvpValidationId": 39156,
+    "acvpCert": "A6546"
+   },
+   {
+    "name": "SHA2-256",
+    "acvpValidationId": 39156,
+    "acvpCert": "A6546"
+   }
+  ],
+  "moduleName": "Google HSM",
+  "standard": "FIPS 140-3",
+  "status": "Active",
+  "sunsetDate": "5/18/2031",
+  "caveat": "None",
+  "moduleType": "Hardware",
+  "embodiment": "SingleChip",
+  "description": "An embedded chip designed to securely manage and protect cryptographic keys and perform cryptographic operations.",
+  "overallLevel": 3,
+  "testedConfigurations": [],
+  "vendor": {
+   "name": "Google, LLC",
+   "addressLines": [
+    "1600 Amphitheatre Parkway",
+    "Mountain View, California 94043",
+    "USA"
+   ]
+  },
+  "validationHistory": [
+   {
+    "date": "5/19/2026",
+    "type": "Initial",
+    "lab": "Gossamer Security Solutions"
+   }
+  ],
+  "hardwareVersions": [],
+  "firmwareVersions": [],
+  "softwareVersions": [],
+  "allowedAlgorithms": [],
+  "securityLevelExceptions": []
+ },
+ "securityPolicy": {
+  "standard": "FIPS 140-3",
+  "pageCount": 43,
+  "sections": [],
+  "tables": [
+   {
+    "page": 5,
+    "index": 0,
+    "rows": [
+     [
+      "",
+      "Section",
+      "",
+      "",
+      "Title",
+      "",
+      "",
+      "Security Level",
+      ""
+     ],
+     [
+      "1",
+      "",
+      "",
+      "General",
+      "",
+      "",
+      "3",
+      "",
+      ""
+     ],
+     [
+      "2",
+      "",
+      "",
+      "Cryptographic module specification",
+      "",
+      "",
+      "3",
+      "",
+      ""
+     ],
+     [
+      "3",
+      "",
+      "",
+      "Cryptographic module interfaces",
+      "",
+      "",
+      "3",
+      "",
+      ""
+     ],
+     [
+      "4",
+      "",
+      "",
+      "Roles, services, and authentication",
+      "",
+      "",
+      "3",
+      "",
+      ""
+     ],
+     [
+      "5",
+      "",
+      "",
+      "Software/Firmware security",
+      "",
+      "",
+      "3",
+      "",
+      ""
+     ],
+     [
+      "6",
+      "",
+      "",
+      "Operational environment",
+      "",
+      "",
+      "N/A",
+      "",
+      ""
+     ],
+     [
+      "7",
+      "",
+      "",
+      "Physical security",
+      "",
+      "",
+      "3",
+      "",
+      ""
+     ],
+     [
+      "8",
+      "",
+      "",
+      "Non-invasive security",
+      "",
+      "",
+      "N/A",
+      "",
+      ""
+     ],
+     [
+      "9",
+      "",
+      "",
+      "Sensitive security parameter management",
+      "",
+      "",
+      "3",
+      "",
+      ""
+     ],
+     [
+      "10",
+      "",
+      "",
+      "Self-tests",
+      "",
+      "",
+      "3",
+      "",
+      ""
+     ],
+     [
+      "11",
+      "",
+      "",
+      "Life-cycle assurance",
+      "",
+      "",
+      "3",
+      "",
+      ""
+     ],
+     [
+      "12",
+      "",
+      "",
+      "Mitigation of other attacks",
+      "",
+      "",
+      "N/A",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "Overall Level",
+      "",
+      "",
+      "3",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 14,
+    "nCols": 9
+   },
+   {
+    "page": 6,
+    "index": 1,
+    "rows": [
+     [
+      "",
+      "Model",
+      "",
+      "Hardware Version",
+      "Firmware Version",
+      "Processors",
+      "Features"
+     ],
+     [
+      "",
+      "and/or",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "",
+      "Part",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "",
+      "Number",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "H1D3P",
+      "",
+      "",
+      "H1D3P",
+      "0.1.0",
+      "On-chip RISC-V processor",
+      ""
+     ]
+    ],
+    "nRows": 5,
+    "nCols": 7
+   },
+   {
+    "page": 7,
+    "index": 2,
+    "rows": [
+     [
+      "",
+      "Mode Name",
+      "Description",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "Status Indicator",
+      ""
+     ],
+     [
+      "Approved Mode of Operation",
+      "",
+      "The module is always in the approved mode of operation.",
+      "",
+      "Approved",
+      "",
+      "",
+      "FIPS-compliant mode: true",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 2,
+    "nCols": 10
+   },
+   {
+    "page": 7,
+    "index": 3,
+    "rows": [
+     [
+      "Algorithm",
+      "CAVP Cert",
+      "",
+      "Properties",
+      "Reference"
+     ],
+     [
+      "AES-GCM",
+      "A6546",
+      "",
+      "Direction - Decrypt, Encrypt IV Generation - Internal IV Generation Mode - 8.2.1, 8.2.2 Key Length - 256",
+      "SP 800-38D"
+     ],
+     [
+      "ECDSA KeyGen (FIPS186-5)",
+      "A6546",
+      "",
+      "Curve - P-256 Secret Generation Mode - testing candidates",
+      "FIPS 186-5"
+     ],
+     [
+      "ECDSA SigGen (FIPS186-5)",
+      "A6546",
+      "",
+      "Curve - P-256 Hash Algorithm - SHA2-256",
+      "FIPS 186-5"
+     ],
+     [
+      "ECDSA SigVer (FIPS186-5)",
+      "A6546",
+      "",
+      "Curve - P-256 Hash Algorithm - SHA2-256",
+      "FIPS 186-5"
+     ],
+     [
+      "HMAC DRBG",
+      "A6546",
+      "",
+      "Prediction Resistance - No Mode - SHA2-256",
+      "SP 800-90A Rev. 1"
+     ],
+     [
+      "HMAC-SHA2-256",
+      "A6546",
+      "",
+      "Key Length - Key Length: 8-512 Increment 8",
+      "FIPS 198-1"
+     ],
+     [
+      "KAS-ECC-SSC Sp800-56Ar3",
+      "A6546",
+      "",
+      "Domain Parameter Generation Methods - P-256 Scheme - ephemeralUnified - KAS Role - responder",
+      "SP 800-56A Rev. 3"
+     ]
+    ],
+    "nRows": 8,
+    "nCols": 5
+   },
+   {
+    "page": 8,
+    "index": 4,
+    "rows": [
+     [
+      "Algorithm",
+      "",
+      "CAVP Cert",
+      "Properties",
+      "Reference"
+     ],
+     [
+      "KDF SP800-108",
+      "A6546",
+      "",
+      "KDF Mode - Feedback Supported Lengths - Supported Lengths: 256",
+      "SP 800-108 Rev. 1"
+     ],
+     [
+      "SHA2-256",
+      "A6546",
+      "",
+      "Message Length - Message Length: 0- 65528 Increment 8",
+      "FIPS 180-4"
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 5
+   },
+   {
+    "page": 8,
+    "index": 5,
+    "rows": [
+     [
+      "",
+      "Name",
+      "",
+      "",
+      "Properties",
+      "Implementation",
+      "",
+      "",
+      "Reference",
+      ""
+     ],
+     [
+      "CKG - Asymmetric",
+      "",
+      "",
+      "Key Type:Asymmetric",
+      "",
+      "N/A",
+      "",
+      "NIST SP 800-133r2 Section 4 and Section 5.1 - The unmodified output of the DRBG is used for generation of asymmetric keys.",
+      "",
+      ""
+     ],
+     [
+      "CKG - Symmetric",
+      "",
+      "",
+      "Key Type:Symmetric",
+      "",
+      "N/A",
+      "",
+      "NIST SP 800-133r2 Section 4 and Section 6.1 - The unmodified output of the DRBG is used for generation of symmetric keys.",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 10
+   },
+   {
+    "page": 8,
+    "index": 6,
+    "rows": [
+     [
+      "",
+      "Name",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "Description",
+      "",
+      "",
+      "Properties",
+      "",
+      "",
+      "Algorithms",
+      ""
+     ],
+     [
+      "KAS-ECC",
+      "",
+      "",
+      "CKG KAS-Full",
+      "",
+      "",
+      "Key Agreement Scheme per SP800-56Arev3 with key derivation function per SP800-108. The module's KAS",
+      "",
+      "",
+      "Caveat:Key establishment methodology provides 128 bits of security strength IG:IG D.F Scenario 3",
+      "",
+      "",
+      "KAS-ECC-SSC Sp800-56Ar3: (A6546) KDF SP800- 108: (A6546) HMAC DRBG: (A6546) CKG -",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 2,
+    "nCols": 15
+   },
+   {
+    "page": 9,
+    "index": 7,
+    "rows": [
+     [
+      "",
+      "Name",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "Description",
+      "",
+      "",
+      "Properties",
+      "",
+      "",
+      "Algorithms",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "(ECC) implementation is FIPS 140-3 IG D.F Scenario 3 compliant.",
+      "",
+      "",
+      "Key Derivation:SP 800-108",
+      "",
+      "",
+      "Asymmetric: () Key Type: Asymmetric",
+      "",
+      ""
+     ],
+     [
+      "KTS (Secure Channel)",
+      "",
+      "",
+      "KTS-Unwrap KTS-Wrap",
+      "",
+      "",
+      "KTS via Secure Channel by using AES-GCM",
+      "",
+      "",
+      "Caveat:Key establishment methodology provides 128 bits of security strength Standard:SP 800-38F IG D.G:method: use of any approved authenticated symmetric encryption mode",
+      "",
+      "",
+      "AES-GCM: (A6546) Key Length: 256 bits",
+      "",
+      ""
+     ],
+     [
+      "Secure Channel Keying Materials Development",
+      "",
+      "",
+      "KBKDF",
+      "",
+      "",
+      "Secure Channel session keying materials, used to derive Secure Channel session keys.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "KDF SP800- 108: (A6546)",
+      "",
+      ""
+     ],
+     [
+      "Secure Channel Privacy",
+      "",
+      "",
+      "BC-Auth",
+      "",
+      "",
+      "Secure Channel protection.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "AES-GCM: (A6546) Key Length: 256 bits",
+      "",
+      ""
+     ],
+     [
+      "DRBG Function",
+      "",
+      "",
+      "DRBG",
+      "",
+      "",
+      "Used for DRBG generation",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "HMAC DRBG: (A6546) HMAC-SHA2- 256: (A6546)",
+      "",
+      ""
+     ],
+     [
+      "ECDSA KeyGen",
+      "",
+      "",
+      "AsymKeyPair- KeyGen CKG",
+      "",
+      "",
+      "ECDSA KeyGen",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "ECDSA KeyGen (FIPS186-5): (A6546) HMAC DRBG: (A6546) CKG - Asymmetric: () Key Type: Asymmetric",
+      "",
+      ""
+     ],
+     [
+      "ECDSA SigGen",
+      "",
+      "",
+      "DigSig-SigGen",
+      "",
+      "",
+      "ECDSA SigGen",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "ECDSA SigGen (FIPS186-5): (A6546)",
+      "",
+      ""
+     ],
+     [
+      "ECDSA SigVer",
+      "",
+      "",
+      "DigSig-SigVer",
+      "",
+      "",
+      "ECDSA SigVer",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "ECDSA SigVer (FIPS186-5): (A6546)",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 9,
+    "nCols": 15
+   },
+   {
+    "page": 10,
+    "index": 8,
+    "rows": [
+     [
+      "",
+      "Name",
+      "",
+      "",
+      "Type",
+      "",
+      "Description",
+      "",
+      "",
+      "Properties",
+      "Algorithms",
+      ""
+     ],
+     [
+      "Firmware Load Test",
+      "",
+      "",
+      "DigSig-SigVer",
+      "",
+      "ECDSA SigVer and SHA2-256 for Firmware Load Test",
+      "",
+      "",
+      "",
+      "",
+      "ECDSA SigVer (FIPS186-5): (A6546) SHA2-256: (A6546)",
+      ""
+     ],
+     [
+      "Block Cipher Encrypt/Decrypt",
+      "",
+      "",
+      "BC-Auth",
+      "",
+      "Block Cipher Encrypt/Decrypt",
+      "",
+      "",
+      "",
+      "",
+      "AES-GCM: (A6546) Key Length: 256 bits",
+      ""
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 12
+   },
+   {
+    "page": 10,
+    "index": 9,
+    "rows": [
+     [
+      "",
+      "Cert",
+      "",
+      "",
+      "Vendor",
+      ""
+     ],
+     [
+      "",
+      "Number",
+      "",
+      "",
+      "Name",
+      ""
+     ],
+     [
+      "E149",
+      "",
+      "",
+      "Google, LLC",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 6
+   },
+   {
+    "page": 10,
+    "index": 10,
+    "rows": [
+     [
+      "Name",
+      "Type",
+      "Operational",
+      "Sample Size",
+      "",
+      "Entropy per Sample",
+      "Conditioning Component"
+     ],
+     [
+      "",
+      "",
+      "Environment",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Titan-D TRNG Entropy Source",
+      "Physical",
+      "H1D3P",
+      "256",
+      "Full Entropy",
+      "",
+      "A1863 (SHA2- 256)"
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 7
+   },
+   {
+    "page": 11,
+    "index": 11,
+    "rows": [
+     [
+      "Physical Port",
+      "",
+      "Logical",
+      "",
+      "Data That Passes"
+     ],
+     [
+      "",
+      "",
+      "Interface(s)",
+      "",
+      ""
+     ],
+     [
+      "VDDIOM, VDDIOA, VDDIOB, VSS",
+      "Power",
+      "",
+      "",
+      "Power input"
+     ],
+     [
+      "USBN, USBP",
+      "Data Input",
+      "",
+      "",
+      "Data input into the module for all the services defined in Tables 8-11"
+     ],
+     [
+      "USBN, USBP",
+      "Data Output",
+      "",
+      "",
+      "Data output from the module for all the services defined in Tables 8-11"
+     ],
+     [
+      "USBN, USBP",
+      "Control Input",
+      "",
+      "",
+      "Control data input into the module for all the services defined in Tables 8-11"
+     ],
+     [
+      "USBN, USBP",
+      "Status Output",
+      "",
+      "",
+      "Status Information output from the module"
+     ]
+    ],
+    "nRows": 7,
+    "nCols": 5
+   },
+   {
+    "page": 12,
+    "index": 12,
+    "rows": [
+     [
+      "Method Name",
+      "Description",
+      "Security Mechanism",
+      "Strength Each Attempt",
+      "",
+      "Strength per Minute"
+     ],
+     [
+      "ECDSA- Based Certificate",
+      "Identity-based. Allows the Crypto Officer and User to authenticate to the module.",
+      "ECDSA SigVer",
+      "128-bits",
+      "",
+      "The modules support ECDSA public-key based authentication mechanism using curve P-256, which provides 128 bits of security strength. The probability that a random attempt will succeed is 1/(2^128) which is less than 1/1,000,000. For multiple attacks during a one-minute period, as the module at its highest can support at most ~1,000 new sessions per second to authenticate in a one- minute period, the probability of successfully authenticating to the module within a one minute period is 1,000 * 60 = 60,000/(2^128), which is less than 1/100,000."
+     ]
+    ],
+    "nRows": 2,
+    "nCols": 6
+   },
+   {
+    "page": 12,
+    "index": 13,
+    "rows": [
+     [
+      "",
+      "Name",
+      "",
+      "",
+      "Type",
+      "Operator Type",
+      "",
+      "",
+      "Authentication Methods",
+      ""
+     ],
+     [
+      "Crypto Officer (CO)",
+      "",
+      "",
+      "Identity",
+      "",
+      "Crypto Officer",
+      "",
+      "ECDSA-Based Certificate",
+      "",
+      ""
+     ],
+     [
+      "User",
+      "",
+      "",
+      "Identity",
+      "",
+      "User",
+      "",
+      "ECDSA-Based Certificate",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 10
+   },
+   {
+    "page": 13,
+    "index": 14,
+    "rows": [
+     [
+      "Name",
+      "",
+      "Descripti",
+      "",
+      "Indicator",
+      "Inputs",
+      "Outputs",
+      "",
+      "Security",
+      "",
+      "",
+      "SSP",
+      ""
+     ],
+     [
+      "",
+      "",
+      "on",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Functions",
+      "",
+      "",
+      "Access",
+      ""
+     ],
+     [
+      "Show Status",
+      "Provide Module's current status",
+      "",
+      "",
+      "Method: HsmInfo",
+      "RPC Call: HsmInfoRequest",
+      "RPC Response: HsmInfoResponse",
+      "None",
+      "",
+      "",
+      "Crypto Officer (CO) User",
+      "",
+      ""
+     ],
+     [
+      "Show Version",
+      "Provide Module's name and version informati on",
+      "",
+      "",
+      "Method: HsmInfo",
+      "RPC Call: HsmInfoRequest",
+      "RPC Response: HsmInfoResponse",
+      "None",
+      "",
+      "",
+      "Crypto Officer (CO) User",
+      "",
+      ""
+     ],
+     [
+      "Perform Self- Tests",
+      "perform Self- Tests (Pre- Operatio nal self- tests and Condition al Self- Tests)",
+      "",
+      "",
+      "Method: SelfTest",
+      "RPC Call: SelfTestRequest",
+      "RPC Response: SelfTestRequest",
+      "None",
+      "",
+      "",
+      "Crypto Officer (CO) User",
+      "",
+      ""
+     ],
+     [
+      "Perform Zeroizati on",
+      "Perform Zeroizati on",
+      "",
+      "",
+      "Method: Zeroize",
+      "RPC Call: ZeroizeRequest",
+      "RPC Response: ZeroizeResponse",
+      "None",
+      "",
+      "",
+      "Crypto Officer (CO) - Group Wrappi ng Key: Z - Group Private Key: Z",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 6,
+    "nCols": 13
+   },
+   {
+    "page": 14,
+    "index": 15,
+    "rows": [
+     [
+      "Name",
+      "",
+      "Descripti",
+      "",
+      "Indicator",
+      "Inputs",
+      "Outputs",
+      "",
+      "Security",
+      "",
+      "",
+      "SSP",
+      ""
+     ],
+     [
+      "",
+      "",
+      "on",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Functions",
+      "",
+      "",
+      "Access",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "- Group Public Key: Z - VHSM wrappin g key: Z - VHSM Private Key: Z - VHSM Public Key: Z - HSM keypair/ self- signed certifica te: Z - Crypto Officer CA certifica te: Z - Crypto Officer user certifica te: Z - User CA certifica te: Z - User certifica",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 13
+   },
+   {
+    "page": 15,
+    "index": 16,
+    "rows": [
+     [
+      "Name",
+      "",
+      "Descripti",
+      "",
+      "Indicator",
+      "Inputs",
+      "Outputs",
+      "",
+      "Security",
+      "",
+      "",
+      "SSP",
+      ""
+     ],
+     [
+      "",
+      "",
+      "on",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Functions",
+      "",
+      "",
+      "Access",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "te: Z - User crypto key: Z - Secure Channe l ECDH Private Key: Z - Secure Channe l ECDH Public Key: Z - Peer Secure Channe l ECDH Public Key: Z - Secure Channe l Shared Secret: Z - Secure Channe l HSM to Client",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 13
+   },
+   {
+    "page": 16,
+    "index": 17,
+    "rows": [
+     [
+      "Name",
+      "",
+      "Descripti",
+      "",
+      "Indicator",
+      "Inputs",
+      "Outputs",
+      "",
+      "Security",
+      "",
+      "",
+      "SSP",
+      ""
+     ],
+     [
+      "",
+      "",
+      "on",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Functions",
+      "",
+      "",
+      "Access",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Encrypti on Key: Z - Secure Channe l Client to HSM Encrypti on Key: Z - DRBG Entropy Input: Z - DRBG Seed: Z - DRBG Internal State V value: Z - DRBG Key: Z",
+      "",
+      ""
+     ],
+     [
+      "Firmwar e Load Test",
+      "Execute the Firmware Load Test",
+      "",
+      "",
+      "Method: UpdateChunk",
+      "RPC Call: UpdateChunkRequest",
+      "RPC Response: UpdateChunkResponse",
+      "Firmware Load Test",
+      "",
+      "",
+      "Crypto Officer (CO) - Firmwar e Load Test Key: E",
+      "",
+      ""
+     ],
+     [
+      "Assign Owner",
+      "Assign owner of HSM",
+      "",
+      "",
+      "Method: AssignOwner",
+      "RPC Call: AssignOwnerStartRequest, AssignOwnerEndRequest",
+      "RPC Response: AssignOwnerStartResponse, AssignOwnerEndResponse",
+      "None",
+      "",
+      "",
+      "Crypto Officer (CO)",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 5,
+    "nCols": 13
+   },
+   {
+    "page": 17,
+    "index": 18,
+    "rows": [
+     [
+      "Name",
+      "",
+      "Descripti",
+      "",
+      "Indicator",
+      "Inputs",
+      "Outputs",
+      "",
+      "Security",
+      "",
+      "",
+      "SSP",
+      ""
+     ],
+     [
+      "",
+      "",
+      "on",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Functions",
+      "",
+      "",
+      "Access",
+      ""
+     ],
+     [
+      "Create Group",
+      "Create a new group and associate the HSM with this group",
+      "",
+      "",
+      "Method: CreateGroup",
+      "RPC Call: CreateGroupRequest",
+      "RPC Response: CreateGroupResponse",
+      "DRBG Function ECDSA KeyGen",
+      "",
+      "",
+      "Crypto Officer (CO) - Group Wrappi ng Key: G,E - Group Private Key: G,E - Group Public Key: G,E - DRBG Entropy Input: G,E - DRBG Seed: G,E - DRBG Internal State V value: G,E - DRBG Key: G,E",
+      "",
+      ""
+     ],
+     [
+      "Exit Group",
+      "Remove the group data associate",
+      "",
+      "",
+      "Method: ExitGroup",
+      "RPC call ExitGroupRequest",
+      "RPC response ExitGroupResponse",
+      "None",
+      "",
+      "",
+      "Crypto Officer (CO) - Group",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 4,
+    "nCols": 13
+   },
+   {
+    "page": 18,
+    "index": 19,
+    "rows": [
+     [
+      "Name",
+      "",
+      "Descripti",
+      "",
+      "Indicator",
+      "Inputs",
+      "Outputs",
+      "",
+      "Security",
+      "",
+      "",
+      "SSP",
+      ""
+     ],
+     [
+      "",
+      "",
+      "on",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Functions",
+      "",
+      "",
+      "Access",
+      ""
+     ],
+     [
+      "",
+      "d with the HSM specified group",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Wrappi ng Key: Z - Group Private Key: Z - Group Public Key: Z",
+      "",
+      ""
+     ],
+     [
+      "Clone Group to Destinati on",
+      "Clone group data associate d with HSM to destinatio n",
+      "",
+      "",
+      "Method: DestinationClone Group",
+      "RPC call DestinationCloneGroupStart Request, DestinationCloneGroupEndR equest",
+      "RPC response DestinationCloneGroupStartR esponse, DestinationCloneGroupEndRe sponse",
+      "DRBG Function Block Cipher Encrypt/Dec rypt",
+      "",
+      "",
+      "Crypto Officer (CO) - Group Wrappi ng Key: W,E - DRBG Entropy Input: G,E - DRBG Seed: G,E - DRBG Internal State V value: G,E - DRBG Key: G,E",
+      "",
+      ""
+     ],
+     [
+      "Clone Group",
+      "Clone group data",
+      "",
+      "",
+      "Method: SourceCloneGrou p",
+      "RPC call SourceCloneGroupStartReq uest,",
+      "RPC response SourceCloneGroupStartResp onse,",
+      "Block Cipher",
+      "",
+      "",
+      "Crypto Officer (CO)",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 5,
+    "nCols": 13
+   },
+   {
+    "page": 19,
+    "index": 20,
+    "rows": [
+     [
+      "Name",
+      "",
+      "Descripti",
+      "",
+      "Indicator",
+      "Inputs",
+      "Outputs",
+      "",
+      "Security",
+      "",
+      "",
+      "SSP",
+      ""
+     ],
+     [
+      "",
+      "",
+      "on",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Functions",
+      "",
+      "",
+      "Access",
+      ""
+     ],
+     [
+      "from Source",
+      "associate d with HSM from source",
+      "",
+      "",
+      "",
+      "SourceCloneGroupEndRequ est",
+      "SourceCloneGroupEndRespo nse",
+      "Encrypt/Dec rypt",
+      "",
+      "",
+      "- Group Wrappi ng Key: R,E",
+      "",
+      ""
+     ],
+     [
+      "Create VHSM",
+      "Create a VHSM to be part of a group associate d with the HSM",
+      "",
+      "",
+      "Method: CreateHsm",
+      "RPC call CreateHsmRequest",
+      "RPC response CreateHsmResponse",
+      "DRBG Function ECDSA KeyGen",
+      "",
+      "",
+      "Crypto Officer (CO) - VHSM wrappin g key: G - VHSM Private Key: G - VHSM Public Key: G - DRBG Entropy Input: G,E - DRBG Seed: G,E - DRBG Internal State V value: G,E - DRBG Key: G,E",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 4,
+    "nCols": 13
+   },
+   {
+    "page": 20,
+    "index": 21,
+    "rows": [
+     [
+      "Name",
+      "",
+      "Descripti",
+      "",
+      "Indicator",
+      "Inputs",
+      "Outputs",
+      "",
+      "Security",
+      "",
+      "",
+      "SSP",
+      ""
+     ],
+     [
+      "",
+      "",
+      "on",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Functions",
+      "",
+      "",
+      "Access",
+      ""
+     ],
+     [
+      "Park VHSM",
+      "Wraps VHSM context and exports it outside of HSM",
+      "",
+      "",
+      "Method: ParkHsm",
+      "RPC call ParkHsmRequest",
+      "RPC response ParkHsmResponse",
+      "DRBG Function ECDSA SigGen Block Cipher Encrypt/Dec rypt",
+      "",
+      "",
+      "Crypto Officer (CO) - VHSM wrappin g key: R,E - VHSM Private Key: R,E - DRBG Entropy Input: G,E - DRBG Seed: G,E - DRBG Internal State V value: G,E - DRBG Key: G,E",
+      "",
+      ""
+     ],
+     [
+      "Unpark VHSM",
+      "Unwraps VHSM and imports into HSMs volatile memory",
+      "",
+      "",
+      "Method: UnparkHsm",
+      "RPC call UnparkHsmRequest",
+      "RPC response UnparkHsmResponse",
+      "DRBG Function ECDSA SigVer Block Cipher Encrypt/Dec rypt",
+      "",
+      "",
+      "Crypto Officer (CO) - VHSM wrappin g key: W,E - VHSM",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 4,
+    "nCols": 13
+   },
+   {
+    "page": 21,
+    "index": 22,
+    "rows": [
+     [
+      "Name",
+      "",
+      "Descripti",
+      "",
+      "Indicator",
+      "Inputs",
+      "Outputs",
+      "",
+      "Security",
+      "",
+      "",
+      "SSP",
+      ""
+     ],
+     [
+      "",
+      "",
+      "on",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Functions",
+      "",
+      "",
+      "Access",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Public Key: W,E - DRBG Entropy Input: G,E - DRBG Seed: G,E - DRBG Internal State V value: G,E - DRBG Key: G,E",
+      "",
+      ""
+     ],
+     [
+      "Generat e Symmet ric Key",
+      "Generate AES256- GCM key for User of VHSM",
+      "",
+      "",
+      "Method: GenerateKey",
+      "RPC call GenerateKeyRequest",
+      "RPC response GenerateKeyResponse",
+      "DRBG Function",
+      "",
+      "",
+      "User - User crypto key: G - DRBG Entropy Input: G,E - DRBG Seed: G,E - DRBG Internal State V value: G,E",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 4,
+    "nCols": 13
+   },
+   {
+    "page": 22,
+    "index": 23,
+    "rows": [
+     [
+      "Name",
+      "",
+      "Descripti",
+      "",
+      "Indicator",
+      "Inputs",
+      "Outputs",
+      "",
+      "Security",
+      "",
+      "",
+      "SSP",
+      ""
+     ],
+     [
+      "",
+      "",
+      "on",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Functions",
+      "",
+      "",
+      "Access",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "- DRBG Key: G,E",
+      "",
+      ""
+     ],
+     [
+      "Symmet ric Encrypt",
+      "Encrypt data with User generate d key on VHSM with AES256- GCM",
+      "",
+      "",
+      "Method: SymmetricEncrypt",
+      "RPC call SymmetricEncryptRequest",
+      "RPC response SymmetricEncryptResponse",
+      "DRBG Function Block Cipher Encrypt/Dec rypt",
+      "",
+      "",
+      "User - User crypto key: E - DRBG Entropy Input: G,E - DRBG Seed: G,E - DRBG Internal State V value: G,E - DRBG Key: G,E",
+      "",
+      ""
+     ],
+     [
+      "Symmet ric Decrypt",
+      "Decrypt data with User generate d key on VHSM with AES256- GCM",
+      "",
+      "",
+      "Method: SymmetricDecryp t",
+      "RPC call SymmetricDecryptRequest",
+      "RPC response SymmetricDecryptResponse",
+      "DRBG Function Block Cipher Encrypt/Dec rypt",
+      "",
+      "",
+      "User - User crypto key: E - DRBG Entropy Input: G,E - DRBG Seed: G,E - DRBG",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 5,
+    "nCols": 13
+   },
+   {
+    "page": 23,
+    "index": 24,
+    "rows": [
+     [
+      "Name",
+      "",
+      "Descripti",
+      "",
+      "Indicator",
+      "Inputs",
+      "Outputs",
+      "",
+      "Security",
+      "",
+      "",
+      "SSP",
+      ""
+     ],
+     [
+      "",
+      "",
+      "on",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Functions",
+      "",
+      "",
+      "Access",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Internal State V value: G,E - DRBG Key: G,E",
+      "",
+      ""
+     ],
+     [
+      "Run Secure Channel",
+      "Execute the Secure Channel Protocol to mutually authentic ate Client and HSM to use HSM approved services.",
+      "",
+      "",
+      "Any time Client make RPC to HSM",
+      "RPC request to HSM",
+      "RPC response from HSM",
+      "KAS-ECC KTS (Secure Channel) Secure Channel Keying Materials Developme nt Secure Channel Privacy DRBG Function ECDSA SigGen ECDSA SigVer",
+      "",
+      "",
+      "Crypto Officer (CO) - HSM keypair/ self- signed certifica te: R - Crypto Officer CA certifica te: E - Crypto Officer user certifica te: W - Secure Channe l ECDH Private Key: G,E -",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 4,
+    "nCols": 13
+   },
+   {
+    "page": 24,
+    "index": 25,
+    "rows": [
+     [
+      "Name",
+      "",
+      "Descripti",
+      "",
+      "Indicator",
+      "Inputs",
+      "Outputs",
+      "",
+      "Security",
+      "",
+      "",
+      "SSP",
+      ""
+     ],
+     [
+      "",
+      "",
+      "on",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Functions",
+      "",
+      "",
+      "Access",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Secure Channe l ECDH Public Key: G,R - Peer Secure Channe l ECDH Public Key: W,E - Secure Channe l Shared Secret: G,E - Secure Channe l HSM to Client Encrypti on Key: G,E - Secure Channe l Client to HSM Encrypti",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 13
+   },
+   {
+    "page": 25,
+    "index": 26,
+    "rows": [
+     [
+      "Name",
+      "",
+      "Descripti",
+      "",
+      "Indicator",
+      "Inputs",
+      "Outputs",
+      "",
+      "Security",
+      "",
+      "",
+      "SSP",
+      ""
+     ],
+     [
+      "",
+      "",
+      "on",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Functions",
+      "",
+      "",
+      "Access",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "on Key: G,E - DRBG Entropy Input: G,E - DRBG Seed: G,E - DRBG Internal State V value: G,E - DRBG Key: G,E User - HSM keypair/ self- signed certifica te: R - User CA certifica te: E - User certifica te: W - Secure Channe",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 13
+   },
+   {
+    "page": 26,
+    "index": 27,
+    "rows": [
+     [
+      "Name",
+      "",
+      "Descripti",
+      "",
+      "Indicator",
+      "Inputs",
+      "Outputs",
+      "",
+      "Security",
+      "",
+      "",
+      "SSP",
+      ""
+     ],
+     [
+      "",
+      "",
+      "on",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Functions",
+      "",
+      "",
+      "Access",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "l ECDH Private Key: G,E - Secure Channe l ECDH Public Key: G,R - Peer Secure Channe l ECDH Public Key: W,E - Secure Channe l Shared Secret: G,E - Secure Channe l HSM to Client Encrypti on Key: G,E -",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 13
+   },
+   {
+    "page": 27,
+    "index": 28,
+    "rows": [
+     [
+      "Name",
+      "",
+      "Descripti",
+      "",
+      "Indicator",
+      "Inputs",
+      "Outputs",
+      "",
+      "Security",
+      "",
+      "",
+      "SSP",
+      ""
+     ],
+     [
+      "",
+      "",
+      "on",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Functions",
+      "",
+      "",
+      "Access",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Secure Channe l Client to HSM Encrypti on Key: G,E - DRBG Entropy Input: G,E - DRBG Seed: G,E - DRBG Internal State V value: G,E - DRBG Key: G,E",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 13
+   },
+   {
+    "page": 29,
+    "index": 29,
+    "rows": [
+     [
+      "Mechanism",
+      "",
+      "Inspection",
+      "",
+      "Inspection Guidance"
+     ],
+     [
+      "",
+      "",
+      "Frequency",
+      "",
+      ""
+     ],
+     [
+      "Tamper-evident coating on chip",
+      "12 months",
+      "",
+      "",
+      "Inspect the module for any dents, scratches or marks."
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 5
+   },
+   {
+    "page": 29,
+    "index": 30,
+    "rows": [
+     [
+      "Temp/Voltage Type",
+      "Temperature or Voltage",
+      "",
+      "EFP",
+      "",
+      "Result"
+     ],
+     [
+      "",
+      "",
+      "",
+      "or",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "EFT",
+      "",
+      ""
+     ],
+     [
+      "LowTemperature",
+      "0 C",
+      "EFP",
+      "",
+      "",
+      "Shutdown"
+     ],
+     [
+      "HighTemperature",
+      "80 C",
+      "EFP",
+      "",
+      "",
+      "Shutdown"
+     ],
+     [
+      "LowVoltage",
+      "2.97 V",
+      "EFP",
+      "",
+      "",
+      "Shutdown"
+     ],
+     [
+      "HighVoltage",
+      "3.63 V",
+      "EFP",
+      "",
+      "",
+      "Shutdown"
+     ]
+    ],
+    "nRows": 7,
+    "nCols": 6
+   },
+   {
+    "page": 29,
+    "index": 31,
+    "rows": [
+     [
+      "",
+      "Temperature",
+      "",
+      "Temperature"
+     ],
+     [
+      "",
+      "Type",
+      "",
+      ""
+     ],
+     [
+      "LowTemperature",
+      "",
+      "",
+      "0 C"
+     ],
+     [
+      "HighTemperature",
+      "",
+      "",
+      "80 C"
+     ]
+    ],
+    "nRows": 4,
+    "nCols": 4
+   },
+   {
+    "page": 30,
+    "index": 32,
+    "rows": [
+     [
+      "",
+      "Storage",
+      "",
+      "Description",
+      "Persistence Type"
+     ],
+     [
+      "",
+      "Area",
+      "",
+      "",
+      ""
+     ],
+     [
+      "",
+      "Name",
+      "",
+      "",
+      ""
+     ],
+     [
+      "RAM",
+      "",
+      "",
+      "Random Access Memory",
+      "Dynamic"
+     ],
+     [
+      "Flash",
+      "",
+      "",
+      "Non-Volatile Memory",
+      "Static"
+     ]
+    ],
+    "nRows": 5,
+    "nCols": 5
+   },
+   {
+    "page": 30,
+    "index": 33,
+    "rows": [
+     [
+      "Name",
+      "From",
+      "To",
+      "",
+      "Format",
+      "",
+      "",
+      "Distribution",
+      "",
+      "",
+      "Entry",
+      "",
+      "",
+      "SFI or",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "Algorithm",
+      ""
+     ],
+     [
+      "Peer Public Key Input",
+      "External (Outside of the Module's Boundary)",
+      "RAM",
+      "Plaintext",
+      "",
+      "",
+      "Automated",
+      "",
+      "",
+      "Electronic",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Module Public Key Output",
+      "RAM",
+      "External (Outside of the Module's Boundary)",
+      "Plaintext",
+      "",
+      "",
+      "Automated",
+      "",
+      "",
+      "Electronic",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Secure Channel Input",
+      "External (Outside of the Module's Boundary)",
+      "Flash",
+      "Encrypted",
+      "",
+      "",
+      "Automated",
+      "",
+      "",
+      "Electronic",
+      "",
+      "",
+      "KTS (Secure Channel)",
+      "",
+      ""
+     ],
+     [
+      "Secure Channel Output",
+      "Flash",
+      "External (Outside of the Module's Boundary)",
+      "Encrypted",
+      "",
+      "",
+      "Automated",
+      "",
+      "",
+      "Electronic",
+      "",
+      "",
+      "KTS (Secure Channel)",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 6,
+    "nCols": 15
+   },
+   {
+    "page": 30,
+    "index": 34,
+    "rows": [
+     [
+      "",
+      "Zeroization",
+      "",
+      "Description",
+      "Rationale",
+      "Operator Initiation"
+     ],
+     [
+      "",
+      "Method",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Zeroization RPC",
+      "",
+      "",
+      "Overwrites SSPs with zeros",
+      "The zeroization RPC will zeroize all SSPs stored in the RAM or Flash of the module.",
+      "RPC call, service: ManagementService, method: Zeroize, req: ZeroizeRequest"
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 6
+   },
+   {
+    "page": 31,
+    "index": 35,
+    "rows": [
+     [
+      "Name",
+      "Description",
+      "",
+      "Size -",
+      "",
+      "",
+      "Type -",
+      "",
+      "",
+      "Generated",
+      "",
+      "Established By",
+      "Used By"
+     ],
+     [
+      "",
+      "",
+      "",
+      "Strength",
+      "",
+      "",
+      "Category",
+      "",
+      "",
+      "By",
+      "",
+      "",
+      ""
+     ],
+     [
+      "DRBG Entropy Input",
+      "Used to seed the DRBG",
+      "256-bits - 256-bits",
+      "",
+      "",
+      "Entropy Input - CSP",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "DRBG Function"
+     ],
+     [
+      "DRBG Seed",
+      "Used in DRBG Generation",
+      "256-bits - 256-bits",
+      "",
+      "",
+      "DRBG Seed - CSP",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "DRBG Function"
+     ],
+     [
+      "DRBG Internal State V value",
+      "Used in DRBG Generation",
+      "256-bits - 256-bits",
+      "",
+      "",
+      "DRBG Internal State V value - CSP",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "DRBG Function"
+     ],
+     [
+      "DRBG Key",
+      "Used in DRBG Generation",
+      "256-bits - 256-bits",
+      "",
+      "",
+      "DRBG Key - CSP",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "DRBG Function"
+     ],
+     [
+      "Group Wrapping Key",
+      "Wraps all secrets accessible to every HSM in a particular group - most importantly, the exported VHSMs (and VHSM wrapping keys) belonging to the group.",
+      "256-bits - 256-bits",
+      "",
+      "",
+      "Symmetric Key - CSP",
+      "",
+      "",
+      "DRBG Function",
+      "",
+      "",
+      "",
+      "Block Cipher Encrypt/Decrypt"
+     ],
+     [
+      "Group Private Key",
+      "Signs VHSMs belonging to a group.",
+      "256-bits - Curve: P- 256",
+      "",
+      "",
+      "Asymmetric: Private Key - CSP",
+      "",
+      "",
+      "ECDSA KeyGen",
+      "",
+      "",
+      "",
+      "ECDSA SigGen"
+     ],
+     [
+      "Group Public Key",
+      "Authenticates signed VHSMs belonging to a group.",
+      "256-bits - Curve: P- 256",
+      "",
+      "",
+      "Asymmetric: Public Key - PSP",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "ECDSA KeyGen",
+      "ECDSA SigVer"
+     ],
+     [
+      "VHSM wrapping key",
+      "Wraps all exported keys belonging to a particular VHSM.",
+      "256-bits - 256-bits",
+      "",
+      "",
+      "Symmetric key - CSP",
+      "",
+      "",
+      "DRBG Function",
+      "",
+      "",
+      "",
+      "Block Cipher Encrypt/Decrypt"
+     ],
+     [
+      "VHSM Private Key",
+      "Signs User Crypto Keys belonging to the VHSM.",
+      "256-bits - Curve: P- 256",
+      "",
+      "",
+      "Asymmetric: Private Key - CSP",
+      "",
+      "",
+      "ECDSA KeyGen",
+      "",
+      "",
+      "",
+      "ECDSA SigGen"
+     ],
+     [
+      "VHSM Public Key",
+      "Authenticates signed crypto keys belonging to the VHSM.",
+      "256-bits - Curve: P- 256",
+      "",
+      "",
+      "Asymmetric: Public Key - PSP",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "ECDSA KeyGen",
+      "ECDSA SigVer"
+     ]
+    ],
+    "nRows": 12,
+    "nCols": 13
+   },
+   {
+    "page": 32,
+    "index": 36,
+    "rows": [
+     [
+      "Name",
+      "Description",
+      "",
+      "Size -",
+      "",
+      "",
+      "Type -",
+      "",
+      "",
+      "Generated",
+      "",
+      "Established By",
+      "Used By"
+     ],
+     [
+      "",
+      "",
+      "",
+      "Strength",
+      "",
+      "",
+      "Category",
+      "",
+      "",
+      "By",
+      "",
+      "",
+      ""
+     ],
+     [
+      "HSM keypair/ self-signed certificate",
+      "Authenticates the HSM side of the secure channel connections.",
+      "256-bits - Curve: P- 256",
+      "",
+      "",
+      "Asymmetric: Public Key - PSP",
+      "",
+      "",
+      "ECDSA KeyGen",
+      "",
+      "",
+      "",
+      "ECDSA SigGen"
+     ],
+     [
+      "Crypto Officer CA certificate",
+      "Crypto Officer CA certificate uploaded to the HSM and authenticates Crypto Officer certificates signed by the external private key.",
+      "256-bits - Curve: P- 256",
+      "",
+      "",
+      "Asymmetric: Public Key - PSP",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "ECDSA SigGen"
+     ],
+     [
+      "Crypto Officer user certificate",
+      "Used by Crypto Officer to authenticate to the HSM.",
+      "256-bits - Curve: P- 256",
+      "",
+      "",
+      "Asymmetric: Public Key - PSP",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "ECDSA SigVer"
+     ],
+     [
+      "User CA certificate",
+      "User CA certificate uploaded to the HSM and authenticates User certificates signed by the external private key.",
+      "256-bits - Curve: P- 256",
+      "",
+      "",
+      "Asymmetric: Public Key - PSP",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "ECDSA SigGen"
+     ],
+     [
+      "User certificate",
+      "Used by User to authenticate to the HSM.",
+      "256-bits - Curve: P- 256",
+      "",
+      "",
+      "Asymmetric: Public Key - PSP",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "ECDSA SigVer"
+     ],
+     [
+      "User crypto key",
+      "AES256-GCM key created and managed by the HSM.",
+      "256-bits - 256-bits",
+      "",
+      "",
+      "Symmetric Key - CSP",
+      "",
+      "",
+      "DRBG Function",
+      "",
+      "",
+      "",
+      "Block Cipher Encrypt/Decrypt"
+     ],
+     [
+      "Firmware Load Test Key",
+      "Used for Firmware Load Test",
+      "256-bits - Curve: P- 256",
+      "",
+      "",
+      "Asymmetric: Public Key - CSP",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Firmware Load Test"
+     ],
+     [
+      "Secure Channel ECDH Private Key",
+      "Used to derive Secure Channel Shared Secret",
+      "256-bits - Curve: P- 256",
+      "",
+      "",
+      "Asymmetric: Private Key - CSP",
+      "",
+      "",
+      "KAS-ECC",
+      "",
+      "",
+      "",
+      "KAS-ECC"
+     ],
+     [
+      "Secure Channel ECDH Public Key",
+      "Used to derive Secure Channel Shared Secret",
+      "256-bits - Curve: P- 256",
+      "",
+      "",
+      "Asymmetric: Public Key - PSP",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "KAS-ECC",
+      ""
+     ]
+    ],
+    "nRows": 11,
+    "nCols": 13
+   },
+   {
+    "page": 33,
+    "index": 37,
+    "rows": [
+     [
+      "Name",
+      "Description",
+      "",
+      "Size -",
+      "",
+      "",
+      "Type -",
+      "",
+      "",
+      "Generated",
+      "",
+      "Established By",
+      "Used By"
+     ],
+     [
+      "",
+      "",
+      "",
+      "Strength",
+      "",
+      "",
+      "Category",
+      "",
+      "",
+      "By",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Peer Secure Channel ECDH Public Key",
+      "Used to derive Secure Channel Shared Secret",
+      "256-bits - Curve: P- 256",
+      "",
+      "",
+      "Asymmetric: Public Key - PSP",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "KAS-ECC"
+     ],
+     [
+      "Secure Channel Shared Secret",
+      "Used to derive Secure channel Encryption Keys",
+      "256-bits - Curve: P- 256",
+      "",
+      "",
+      "Shared Secret - CSP",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "KAS-ECC",
+      "Secure Channel Keying Materials Development"
+     ],
+     [
+      "Secure Channel HSM to Client Encryption Key",
+      "Used to protect Secure Channel HSM to Client Session",
+      "256-bits - 256-bits",
+      "",
+      "",
+      "Symmetric Key - CSP",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Secure Channel Keying Materials Development",
+      "Secure Channel Privacy"
+     ],
+     [
+      "Secure Channel Client to HSM Encryption Key",
+      "Used to protect Secure Channel Client to HSM Session",
+      "256-bits - 256-bits",
+      "",
+      "",
+      "Symmetric Key - CSP",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Secure Channel Privacy",
+      "Secure Channel Privacy"
+     ]
+    ],
+    "nRows": 6,
+    "nCols": 13
+   },
+   {
+    "page": 33,
+    "index": 38,
+    "rows": [
+     [
+      "Name",
+      "",
+      "Input -",
+      "",
+      "Storage",
+      "Storage Duration",
+      "Zeroization",
+      "Related SSPs"
+     ],
+     [
+      "",
+      "",
+      "Output",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "DRBG Entropy Input",
+      "",
+      "",
+      "",
+      "RAM:Plaintext",
+      "Immediately after use",
+      "Zeroization RPC",
+      "DRBG Seed:Used With DRBG Internal State V value:Used With DRBG Key:Used With"
+     ],
+     [
+      "DRBG Seed",
+      "",
+      "",
+      "",
+      "RAM:Plaintext",
+      "Immediately after use",
+      "Zeroization RPC",
+      "DRBG Entropy Input:Used With DRBG Internal State V value:Used With DRBG Key:Used With"
+     ],
+     [
+      "DRBG Internal State V value",
+      "",
+      "",
+      "",
+      "RAM:Plaintext",
+      "Zeroization, or on reboot",
+      "Zeroization RPC",
+      "DRBG Entropy Input:Used With"
+     ]
+    ],
+    "nRows": 5,
+    "nCols": 8
+   },
+   {
+    "page": 34,
+    "index": 39,
+    "rows": [
+     [
+      "Name",
+      "",
+      "Input -",
+      "",
+      "Storage",
+      "Storage Duration",
+      "Zeroization",
+      "Related SSPs"
+     ],
+     [
+      "",
+      "",
+      "Output",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "DRBG Seed:Used With DRBG Key:Used With"
+     ],
+     [
+      "DRBG Key",
+      "",
+      "",
+      "",
+      "RAM:Plaintext",
+      "Zeroization, or on reboot",
+      "Zeroization RPC",
+      "DRBG Entropy Input:Used With DRBG Seed:Used With DRBG Internal State V value:Used With"
+     ],
+     [
+      "Group Wrapping Key",
+      "",
+      "",
+      "",
+      "Flash:Plaintext",
+      "Erased from flash when an HSM leaves a group or is zeroized.",
+      "Zeroization RPC",
+      "VHSM wrapping key:Encrypts"
+     ],
+     [
+      "Group Private Key",
+      "Secure Channel Output",
+      "",
+      "",
+      "Flash:Plaintext",
+      "Erased from flash when an HSM leaves a group or is zeroized.",
+      "Zeroization RPC",
+      "Group Public Key:Paired With VHSM Private Key:Signs VHSM Public Key:Signs"
+     ],
+     [
+      "Group Public Key",
+      "Secure Channel Output",
+      "",
+      "",
+      "Flash:Plaintext",
+      "Erased from flash when an HSM leaves a group or is zeroized.",
+      "Zeroization RPC",
+      "Group Private Key:Paired With"
+     ],
+     [
+      "VHSM wrapping key",
+      "Secure Channel Output",
+      "",
+      "",
+      "Flash:Plaintext",
+      "Erased from flash when all HSMs which own the VHSM leaves the group or have been zeroized.",
+      "Zeroization RPC",
+      "User crypto key:Encrypts"
+     ],
+     [
+      "VHSM Private Key",
+      "Secure Channel Output",
+      "",
+      "",
+      "RAM:Plaintext",
+      "Erased from flash when all HSMs which own the VHSM leaves the group or have been zeroized.",
+      "Zeroization RPC",
+      "VHSM Public Key:Paired With User crypto key:Signs"
+     ],
+     [
+      "VHSM Public Key",
+      "Secure Channel Output",
+      "",
+      "",
+      "Flash:Plaintext",
+      "Erased from flash when all HSMs which own the VHSM leaves the group or have been zeroized.",
+      "Zeroization RPC",
+      "VHSM Private Key:Paired With"
+     ],
+     [
+      "HSM keypair/ self- signed certificate",
+      "Module Public Key Output",
+      "",
+      "",
+      "RAM:Plaintext",
+      "Unique per physical HSM. New random keypair generated on reboot.",
+      "Zeroization RPC",
+      ""
+     ],
+     [
+      "Crypto Officer CA certificate",
+      "Secure Channel Input",
+      "",
+      "",
+      "Flash:Plaintext",
+      "",
+      "Zeroization RPC",
+      ""
+     ],
+     [
+      "Crypto Officer user certificate",
+      "Peer Public Key Input",
+      "",
+      "",
+      "RAM:Plaintext",
+      "While Secure Channel is Active",
+      "Zeroization RPC",
+      ""
+     ]
+    ],
+    "nRows": 13,
+    "nCols": 8
+   },
+   {
+    "page": 35,
+    "index": 40,
+    "rows": [
+     [
+      "Name",
+      "",
+      "Input -",
+      "",
+      "Storage",
+      "Storage Duration",
+      "Zeroization",
+      "Related SSPs"
+     ],
+     [
+      "",
+      "",
+      "Output",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "User CA certificate",
+      "Secure Channel Input",
+      "",
+      "",
+      "Flash:Plaintext",
+      "",
+      "Zeroization RPC",
+      ""
+     ],
+     [
+      "User certificate",
+      "Peer Public Key Input",
+      "",
+      "",
+      "RAM:Plaintext",
+      "While Secure Channel is Active",
+      "Zeroization RPC",
+      ""
+     ],
+     [
+      "User crypto key",
+      "",
+      "",
+      "",
+      "Flash:Plaintext",
+      "",
+      "Zeroization RPC",
+      ""
+     ],
+     [
+      "Firmware Load Test Key",
+      "",
+      "",
+      "",
+      "Flash:Plaintext",
+      "",
+      "N/A",
+      ""
+     ],
+     [
+      "Secure Channel ECDH Private Key",
+      "",
+      "",
+      "",
+      "RAM:Plaintext",
+      "While Secure Channel is active",
+      "Zeroization RPC",
+      "Secure Channel ECDH Public Key:Paired With Peer Secure Channel ECDH Public Key:Used With"
+     ],
+     [
+      "Secure Channel ECDH Public Key",
+      "Module Public Key Output",
+      "",
+      "",
+      "RAM:Plaintext",
+      "While Secure Channel is active",
+      "Zeroization RPC",
+      "Secure Channel ECDH Private Key:Paired With"
+     ],
+     [
+      "Peer Secure Channel ECDH Public Key",
+      "Peer Public Key Input",
+      "",
+      "",
+      "RAM:Plaintext",
+      "While Secure Channel is active",
+      "Zeroization RPC",
+      "Secure Channel ECDH Private Key:Used With"
+     ],
+     [
+      "Secure Channel Shared Secret",
+      "",
+      "",
+      "",
+      "RAM:Plaintext",
+      "While Secure Channel is active",
+      "Zeroization RPC",
+      "Secure Channel ECDH Private Key:Derived From Peer Secure Channel ECDH Public Key:Derived From"
+     ],
+     [
+      "Secure Channel HSM to Client Encryption Key",
+      "",
+      "",
+      "",
+      "RAM:Plaintext",
+      "While Secure Channel is active",
+      "Zeroization RPC",
+      "Secure Channel Shared Secret:Derived From"
+     ],
+     [
+      "Secure Channel Client to HSM Encryption Key",
+      "",
+      "",
+      "",
+      "RAM:Plaintext",
+      "While Secure Channel is active",
+      "Zeroization RPC",
+      "Secure Channel Shared Secret:Derived From"
+     ]
+    ],
+    "nRows": 12,
+    "nCols": 8
+   },
+   {
+    "page": 37,
+    "index": 41,
+    "rows": [
+     [
+      "",
+      "Algorithm or",
+      "",
+      "Test Properties",
+      "Test Method",
+      "",
+      "Test Type",
+      "Indicator",
+      "Details"
+     ],
+     [
+      "",
+      "Test",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Firmware Integrity Test",
+      "",
+      "",
+      "32-bit Error Detection Code (EDC)",
+      "KAT",
+      "",
+      "SW/FW Integrity",
+      "Module is in normal operation",
+      "32-bit Checksum EDC"
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 9
+   },
+   {
+    "page": 37,
+    "index": 42,
+    "rows": [
+     [
+      "",
+      "Algorith",
+      "",
+      "",
+      "Test",
+      "",
+      "",
+      "Test",
+      "",
+      "Test Type",
+      "Indicator",
+      "Details",
+      "Conditi ons"
+     ],
+     [
+      "",
+      "m or",
+      "",
+      "",
+      "Propert",
+      "",
+      "",
+      "Meth",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "",
+      "Test",
+      "",
+      "",
+      "ies",
+      "",
+      "",
+      "od",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "AES- GCM Authentic ated Encrypt KAT (A6546)",
+      "",
+      "",
+      "256-bits",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAS T",
+      "Success: No Error Code; Failure: \"Aes256GcmKatFail\"",
+      "Authentic ated Encrypt",
+      "Power Up"
+     ],
+     [
+      "AES- GCM Authentic ated Decrypt KAT (A6546)",
+      "",
+      "",
+      "256-bits",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAS T",
+      "Success: No Error Code; Failure: \"Aes256GcmKatFail\"",
+      "Authentic ated Decrypt",
+      "Power Up"
+     ],
+     [
+      "HMAC DRBG Instantiat e KAT (A6546)",
+      "",
+      "",
+      "HMAC- SHA2- 256",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAS T",
+      "Success: No Error Code; Failure: \"DrbgHmacSha256KatFail\"",
+      "Instantiat e KAT",
+      "Power Up"
+     ],
+     [
+      "HMAC DRBG Generate KAT (A6546)",
+      "",
+      "",
+      "HMAC- SHA2- 256",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAS T",
+      "Success: No Error Code; Failure: \"DrbgHmacSha256KatFail\"",
+      "Generate KAT",
+      "Power Up"
+     ],
+     [
+      "HMAC DRBG Reseed KAT (A6546)",
+      "",
+      "",
+      "HMAC- SHA2- 256",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAS T",
+      "Success: No Error Code; Failure: \"DrbgHmacSha256KatFail\"",
+      "Reseed KAT",
+      "Power Up"
+     ]
+    ],
+    "nRows": 8,
+    "nCols": 13
+   },
+   {
+    "page": 38,
+    "index": 43,
+    "rows": [
+     [
+      "",
+      "Algorith",
+      "",
+      "",
+      "Test",
+      "",
+      "",
+      "Test",
+      "",
+      "Test Type",
+      "Indicator",
+      "Details",
+      "Conditi ons"
+     ],
+     [
+      "",
+      "m or",
+      "",
+      "",
+      "Propert",
+      "",
+      "",
+      "Meth",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "",
+      "Test",
+      "",
+      "",
+      "ies",
+      "",
+      "",
+      "od",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "ECDSA SigGen (FIPS186 -5) KAT (A6546)",
+      "",
+      "",
+      "Curve: P-256 with SHA2- 256",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAS T",
+      "Success: No Error Code; Failure: \"EcdsaP256KatFail\"",
+      "ECDSA SigGen KAT",
+      "Power Up"
+     ],
+     [
+      "ECDSA SigVer (FIPS186 -5) KAT (A6546)",
+      "",
+      "",
+      "Curve: P-256 with SHA2- 256",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAS T",
+      "Success: No Error Code; Failure: \"EcdsaP256KatFail\"",
+      "ECDSA SigVer KAT",
+      "Power Up"
+     ],
+     [
+      "Entropy Source RCT Start-up Health Tests",
+      "",
+      "",
+      "Repetiti on Count Test (RCT)",
+      "",
+      "",
+      "RCT",
+      "",
+      "",
+      "CAS T",
+      "Module is in normal state",
+      "N/A",
+      "Power up"
+     ],
+     [
+      "Entropy Source APT Start-up Health Tests",
+      "",
+      "",
+      "Adaptiv e Proporti on Test (APT)",
+      "",
+      "",
+      "APT",
+      "",
+      "",
+      "CAS T",
+      "Module is in normal state",
+      "N/A",
+      "Power up"
+     ],
+     [
+      "Entropy Source RCT Continuo us Health Tests",
+      "",
+      "",
+      "Repetiti on Count Test (RCT)",
+      "",
+      "",
+      "RCT",
+      "",
+      "",
+      "CAS T",
+      "Module is in normal state",
+      "N/A",
+      "Perform ed continuo usly as entropy source is active"
+     ],
+     [
+      "Entropy Source APT Continuo us Health Tests",
+      "",
+      "",
+      "Adaptiv e Proporti on Test (APT)",
+      "",
+      "",
+      "APT",
+      "",
+      "",
+      "CAS T",
+      "Module is in normal state",
+      "N/A",
+      "Perform ed continuo usly as entropy source is active"
+     ],
+     [
+      "HMAC- SHA2- 256 KAT (A6546)",
+      "",
+      "",
+      "HMAC- SHA2- 256",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAS T",
+      "Success: No Error Code; Failure: \"HmacSha256KatFail\"",
+      "HMAC- SHA2- 256",
+      "Power Up"
+     ],
+     [
+      "KAS- ECC- SSC Sp800- 56Ar3 KAT (A6546)",
+      "",
+      "",
+      "Curve: P-256",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAS T",
+      "Success: No Error Code; Failure: \"EcdhP256KatFail\"",
+      "Primitive Z KAT",
+      "Power Up"
+     ]
+    ],
+    "nRows": 11,
+    "nCols": 13
+   },
+   {
+    "page": 39,
+    "index": 44,
+    "rows": [
+     [
+      "",
+      "Algorith",
+      "",
+      "",
+      "Test",
+      "",
+      "",
+      "Test",
+      "",
+      "Test Type",
+      "Indicator",
+      "Details",
+      "Conditi ons"
+     ],
+     [
+      "",
+      "m or",
+      "",
+      "",
+      "Propert",
+      "",
+      "",
+      "Meth",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "",
+      "Test",
+      "",
+      "",
+      "ies",
+      "",
+      "",
+      "od",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "KDF SP800- 108 KAT (A6546)",
+      "",
+      "",
+      "HMAC- SHA2- 256 Feedba ck",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAS T",
+      "Success: No Error Code; Failure: \"KdfHmacSha256KatFail\"",
+      "KDF KAT",
+      "Power Up"
+     ],
+     [
+      "ECDSA KeyGen (FIPS186 -5) PCT (A6546)",
+      "",
+      "",
+      "Curve: P-256 with SHA2- 256",
+      "",
+      "",
+      "PCT",
+      "",
+      "",
+      "PCT",
+      "Success: No Error Code; Failure: \"EcdsaP256PairwiseConsisten cyCheckFail\"",
+      "Pairwise consisten cy test",
+      "After key pair generati on"
+     ],
+     [
+      "KAS- ECC- SSC Sp800- 56Ar3 PCT (A6546)",
+      "",
+      "",
+      "Curve: P-256",
+      "",
+      "",
+      "PCT",
+      "",
+      "",
+      "PCT",
+      "Success: No Error Code; Failure: \"EcdhP256PairwiseConsistenc yCheckFail\"",
+      "Pairwise consisten cy test",
+      "After key pair generati on"
+     ],
+     [
+      "Firmware Load Test",
+      "",
+      "",
+      "ECDSA P-256 with SHA2- 256",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "SW/ FW Load",
+      "Success: No Error Code; Failure: \"InvalidImageChecksum\"",
+      "ECDSA SigVer and SHA2- 256",
+      "When firmware has been uploade d to the module"
+     ]
+    ],
+    "nRows": 7,
+    "nCols": 13
+   },
+   {
+    "page": 39,
+    "index": 45,
+    "rows": [
+     [
+      "",
+      "Algorithm or",
+      "",
+      "Test Method",
+      "Test Type",
+      "Period",
+      "",
+      "Periodic",
+      ""
+     ],
+     [
+      "",
+      "Test",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Method",
+      ""
+     ],
+     [
+      "Firmware Integrity Test",
+      "",
+      "",
+      "KAT",
+      "SW/FW Integrity",
+      "24 Hours",
+      "Automatic Reboot",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 9
+   },
+   {
+    "page": 39,
+    "index": 46,
+    "rows": [
+     [
+      "",
+      "Algorithm or",
+      "",
+      "Test Method",
+      "Test Type",
+      "Period",
+      "",
+      "Periodic",
+      ""
+     ],
+     [
+      "",
+      "Test",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Method",
+      ""
+     ],
+     [
+      "AES-GCM Authenticated Encrypt KAT (A6546)",
+      "",
+      "",
+      "KAT",
+      "CAST",
+      "24 Hours",
+      "Automatic Reboot",
+      "",
+      ""
+     ],
+     [
+      "AES-GCM Authenticated",
+      "",
+      "",
+      "KAT",
+      "CAST",
+      "24 Hours",
+      "Automatic Reboot",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 4,
+    "nCols": 9
+   },
+   {
+    "page": 40,
+    "index": 47,
+    "rows": [
+     [
+      "",
+      "Algorithm or",
+      "",
+      "Test Method",
+      "Test Type",
+      "Period",
+      "",
+      "Periodic",
+      ""
+     ],
+     [
+      "",
+      "Test",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Method",
+      ""
+     ],
+     [
+      "Decrypt KAT (A6546)",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "HMAC DRBG Instantiate KAT (A6546)",
+      "",
+      "",
+      "KAT",
+      "CAST",
+      "24 Hours",
+      "Automatic Reboot",
+      "",
+      ""
+     ],
+     [
+      "HMAC DRBG Generate KAT (A6546)",
+      "",
+      "",
+      "KAT",
+      "CAST",
+      "24 Hours",
+      "Automatic Reboot",
+      "",
+      ""
+     ],
+     [
+      "HMAC DRBG Reseed KAT (A6546)",
+      "",
+      "",
+      "KAT",
+      "CAST",
+      "24 Hours",
+      "Automatic Reboot",
+      "",
+      ""
+     ],
+     [
+      "ECDSA SigGen (FIPS186-5) KAT (A6546)",
+      "",
+      "",
+      "KAT",
+      "CAST",
+      "24 Hours",
+      "Automatic Reboot",
+      "",
+      ""
+     ],
+     [
+      "ECDSA SigVer (FIPS186-5) KAT (A6546)",
+      "",
+      "",
+      "KAT",
+      "CAST",
+      "24 Hours",
+      "Automatic Reboot",
+      "",
+      ""
+     ],
+     [
+      "Entropy Source RCT Start-up Health Tests",
+      "",
+      "",
+      "RCT",
+      "CAST",
+      "24 Hours",
+      "Automatic Reboot",
+      "",
+      ""
+     ],
+     [
+      "Entropy Source APT Start-up Health Tests",
+      "",
+      "",
+      "APT",
+      "CAST",
+      "24 Hours",
+      "Automatic Reboot",
+      "",
+      ""
+     ],
+     [
+      "Entropy Source RCT Continuous Health Tests",
+      "",
+      "",
+      "RCT",
+      "CAST",
+      "24 Hours",
+      "Automatic Reboot",
+      "",
+      ""
+     ],
+     [
+      "Entropy Source APT Continuous Health Tests",
+      "",
+      "",
+      "APT",
+      "CAST",
+      "24 Hours",
+      "Automatic Reboot",
+      "",
+      ""
+     ],
+     [
+      "HMAC-SHA2- 256 KAT (A6546)",
+      "",
+      "",
+      "KAT",
+      "CAST",
+      "24 Hours",
+      "Automatic Reboot",
+      "",
+      ""
+     ],
+     [
+      "KAS-ECC-SSC Sp800-56Ar3 KAT (A6546)",
+      "",
+      "",
+      "KAT",
+      "CAST",
+      "24 Hours",
+      "Automatic Reboot",
+      "",
+      ""
+     ],
+     [
+      "KDF SP800-108 KAT (A6546)",
+      "",
+      "",
+      "KAT",
+      "CAST",
+      "24 Hours",
+      "Automatic Reboot",
+      "",
+      ""
+     ],
+     [
+      "ECDSA KeyGen (FIPS186-5) PCT (A6546)",
+      "",
+      "",
+      "PCT",
+      "PCT",
+      "24 Hours",
+      "Automatic Reboot",
+      "",
+      ""
+     ],
+     [
+      "KAS-ECC-SSC Sp800-56Ar3 PCT (A6546)",
+      "",
+      "",
+      "PCT",
+      "PCT",
+      "24 Hours",
+      "Automatic Reboot",
+      "",
+      ""
+     ],
+     [
+      "Firmware Load Test",
+      "",
+      "",
+      "KAT",
+      "SW/FW Load",
+      "N/A",
+      "N/A",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 18,
+    "nCols": 9
+   },
+   {
+    "page": 41,
+    "index": 48,
+    "rows": [
+     [
+      "Name",
+      "Description",
+      "Conditions",
+      "",
+      "Recovery",
+      "",
+      "Indicator"
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "Method",
+      "",
+      ""
+     ],
+     [
+      "Error State",
+      "A FIPS error can be detected in any state and always results in a reboot.",
+      "Self-test failure Firmware EDC check failure Temperature outside operational range Voltage outside operational range",
+      "Reboot the module",
+      "",
+      "",
+      "From HSM: HSM is in error state"
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 7
+   }
+  ],
+  "services": [],
+  "portsAndInterfaces": [],
+  "approvedAlgorithmsDetailed": [],
+  "sensitiveSecurityParameters": [],
+  "securityLevels": [],
+  "revisionHistory": [],
+  "figures": [],
+  "tableProfiles": [],
+  "pdfTablesSha256": "9a411d33e82e75ac93427b93eea990e9346d22d8e6bac09ef01e2d53103ad412"
+ },
+ "extraction": {
+  "level": "metadata+text",
+  "tables": false
+ }
+}

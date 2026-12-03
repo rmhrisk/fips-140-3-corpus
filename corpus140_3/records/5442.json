@@ -1,0 +1,2108 @@
+{
+ "certNumber": 5442,
+ "schemaVersion": "1.0-metadata",
+ "source": {
+  "certificateUrl": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5442",
+  "securityPolicyUrl": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5442.pdf",
+  "securityPolicyPdfSha256": "e57c6ea14ba893cf24ed81dd2df6c8169ba187675c233f0accc1e84f307c34d6"
+ },
+ "certificate": {
+  "approvedAlgorithms": [
+   {
+    "name": "AES-CMAC",
+    "acvpValidationId": 40329,
+    "acvpCert": "A7719"
+   },
+   {
+    "name": "AES-CMAC",
+    "acvpValidationId": 40330,
+    "acvpCert": "A7720"
+   },
+   {
+    "name": "AES-CTR",
+    "acvpValidationId": 40329,
+    "acvpCert": "A7719"
+   },
+   {
+    "name": "AES-CTR",
+    "acvpValidationId": 40330,
+    "acvpCert": "A7720"
+   },
+   {
+    "name": "AES-ECB",
+    "acvpValidationId": 40329,
+    "acvpCert": "A7719"
+   },
+   {
+    "name": "AES-ECB",
+    "acvpValidationId": 40330,
+    "acvpCert": "A7720"
+   },
+   {
+    "name": "AES-GCM",
+    "acvpValidationId": 40329,
+    "acvpCert": "A7719"
+   },
+   {
+    "name": "AES-GCM",
+    "acvpValidationId": 40330,
+    "acvpCert": "A7720"
+   },
+   {
+    "name": "SHA2-256",
+    "acvpValidationId": 40329,
+    "acvpCert": "A7719"
+   },
+   {
+    "name": "SHA2-256",
+    "acvpValidationId": 40330,
+    "acvpCert": "A7720"
+   }
+  ],
+  "moduleName": "CRYP CARD",
+  "standard": "FIPS 140-3",
+  "status": "Active",
+  "sunsetDate": "7/26/2031",
+  "caveat": "No assurance of minimum security of SSPs (e.g., keys, bit strings) that are externally loaded, or of SSPs established with externally loaded SSPs",
+  "moduleType": "Hardware",
+  "embodiment": "MultiChipEmbed",
+  "description": "CRYP CARD is designed to be used as an important building block in an embedded equipment. Operators can operate this module mainly via SpaceWire (SpW) Interface.",
+  "overallLevel": 2,
+  "testedConfigurations": [],
+  "vendor": {
+   "name": "Mitsubishi Electric Corporation Kamakura Works",
+   "addressLines": [
+    "325 Kamimachiya",
+    "Kamakura, Kanagawa 247-8520",
+    "Japan"
+   ]
+  },
+  "validationHistory": [
+   {
+    "date": "7/27/2026",
+    "type": "Initial",
+    "lab": "ECSEC Laboratory Inc."
+   }
+  ],
+  "hardwareVersions": [],
+  "firmwareVersions": [],
+  "softwareVersions": [],
+  "allowedAlgorithms": [],
+  "securityLevelExceptions": []
+ },
+ "securityPolicy": {
+  "standard": "FIPS 140-3",
+  "pageCount": 26,
+  "sections": [],
+  "tables": [
+   {
+    "page": 5,
+    "index": 0,
+    "rows": [
+     [
+      "",
+      "Section",
+      "",
+      "",
+      "Title",
+      "",
+      "",
+      "Security Level",
+      ""
+     ],
+     [
+      "1",
+      "",
+      "",
+      "General",
+      "",
+      "",
+      "2",
+      "",
+      ""
+     ],
+     [
+      "2",
+      "",
+      "",
+      "Cryptographic module specification",
+      "",
+      "",
+      "2",
+      "",
+      ""
+     ],
+     [
+      "3",
+      "",
+      "",
+      "Cryptographic module interfaces",
+      "",
+      "",
+      "2",
+      "",
+      ""
+     ],
+     [
+      "4",
+      "",
+      "",
+      "Roles, services, and authentication",
+      "",
+      "",
+      "2",
+      "",
+      ""
+     ],
+     [
+      "5",
+      "",
+      "",
+      "Software/Firmware security",
+      "",
+      "",
+      "N/A",
+      "",
+      ""
+     ],
+     [
+      "6",
+      "",
+      "",
+      "Operational environment",
+      "",
+      "",
+      "N/A",
+      "",
+      ""
+     ],
+     [
+      "7",
+      "",
+      "",
+      "Physical security",
+      "",
+      "",
+      "2",
+      "",
+      ""
+     ],
+     [
+      "8",
+      "",
+      "",
+      "Non-invasive security",
+      "",
+      "",
+      "N/A",
+      "",
+      ""
+     ],
+     [
+      "9",
+      "",
+      "",
+      "Sensitive security parameter management",
+      "",
+      "",
+      "2",
+      "",
+      ""
+     ],
+     [
+      "10",
+      "",
+      "",
+      "Self-tests",
+      "",
+      "",
+      "2",
+      "",
+      ""
+     ],
+     [
+      "11",
+      "",
+      "",
+      "Life-cycle assurance",
+      "",
+      "",
+      "2",
+      "",
+      ""
+     ],
+     [
+      "12",
+      "",
+      "",
+      "Mitigation of other attacks",
+      "",
+      "",
+      "N/A",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "Overall Level",
+      "",
+      "",
+      "2",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 14,
+    "nCols": 9
+   },
+   {
+    "page": 7,
+    "index": 1,
+    "rows": [
+     [
+      "",
+      "Model and/or",
+      "",
+      "",
+      "Hardware",
+      "",
+      "",
+      "Firmware",
+      "",
+      "Processors",
+      "Features"
+     ],
+     [
+      "",
+      "Part Number",
+      "",
+      "",
+      "Version",
+      "",
+      "",
+      "Version",
+      "",
+      "",
+      ""
+     ],
+     [
+      "F7P4788-G03",
+      "",
+      "",
+      "1.0",
+      "",
+      "",
+      "N/A",
+      "",
+      "",
+      "N/A",
+      "N/A"
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 11
+   },
+   {
+    "page": 8,
+    "index": 2,
+    "rows": [
+     [
+      "",
+      "Mode",
+      "",
+      "Description",
+      "Type",
+      "Status Indicator"
+     ],
+     [
+      "",
+      "Name",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Approved mode",
+      "",
+      "",
+      "All services are operated in this mode.",
+      "Approved",
+      "The successful completion of a service is an implicit indicator for the use of an approved service."
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 6
+   },
+   {
+    "page": 8,
+    "index": 3,
+    "rows": [
+     [
+      "",
+      "Algorithm",
+      "",
+      "",
+      "CAVP Cert",
+      "",
+      "",
+      "Properties",
+      "",
+      "",
+      "Reference",
+      ""
+     ],
+     [
+      "AES- CMAC",
+      "",
+      "",
+      "A7719, A7720",
+      "",
+      "",
+      "Direction - Generation Key Length - 256",
+      "",
+      "",
+      "SP 800-38B",
+      "",
+      ""
+     ],
+     [
+      "AES-CTR",
+      "",
+      "",
+      "A7719, A7720",
+      "",
+      "",
+      "Direction - Decrypt, Encrypt Key Length - 256",
+      "",
+      "",
+      "SP 800-38A",
+      "",
+      ""
+     ],
+     [
+      "AES-ECB",
+      "",
+      "",
+      "A7719, A7720",
+      "",
+      "",
+      "Direction - Encrypt Key Length - 256",
+      "",
+      "",
+      "SP 800-38A",
+      "",
+      ""
+     ],
+     [
+      "AES-GCM",
+      "",
+      "",
+      "A7719, A7720",
+      "",
+      "",
+      "Direction - Decrypt, Encrypt IV Generation - Internal IV Generation Mode - 8.2.1 Key Length - 256",
+      "",
+      "",
+      "SP 800-38D",
+      "",
+      ""
+     ],
+     [
+      "SHA2-256",
+      "",
+      "",
+      "A7719, A7720",
+      "",
+      "",
+      "Message Length - Message Length: 0-8192 Increment 256",
+      "",
+      "",
+      "FIPS 180-4",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 6,
+    "nCols": 12
+   },
+   {
+    "page": 9,
+    "index": 4,
+    "rows": [
+     [
+      "",
+      "Name",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "Description",
+      "",
+      "",
+      "Properties",
+      "",
+      "",
+      "Algorithms",
+      ""
+     ],
+     [
+      "KTS-UNWRAP",
+      "",
+      "",
+      "KTS-Unwrap",
+      "",
+      "",
+      "Unwrap a wrapped key",
+      "",
+      "",
+      "Standard:N/A IG D.G:Approved method from IG D.G",
+      "",
+      "",
+      "AES-GCM: (A7719) Direction: Decrypt",
+      "",
+      ""
+     ],
+     [
+      "AES-GCM",
+      "",
+      "",
+      "BC-Auth",
+      "",
+      "",
+      "Authenticated AES Encryption and AES Decryption",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "AES-GCM: (A7719, A7720)",
+      "",
+      ""
+     ],
+     [
+      "AES-CTR",
+      "",
+      "",
+      "BC-UnAuth",
+      "",
+      "",
+      "AES-CTR Encryption and AES-CTR Decryption",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "AES-CTR: (A7719, A7720)",
+      "",
+      ""
+     ],
+     [
+      "AES-ECB",
+      "",
+      "",
+      "BC-UnAuth",
+      "",
+      "",
+      "AES-ECB Encryption and AES-ECB Decryption",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "AES-ECB: (A7719, A7720)",
+      "",
+      ""
+     ],
+     [
+      "AES-CMAC",
+      "",
+      "",
+      "MAC",
+      "",
+      "",
+      "CMAC Message Authentication Code Generation",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "AES-CMAC: (A7719, A7720)",
+      "",
+      ""
+     ],
+     [
+      "SHA2-256",
+      "",
+      "",
+      "SHA",
+      "",
+      "",
+      "Message Digest Generation",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "SHA2-256: (A7719, A7720)",
+      "",
+      ""
+     ],
+     [
+      "Password Installation",
+      "",
+      "",
+      "BC-AuthDecrypt SHA",
+      "",
+      "",
+      "Password Installation",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "SHA2-256: (A7719) AES-GCM: (A7719) Direction: Decrypt",
+      "",
+      ""
+     ],
+     [
+      "Role-based Authentication",
+      "",
+      "",
+      "SHA",
+      "",
+      "",
+      "Role-based Authentication",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "SHA2-256: (A7719)",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 9,
+    "nCols": 15
+   },
+   {
+    "page": 10,
+    "index": 5,
+    "rows": [
+     [
+      "Physical Port",
+      "",
+      "Logical",
+      "",
+      "Data That Passes"
+     ],
+     [
+      "",
+      "",
+      "Interface(s)",
+      "",
+      ""
+     ],
+     [
+      "SpaceWire ch0",
+      "Data Input Data Output Control Input Status Output",
+      "",
+      "",
+      "Plain or encrypted SSPs and data. Module Status data. Control data."
+     ],
+     [
+      "SpaceWire ch1",
+      "Data Input Data Output Control Input Status Output",
+      "",
+      "",
+      "Plain or encrypted SSPs and data. Module Status data. Control data."
+     ]
+    ],
+    "nRows": 4,
+    "nCols": 5
+   },
+   {
+    "page": 11,
+    "index": 6,
+    "rows": [
+     [
+      "Physical Port",
+      "",
+      "Logical",
+      "",
+      "Data That Passes"
+     ],
+     [
+      "",
+      "",
+      "Interface(s)",
+      "",
+      ""
+     ],
+     [
+      "POWER",
+      "Status Output Power",
+      "",
+      "",
+      "Power monitor. DC 5V +/- 0.25V Power."
+     ],
+     [
+      "EIA-422",
+      "Control Input",
+      "",
+      "",
+      "Reset."
+     ]
+    ],
+    "nRows": 4,
+    "nCols": 5
+   },
+   {
+    "page": 11,
+    "index": 7,
+    "rows": [
+     [
+      "Method Name",
+      "Description",
+      "",
+      "Security",
+      "",
+      "",
+      "Strength",
+      "",
+      "",
+      "Strength per",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "Mechanism",
+      "",
+      "",
+      "Each Attempt",
+      "",
+      "",
+      "Minute",
+      ""
+     ],
+     [
+      "Password Authentication",
+      "128-bit PIN (Memorized secret)",
+      "SHA2-256",
+      "",
+      "",
+      "2^128< 1.0\u00d710^12",
+      "",
+      "",
+      "3\u00d72^128< 1.0\u00d710^11",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 11
+   },
+   {
+    "page": 11,
+    "index": 8,
+    "rows": [
+     [
+      "",
+      "Name",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "Operator Type",
+      "",
+      "",
+      "Authentication Methods",
+      ""
+     ],
+     [
+      "Crypto Officer",
+      "",
+      "",
+      "Role",
+      "",
+      "",
+      "CO",
+      "",
+      "",
+      "Password Authentication",
+      "",
+      ""
+     ],
+     [
+      "User",
+      "",
+      "",
+      "Role",
+      "",
+      "",
+      "User",
+      "",
+      "",
+      "Password Authentication",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 12
+   },
+   {
+    "page": 12,
+    "index": 9,
+    "rows": [
+     [
+      "Name",
+      "",
+      "Descripti",
+      "",
+      "Indicator",
+      "Inputs",
+      "Outputs",
+      "",
+      "Security",
+      "",
+      "",
+      "SSP",
+      ""
+     ],
+     [
+      "",
+      "",
+      "on",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Functions",
+      "",
+      "",
+      "Access",
+      ""
+     ],
+     [
+      "SHA2-256",
+      "Used to generate a SHA2-256 message digest",
+      "",
+      "",
+      "Security Function output result of RMAP register: 'd2",
+      "Messag e",
+      "Message digest",
+      "SHA2-256",
+      "",
+      "",
+      "Crypto Officer User",
+      "",
+      ""
+     ],
+     [
+      "AES-CMAC Generation",
+      "Used to generation a MAC using AES- CMAC",
+      "",
+      "",
+      "Security Function output result of RMAP register: 'd2",
+      "Messag e",
+      "MAC",
+      "AES- CMAC",
+      "",
+      "",
+      "Crypto Officer - AES Key: E - Temporary AES Key: E User - AES Key: E - Temporary AES Key: E",
+      "",
+      ""
+     ],
+     [
+      "AES-GCM ENC",
+      "Used to perform authentica ted symmetric encryption with AES- GCM",
+      "",
+      "",
+      "Security Function output result of RMAP register: 'd2",
+      "AAD, Plaintex t",
+      "Ciphertex t, Tag, AES GCM IV",
+      "AES-GCM",
+      "",
+      "",
+      "Crypto Officer - AES Key: E - Temporary AES Key: E - AES GCM IV: G,R,W,E User - AES Key: E - Temporary AES Key: E - AES GCM IV: G,R,W,E",
+      "",
+      ""
+     ],
+     [
+      "AES-GCM DEC",
+      "Used to perform authentica ted symmetric decryption with AES- GCM",
+      "",
+      "",
+      "Security Function output result of RMAP register: 'd2",
+      "Ciphert ext, IV, AAD, Tag",
+      "Plaintext",
+      "AES-GCM",
+      "",
+      "",
+      "Crypto Officer - AES Key: E - Temporary AES Key: E User - AES Key: E - Temporary AES Key: E",
+      "",
+      ""
+     ],
+     [
+      "AES-CTR ENC",
+      "Used to perform",
+      "",
+      "",
+      "Security Function",
+      "Plaintex t, IV",
+      "Ciphertex t",
+      "AES-CTR",
+      "",
+      "",
+      "Crypto Officer",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 7,
+    "nCols": 13
+   },
+   {
+    "page": 13,
+    "index": 10,
+    "rows": [
+     [
+      "Name",
+      "",
+      "Descripti",
+      "",
+      "Indicator",
+      "Inputs",
+      "Outputs",
+      "",
+      "Security",
+      "",
+      "",
+      "SSP",
+      ""
+     ],
+     [
+      "",
+      "",
+      "on",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Functions",
+      "",
+      "",
+      "Access",
+      ""
+     ],
+     [
+      "",
+      "symmetric encryption with AES- CTR",
+      "",
+      "",
+      "output result of RMAP register: 'd2",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "- AES Key: E - Temporary AES Key: E User - AES Key: E - Temporary AES Key: E",
+      "",
+      ""
+     ],
+     [
+      "AES-CTR DEC",
+      "Used to perform symmetric decryption with AES- CTR",
+      "",
+      "",
+      "Security Function output result of RMAP register: 'd2",
+      "Ciphert ext, IV",
+      "Plaintext",
+      "AES-CTR",
+      "",
+      "",
+      "Crypto Officer - AES Key: E - Temporary AES Key: E User - AES Key: E - Temporary AES Key: E",
+      "",
+      ""
+     ],
+     [
+      "AES-ECB ENC",
+      "Used to perform symmetric encryption with AES- ECB",
+      "",
+      "",
+      "Security Function output result of RMAP register: 'd2",
+      "Plaintex t",
+      "Ciphertex t",
+      "AES-ECB",
+      "",
+      "",
+      "Crypto Officer - Temporary AES Key: E User - Temporary AES Key: E",
+      "",
+      ""
+     ],
+     [
+      "Key Installation(KEK)",
+      "Installation of the KEK.",
+      "",
+      "",
+      "Key Installation status of RMAP register: 'd2",
+      "KEK, IV",
+      "N/A",
+      "KTS- UNWRAP",
+      "",
+      "",
+      "Crypto Officer - KEK: W - Default KEK: E",
+      "",
+      ""
+     ],
+     [
+      "Key Installation(AES Key)",
+      "Installation of the AES key.",
+      "",
+      "",
+      "Key Installation status of RMAP register: 'd2",
+      "AES Key, IV",
+      "N/A",
+      "KTS- UNWRAP",
+      "",
+      "",
+      "Crypto Officer - KEK: E - AES Key: W",
+      "",
+      ""
+     ],
+     [
+      "Key Installation(Tem porary AES Key)",
+      "Installation of the Temporary AES Key.",
+      "",
+      "",
+      "Key Installation status of RMAP register: 'd2",
+      "Tempor ary AES Key",
+      "N/A",
+      "None",
+      "",
+      "",
+      "Crypto Officer - Temporary AES Key: W User - Temporary AES Key: W",
+      "",
+      ""
+     ],
+     [
+      "Key Setting(AES Key)",
+      "Decryption and",
+      "",
+      "",
+      "Key Setting",
+      "Key number",
+      "N/A",
+      "KTS- UNWRAP",
+      "",
+      "",
+      "Crypto Officer",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 9,
+    "nCols": 13
+   },
+   {
+    "page": 14,
+    "index": 11,
+    "rows": [
+     [
+      "Name",
+      "",
+      "Descripti",
+      "",
+      "Indicator",
+      "Inputs",
+      "Outputs",
+      "",
+      "Security",
+      "",
+      "",
+      "SSP",
+      ""
+     ],
+     [
+      "",
+      "",
+      "on",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Functions",
+      "",
+      "",
+      "Access",
+      ""
+     ],
+     [
+      "",
+      "activation of AES Key for using in the approved security function service related to AES.",
+      "",
+      "",
+      "status of RMAP register: 'd2",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "- KEK: E - AES Key: R User - KEK: E - AES Key: R",
+      "",
+      ""
+     ],
+     [
+      "Password Installation",
+      "Installation of its own role's password.",
+      "",
+      "",
+      "Password setting status of RMAP register: 'd2",
+      "PIN, IV",
+      "N/A",
+      "Password Installation",
+      "",
+      "",
+      "Crypto Officer - PIN: W - KEK: E User - PIN: W - KEK: E",
+      "",
+      ""
+     ],
+     [
+      "Role-based Authentication",
+      "Authentica tion for Crypto Officer or User",
+      "",
+      "",
+      "Password Authentica tion status of RMAP register: 'd2",
+      "Role, PIN",
+      "N/A",
+      "Role- based Authentica tion",
+      "",
+      "",
+      "Unauthentic ated - PIN: E",
+      "",
+      ""
+     ],
+     [
+      "Self-test",
+      "Execution of the self- test by the device reset.",
+      "",
+      "",
+      "N/A",
+      "N/A",
+      "N/A",
+      "None",
+      "",
+      "",
+      "Crypto Officer User Unauthentic ated",
+      "",
+      ""
+     ],
+     [
+      "Reset",
+      "Zeroisatio n of Temporary AES by the device reset.",
+      "",
+      "",
+      "zeroize status of RMAP register: 'b1",
+      "N/A",
+      "N/A",
+      "None",
+      "",
+      "",
+      "Crypto Officer - Temporary AES Key: Z User - Temporary AES Key: Z Unauthentic ated - Temporary AES Key: Z",
+      "",
+      ""
+     ],
+     [
+      "Plain CSP Initialization",
+      "Zeroisatio n of KEK and PIN.",
+      "",
+      "",
+      "zeroize status of RMAP register: 'b1",
+      "zeroizat ion code",
+      "N/A",
+      "None",
+      "",
+      "",
+      "Crypto Officer - KEK: Z - PIN: Z Unauthentic ated - KEK: Z - PIN: Z",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 8,
+    "nCols": 13
+   },
+   {
+    "page": 15,
+    "index": 12,
+    "rows": [
+     [
+      "Name",
+      "",
+      "Descripti",
+      "",
+      "Indicator",
+      "Inputs",
+      "Outputs",
+      "",
+      "Security",
+      "",
+      "",
+      "SSP",
+      ""
+     ],
+     [
+      "",
+      "",
+      "on",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Functions",
+      "",
+      "",
+      "Access",
+      ""
+     ],
+     [
+      "Show status",
+      "Output CRYP CARD's status, informatio n, and indicators.",
+      "",
+      "",
+      "N/A",
+      "N/A",
+      "CRYP CARD's status, informati on",
+      "None",
+      "",
+      "",
+      "Crypto Officer User Unauthentic ated",
+      "",
+      ""
+     ],
+     [
+      "Show version",
+      "Output CRYP CARD's versioning informatio n",
+      "",
+      "",
+      "N/A",
+      "N/A",
+      "Module Identificat ion and Version Informati on",
+      "None",
+      "",
+      "",
+      "Crypto Officer User Unauthentic ated",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 4,
+    "nCols": 13
+   },
+   {
+    "page": 16,
+    "index": 13,
+    "rows": [
+     [
+      "Mechanism",
+      "",
+      "Inspection",
+      "",
+      "Inspection Guidance"
+     ],
+     [
+      "",
+      "",
+      "Frequency",
+      "",
+      ""
+     ],
+     [
+      "Metal removable cover",
+      "",
+      "",
+      "",
+      "Periodically compare the current condition of the enclosures with the previous record."
+     ],
+     [
+      "Tamper seals",
+      "",
+      "",
+      "",
+      "Periodically compare the current condition of the tamper seals with the previous record."
+     ]
+    ],
+    "nRows": 4,
+    "nCols": 5
+   },
+   {
+    "page": 17,
+    "index": 14,
+    "rows": [
+     [
+      "Storage Area Name",
+      "Description",
+      "",
+      "Persistence",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "Type",
+      ""
+     ],
+     [
+      "MRAM",
+      "Non-volatile memory that is zeroised by the plain CSP initialization service.",
+      "Static",
+      "",
+      ""
+     ],
+     [
+      "Registers or BRAMs in FPGA",
+      "Volatile memory that is zeroised by the reset service.",
+      "Dynamic",
+      "",
+      ""
+     ],
+     [
+      "OTP in FPGA",
+      "Hardcoded in FPGA.",
+      "Static",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 5,
+    "nCols": 5
+   },
+   {
+    "page": 18,
+    "index": 15,
+    "rows": [
+     [
+      "Name",
+      "From",
+      "To",
+      "",
+      "Format",
+      "",
+      "",
+      "Distribution",
+      "",
+      "",
+      "Entry",
+      "",
+      "",
+      "SFI or",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "Algorithm",
+      ""
+     ],
+     [
+      "Key Installation",
+      "Outside the module",
+      "MRAM",
+      "Encrypted",
+      "",
+      "",
+      "Manual",
+      "",
+      "",
+      "Electronic",
+      "",
+      "",
+      "KTS- UNWRAP",
+      "",
+      ""
+     ],
+     [
+      "Password Installation",
+      "Outside the module",
+      "MRAM",
+      "Encrypted",
+      "",
+      "",
+      "Manual",
+      "",
+      "",
+      "Electronic",
+      "",
+      "",
+      "Password Installation",
+      "",
+      ""
+     ],
+     [
+      "Temporary Key Installation",
+      "Outside the module",
+      "Registers or BRAMs in FPGA",
+      "Plaintext",
+      "",
+      "",
+      "Manual",
+      "",
+      "",
+      "Electronic",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "AES GCM IV output",
+      "Registers or BRAMs in FPGA",
+      "Outside the module",
+      "Plaintext",
+      "",
+      "",
+      "Manual",
+      "",
+      "",
+      "Electronic",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 6,
+    "nCols": 15
+   },
+   {
+    "page": 18,
+    "index": 16,
+    "rows": [
+     [
+      "",
+      "Zeroization",
+      "",
+      "Description",
+      "Rationale",
+      "Operator Initiation"
+     ],
+     [
+      "",
+      "Method",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Plain CSP Initialization",
+      "",
+      "",
+      "0x00 is written to each memory to cell three times.",
+      "The SSPs are overwritten by 0x00.",
+      "By calling the Plain CSP Initialization service(input the zeroisation code by RMAP Write Commands)."
+     ],
+     [
+      "Reset",
+      "",
+      "",
+      "Electrically reset and overwritten by default value of each register or BRAM in FPGAs.",
+      "Volatile memory used by the module is zeroised when power is removed or reset.",
+      "By performing the device reset by Power OFF/ON, EIA-422, or RMAP access."
+     ]
+    ],
+    "nRows": 4,
+    "nCols": 6
+   },
+   {
+    "page": 18,
+    "index": 17,
+    "rows": [
+     [
+      "Name",
+      "Description",
+      "",
+      "Size -",
+      "",
+      "Type - Category",
+      "Generate d By",
+      "Establishe d By",
+      "Used By"
+     ],
+     [
+      "",
+      "",
+      "",
+      "Strengt",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "h",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "KEK",
+      "Key encryption key",
+      "256 bits - 256 bits",
+      "",
+      "",
+      "Symmetric Key - CSP",
+      "",
+      "KTS- UNWRAP",
+      "KTS- UNWRAP"
+     ],
+     [
+      "AES Key",
+      "AES key used for encryption, decryption,",
+      "256 bits - 256 bits",
+      "",
+      "",
+      "Symmetric Key - CSP",
+      "",
+      "KTS- UNWRAP",
+      "AES-GCM AES-CTR AES-CMAC"
+     ]
+    ],
+    "nRows": 5,
+    "nCols": 9
+   },
+   {
+    "page": 19,
+    "index": 18,
+    "rows": [
+     [
+      "Name",
+      "Description",
+      "",
+      "Size -",
+      "",
+      "Type - Category",
+      "Generate d By",
+      "Establishe d By",
+      "Establishe",
+      "Used By"
+     ],
+     [
+      "",
+      "",
+      "",
+      "Strengt",
+      "",
+      "",
+      "",
+      "",
+      "d By",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "h",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "",
+      "and computing MAC.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Temporar y AES Key",
+      "Temporary AES key used for encryption, decryption, and computing MAC.",
+      "256 bits - 256 bits",
+      "",
+      "",
+      "Symmetric Key - CSP",
+      "",
+      "",
+      "",
+      "AES-GCM AES-CTR AES-ECB AES-CMAC"
+     ],
+     [
+      "Default KEK",
+      "Default KEK used for installation of the operator's KEK and PIN.",
+      "256 bits - 256 bits",
+      "",
+      "",
+      "Symmetric Key - CSP",
+      "",
+      "",
+      "",
+      "KTS- UNWRAP"
+     ],
+     [
+      "PIN",
+      "authentication data for role- based authentication",
+      "128 bits - 128 bits",
+      "",
+      "",
+      "Authenticatio n data - CSP",
+      "",
+      "",
+      "",
+      "Role-based Authenticatio n"
+     ],
+     [
+      "AES GCM IV",
+      "IV((Initializati on vector) used in AES- GCM ENC service",
+      "96 bits - N/A",
+      "",
+      "",
+      "IV - PSP",
+      "",
+      "",
+      "",
+      "AES-GCM"
+     ]
+    ],
+    "nRows": 8,
+    "nCols": 10
+   },
+   {
+    "page": 19,
+    "index": 19,
+    "rows": [
+     [
+      "Name",
+      "",
+      "Input -",
+      "",
+      "Storage",
+      "",
+      "Storage",
+      "",
+      "Zeroization",
+      "Related SSPs"
+     ],
+     [
+      "",
+      "",
+      "Output",
+      "",
+      "",
+      "",
+      "Duration",
+      "",
+      "",
+      ""
+     ],
+     [
+      "KEK",
+      "Key Installation",
+      "",
+      "",
+      "MRAM:Plaintext",
+      "",
+      "",
+      "",
+      "Plain CSP Initialization",
+      "AES Key:Wraps AES Key:Unwraps Default KEK:Wrapped by"
+     ],
+     [
+      "AES Key",
+      "Key Installation",
+      "",
+      "",
+      "MRAM:Encrypted",
+      "",
+      "",
+      "",
+      "N/A",
+      "KEK:Wrapped by"
+     ],
+     [
+      "Temporary AES Key",
+      "Temporary Key Installation",
+      "",
+      "",
+      "Registers or BRAMs in FPGA:Plaintext",
+      "From input to zeroization.",
+      "",
+      "",
+      "Reset",
+      ""
+     ],
+     [
+      "Default KEK",
+      "",
+      "",
+      "",
+      "OTP in FPGA:Plaintext",
+      "",
+      "",
+      "",
+      "N/A",
+      "KEK:Unwraps"
+     ],
+     [
+      "PIN",
+      "Password Installation",
+      "",
+      "",
+      "MRAM:Obfuscated",
+      "",
+      "",
+      "",
+      "Plain CSP Initialization",
+      ""
+     ],
+     [
+      "AES GCM IV",
+      "AES GCM IV output",
+      "",
+      "",
+      "MRAM:Plaintext",
+      "",
+      "",
+      "",
+      "Plain CSP Initialization",
+      ""
+     ]
+    ],
+    "nRows": 8,
+    "nCols": 10
+   },
+   {
+    "page": 20,
+    "index": 20,
+    "rows": [
+     [
+      "",
+      "Algorithm",
+      "",
+      "",
+      "Test",
+      "",
+      "",
+      "Test",
+      "",
+      "",
+      "Test",
+      "",
+      "Indicator",
+      "Details",
+      "Conditions"
+     ],
+     [
+      "",
+      "or Test",
+      "",
+      "",
+      "Properties",
+      "",
+      "",
+      "Method",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "AES-GCM (A7719)- Encrypt",
+      "",
+      "",
+      "AES-GCM Encryption KAT using 256 bits key",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "self test status of RMAP register: 'd2",
+      "AES Encryption",
+      "Performed when the module is powered on"
+     ],
+     [
+      "AES-GCM (A7719)- Decrypt",
+      "",
+      "",
+      "AES-GCM Decryption KAT using 256 bits key",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "self test status of RMAP register: 'd2",
+      "AES Decryption",
+      "Performed when the module is powered on"
+     ],
+     [
+      "AES-GCM (A7720)- Encrypt",
+      "",
+      "",
+      "AES-GCM Encryption KAT using 256 bits key",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "self test status of RMAP register: 'd2",
+      "AES Encryption",
+      "Performed when the module is powered on"
+     ],
+     [
+      "AES-GCM (A7720)- Decrypt",
+      "",
+      "",
+      "AES-GCM Decryption KAT using 256 bits key",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "self test status of RMAP register: 'd2",
+      "AES Encryption",
+      "Performed when the module is powered on"
+     ],
+     [
+      "AES-CMAC (A7719)",
+      "",
+      "",
+      "MAC Generation KAT",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "self test status of RMAP register: 'd2",
+      "MAC Generation",
+      "Performed when the module is powered on"
+     ],
+     [
+      "AES-CMAC (A7720)",
+      "",
+      "",
+      "MAC Generation KAT",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "self test status of RMAP register: 'd2",
+      "MAC Generation",
+      "Performed when the module is powered on"
+     ],
+     [
+      "SHA2-256 (A7719)",
+      "",
+      "",
+      "SHA2-256 Message Digest KAT",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "self test status of RMAP register: 'd2",
+      "Message Digest",
+      "Performed when the module is powered on"
+     ]
+    ],
+    "nRows": 9,
+    "nCols": 15
+   },
+   {
+    "page": 21,
+    "index": 21,
+    "rows": [
+     [
+      "",
+      "Algorithm",
+      "",
+      "",
+      "Test",
+      "",
+      "",
+      "Test",
+      "",
+      "",
+      "Test",
+      "",
+      "Indicator",
+      "Details",
+      "Conditions"
+     ],
+     [
+      "",
+      "or Test",
+      "",
+      "",
+      "Properties",
+      "",
+      "",
+      "Method",
+      "",
+      "",
+      "Type",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "SHA2-256 (A7720)",
+      "",
+      "",
+      "SHA2-256 Message Digest KAT",
+      "",
+      "",
+      "KAT",
+      "",
+      "",
+      "CAST",
+      "",
+      "",
+      "self test status of RMAP register: 'd2",
+      "Message Digest",
+      "Performed when the module is powered on"
+     ]
+    ],
+    "nRows": 3,
+    "nCols": 15
+   },
+   {
+    "page": 21,
+    "index": 22,
+    "rows": [
+     [
+      "",
+      "Algorithm or",
+      "",
+      "Test Method",
+      "Test Type",
+      "Period",
+      "",
+      "Periodic",
+      ""
+     ],
+     [
+      "",
+      "Test",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Method",
+      ""
+     ],
+     [
+      "AES-GCM (A7719)-Encrypt",
+      "",
+      "",
+      "KAT",
+      "CAST",
+      "On demand",
+      "Manually",
+      "",
+      ""
+     ],
+     [
+      "AES-GCM (A7719)-Decrypt",
+      "",
+      "",
+      "KAT",
+      "CAST",
+      "On demand",
+      "Manually",
+      "",
+      ""
+     ],
+     [
+      "AES-GCM (A7720)-Encrypt",
+      "",
+      "",
+      "KAT",
+      "CAST",
+      "On demand",
+      "Manually",
+      "",
+      ""
+     ],
+     [
+      "AES-GCM (A7720)-Decrypt",
+      "",
+      "",
+      "KAT",
+      "CAST",
+      "On demand",
+      "Manually",
+      "",
+      ""
+     ],
+     [
+      "AES-CMAC (A7719)",
+      "",
+      "",
+      "KAT",
+      "CAST",
+      "On demand",
+      "Manually",
+      "",
+      ""
+     ],
+     [
+      "AES-CMAC (A7720)",
+      "",
+      "",
+      "KAT",
+      "CAST",
+      "On demand",
+      "Manually",
+      "",
+      ""
+     ],
+     [
+      "SHA2-256 (A7719)",
+      "",
+      "",
+      "KAT",
+      "CAST",
+      "On demand",
+      "Manually",
+      "",
+      ""
+     ],
+     [
+      "SHA2-256 (A7720)",
+      "",
+      "",
+      "KAT",
+      "CAST",
+      "On demand",
+      "Manually",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 10,
+    "nCols": 9
+   },
+   {
+    "page": 21,
+    "index": 23,
+    "rows": [
+     [
+      "",
+      "Name",
+      "",
+      "",
+      "Description",
+      "",
+      "",
+      "Conditions",
+      "",
+      "",
+      "Recovery Method",
+      "",
+      "",
+      "Indicator",
+      ""
+     ],
+     [
+      "Error State",
+      "",
+      "",
+      "Cannot perform any services except for the status output service and the reset service.",
+      "",
+      "",
+      "Failure of the conditional self- test",
+      "",
+      "",
+      "The only method to clear this error state is to reset the module.",
+      "",
+      "",
+      "current state of RMAP register: 'hFF",
+      "",
+      ""
+     ]
+    ],
+    "nRows": 2,
+    "nCols": 15
+   }
+  ],
+  "services": [],
+  "portsAndInterfaces": [],
+  "approvedAlgorithmsDetailed": [],
+  "sensitiveSecurityParameters": [],
+  "securityLevels": [],
+  "revisionHistory": [],
+  "figures": [],
+  "tableProfiles": [],
+  "pdfTablesSha256": "e57c6ea14ba893cf24ed81dd2df6c8169ba187675c233f0accc1e84f307c34d6"
+ },
+ "extraction": {
+  "level": "metadata+text",
+  "tables": false
+ }
+}
