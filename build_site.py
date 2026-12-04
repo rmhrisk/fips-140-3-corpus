@@ -10,6 +10,8 @@ All pages share one design system and one top navigation. Pure stdlib; reads
 corpus_analysis.json + drift.json, and wraps the already-rendered corpus_report.html.
 """
 import json, html, os, re, base64
+from pathlib import Path
+import validation_charts
 import render_html  # the pipeline's Security-Policy document reconstruction
 
 def esc(s): return html.escape("" if s is None else str(s))
@@ -144,15 +146,16 @@ def foot():
             "<span>Deterministic extraction from public CMVP + NVD</span></div></footer>")
 
 def page(title, base, active, body):
+    css = CSS + validation_charts.CSS if active == "home" else CSS
     return ("<!doctype html><meta charset=utf-8>"
             "<meta name=viewport content='width=device-width,initial-scale=1'>"
-            f"<title>{esc(title)}</title><style>{CSS}</style>"
+            f"<title>{esc(title)}</title><style>{css}</style>"
             f"{nav(base, active)}{body}{foot()}")
 
 def tagp(p): return f"<span class='tag {PRI_CLS.get(p,'t-med')}'>{esc(p)} review</span>"
 
 # ---- landing ---------------------------------------------------------------
-def build_index():
+def build_index(entries):
     lc = S["lifecycle"]; rc = S["recertification"]
     win = lc["exposure_window_months (validation->sunset)"]["median"]
     no_update = N - rc["modules_with_updates"]
@@ -162,11 +165,11 @@ def build_index():
     # not carry parsed version fields), so it is scoped to the full-extraction subset.
     NF = S.get("n_full_extraction", N)
     have_ver = 0
-    for p in sorted(__import__("glob").glob("corpus140_3/records/*.json")):
-        rec = json.load(open(p))
+    for path in sorted(Path("corpus140_3/records").glob("*.json")):
+        rec = json.loads(path.read_text(encoding="utf-8"))
+        c = rec.get("certificate") or {}
         if (rec.get("extraction") or {}).get("level") == "metadata+text":
             continue
-        c = rec.get("certificate") or {}
         if (c.get("softwareVersions") or c.get("firmwareVersions")):
             have_ver += 1
 
@@ -177,11 +180,9 @@ def build_index():
          "A near-census of the FIPS 140-3 modules validated in this certificate-number window, enough to show "
          "how the certified state ages across the population rather than in a small sample."),
         (f"{no_update}", "no recorded update",
-         "Most certified modules show no update after their first validation. Some are superseded by a newer "
-         "certificate rather than abandoned (the report quantifies this), but the rest are effectively frozen."),
+         "If the vendor ships a newer build, look for a successor certificate or ask how the change was handled."),
         (f"{win:.0f} mo", "median active window",
-         "A module is presented as current for about five years, long enough for legacy primitives and "
-         "unpatched components to accumulate well before the certificate lapses."),
+         "Five years is a long time to keep running the same build. Check what the vendor patched and which build the certificate names."),
         (f"{interim}", f"interim validations ({round(100*interim/max(1,N))}%)",
          "Identified authoritatively from the CMVP caveat, a large share came through the backlog-reduction "
          "path, which relies more on the test lab with less CMVP review depth, so two certificates do not "
@@ -198,7 +199,7 @@ def build_index():
     # phases are anchored to KeyPair's 2024 public analysis; everything else is an industry estimate.
     TL = [
         ("Module scoping", "Define the cryptographic boundary, embodiment, operational environment, security level, algorithm set, versioning, and approved-mode model.", "2 to 8 weeks", "estimate"),
-        ("Product remediation", "Fix gaps before formal testing: self-tests, approved vs non-approved behavior, services, key management, build and version alignment.", "1 to 6+ months", "estimate"),
+        ("Product remediation", "Before formal testing, fix gaps in self-tests, approved-mode behavior, services, key management, and build and version alignment.", "1 to 6+ months", "estimate"),
         ("Algorithm &amp; entropy prerequisites", "Complete CAVP algorithm validation, entropy-source evidence, RNG documentation, and dependency mapping.", "1 to 4+ months", "estimate"),
         ("CSTL testing &amp; package prep", "The accredited lab tests the module, prepares evidence, reviews the Security Policy, and assembles the submission.", "3 to 9 months", "estimate"),
         ("Fees &amp; intake", "The CMVP cost-recovery fee is paid, the submission is received, and early package defects are resolved before it reaches the review queue.", "weeks to a few months", "estimate"),
@@ -249,20 +250,17 @@ def build_index():
         "<main>"
         "<div class='eyebrow'>CMVP · Cryptographic Module Validation Program</div>"
         "<h1>What is FIPS 140-3 validation?</h1>"
-        "<p class='dek'>FIPS 140-3 is the US and Canadian government standard for validating that a cryptographic "
-        "module correctly implements approved algorithms and meets a defined security bar. It exists to give buyers, "
-        "originally federal agencies, assurance before they procure. It is widely referenced, expensive and slow to "
-        "obtain, and frequently misunderstood. This site reads the public validation record for a near-census of "
-        "modules to make what a certificate does and does not cover concrete.</p>"
+        "<p class='dek'>If you’re buying an HSM or picking a crypto library, the FIPS logo on "
+        "the product page gets you only so far. Pull the certificate. Which version did they test? "
+        "What can it do in approved mode? Is that the version you can actually buy or deploy? "
+        "The public record can get you surprisingly far if you know where to look.</p>"
 
+        f"{validation_charts.render(RECS, entries)}"
         "<h2>What FIPS 140-3 validates</h2>"
-        "<p>The standard (aligned with <a href='https://www.iso.org/standard/52906.html' target='_blank' "
-        "rel='noopener'>ISO/IEC 19790</a>) is run by the <b>CMVP</b>, jointly operated by NIST in the US and "
-        "the CCCS in Canada. A validation covers a defined <b>cryptographic module</b>: a specific boundary of "
-        "hardware, software, or firmware, at one of four <b>security levels</b>. Within that boundary it confirms the "
-        "module implements NIST-approved algorithms correctly (through the separate CAVP program), enforces an "
-        "<b>approved mode</b> of operation, protects its keys, and runs its self-tests. Every validation names a "
-        "specific module <b>version</b>, configuration, and operational environment.</p>"
+        "<p>CMVP validates a specific module, at a specific version and in a defined configuration. "
+        "NIST and the Canadian Centre for Cyber Security run the program together. The evaluation covers how the module "
+        "enters its approved mode, handles keys and runs its self-tests. The diagram shows where that "
+        "boundary sits inside the thing you actually deploy.</p>"
         "<div class='panel' style='padding:18px 20px'>" + boundary_svg +
         "<p class='muted' style='font-size:12.5px;margin-top:2px'>The <span style='color:var(--accent-2);font-weight:600'>"
         "teal dashed</span> product functions, networking, updates, OS and runtime, admin, are the trusted-computing-base "
@@ -278,16 +276,16 @@ def build_index():
         "might seed a key from a non-approved source, such as the C library's <code>rand()</code>, which is fast but "
         "predictable and nothing like the validated DRBG and entropy path. The certificate says nothing about that "
         "mode.</p></div>"
-        "<p class='muted'>Two things temper this. The boundary is <b>the vendor's to draw</b>: they decide what sits "
+        "<p class='muted'>The vendor draws the boundary. They decide what sits "
         "inside it, and can draw it wider to bring more of the product under validation, at the cost of a larger and "
         "more expensive evaluation. And what is examined inside the boundary is <b>more than the algorithms</b>. The "
         "validation grades the module across roughly a dozen requirement areas, and as the security level rises the "
         "scope expands outward from the mathematics into physical protection, tamper detection and response, and the "
         "controls around the keys, the areas the levels below describe.</p>"
         "<p class='muted'>The four security levels roughly escalate from “the cryptography is implemented correctly” to "
-        "increasingly strong physical protection:</p>"
+        "increasingly strong physical protection.</p>"
         "<div class='tw'><table><thead><tr><th>level</th><th>roughly</th><th>what it adds</th></tr></thead><tbody>"
-        "<tr><td><b>Level 1</b></td><td>Implementation correct</td><td>Approved algorithms, correctly implemented; no "
+        "<tr><td><b>Level 1</b></td><td>Implementation correct</td><td>Approved algorithms, correctly implemented. No "
         "physical security required. Software modules live here.</td></tr>"
         "<tr><td><b>Level 2</b></td><td>Tamper-evident</td><td>Tamper-evidence (you can tell if the module was opened) "
         "and role-based authentication.</td></tr>"
@@ -297,14 +295,14 @@ def build_index():
         "detects and responds to environmental attacks.</td></tr>"
         "</tbody></table></div>"
 
-        "<h2>Who it was built for</h2>"
+        "<h2>Why buyers ask for it</h2>"
         "<p>FIPS validation is a <b>procurement</b> instrument. US federal agencies are required to use validated "
         "cryptography, so a certificate is largely the gate for selling cryptographic products into government, and "
         "into the regulated industries that inherit the requirement. It was designed as a purchasing bar and a "
         "point-in-time assurance record, not as a vulnerability-hunting tool. That origin explains much of its shape, "
         "and much of what people get wrong about it.</p>"
 
-        "<h2>What it is commonly misunderstood to mean</h2>"
+        "<h2>Where people misread the certificate</h2>"
         "<div class='cols3'>"
         "<div class='panel'><h3>“FIPS certified” means the module, not the product</h3><p>A product can embed a validated "
         "module and still run cryptography <b>outside</b> the validated boundary or outside approved mode. Both "
@@ -313,108 +311,99 @@ def build_index():
         "document this explicitly.</p></div>"
         "<div class='panel'><h3>Validation strength varies widely</h3><p>Level, embodiment, and assurance type differ "
         "materially, and the <b>overall level is the lowest of the per-area levels</b>, so one part of a module can be "
-        "Level 4 while another is Level 1. Even two modules at the same overall level are not equivalent: the level is "
-        "a category and a floor, not a measure of real-world security. An interim validation relies more on the "
+        "Level 4 while another is Level 1. Two modules can share an overall level and still offer different protections. The level is "
+        "the minimum each module met in its evaluation. An interim validation relies more on the "
         "test lab with less CMVP review depth than a full one.</p></div>"
         "<div class='panel'><h3>A certificate is a snapshot</h3><p>It attests a version, configuration, and approved "
         "mode at one moment. It does not, by itself, establish that a product shipping today still runs that same "
         "validated state, which is where the public record starts to leave questions.</p></div>"
         "</div>"
-        "<p class='muted'>Further reading on how these labels get conflated: "
+        "<p class='muted'>I’ve written more about this in "
         "<a href='https://unmitigatedrisk.com/?p=991' target='_blank' rel='noopener'>TPMs, TEEs, and Everything In "
-        "Between</a>; and on what an HSM actually protects: <a href='https://unmitigatedrisk.com/?p=877' "
+        "Between</a> and <a href='https://unmitigatedrisk.com/?p=877' "
         "target='_blank' rel='noopener'>HSMs Largely Protect Keys from Theft Rather Than Abuse</a>.</p>"
 
         "<h2>What it costs</h2>"
         "<p>Validation is a multi-year, multi-party process, and much of the elapsed time is spent <b>before</b> a "
         "package reaches the review queue and <b>after</b> CMVP returns comments, not only in the government queue. "
-        "The one relatively clean public benchmark is post-submission: "
+        "There’s a useful public benchmark for what happens after submission. "
         "<a href='https://keypair.us/2024/02/fips-140-3-validation-times/' target='_blank' rel='noopener'>KeyPair's "
         "2024 analysis</a> found an average of <b>579 days</b> from CMVP receipt of the validation report to "
         "certificate issuance, roughly 366 days of review plus 213 of coordination. The phases below are best read as "
-        "<b>estimated elapsed time</b>; only the post-submission rows are anchored to that benchmark.</p>"
+        "<b>estimated elapsed time</b>. The post-submission rows use that benchmark.</p>"
         "<div class='tw'><table><thead><tr><th>phase</th><th>what happens</th><th>estimated elapsed</th>"
         f"<th>basis</th></tr></thead><tbody>{trows}</tbody></table></div>"
         "<p class='muted'>The controllable areas are pre-submission readiness, documentation quality, evidence "
-        "traceability, and comment-response speed; the least controllable is the CMVP pending-review queue itself. "
+        "traceability, and how quickly you answer comments. You have less control over how long the package sits in the CMVP queue. "
         "NIST's <a href='https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process' "
         "target='_blank' rel='noopener'>Modules in Process</a> status definitions describe the same states, where the "
-        "current action may sit with NIST, the lab, or the vendor. Money tracks time: accredited-lab fees plus the "
-        "internal engineering to scope, remediate, and evidence a module make validation a substantial investment "
-        "well before the certificate is posted.</p>"
+        "current action may sit with NIST, the lab, or the vendor. Costs start well before the certificate is posted. Add accredited-lab fees to the "
+        "engineering time to scope the module, fix gaps and document the work."
+        "</p>"
         "<p>This lag is now a live constraint on the post-quantum transition. Google has said it wants to be "
         "post-quantum ready by 2029, and a recent White House executive order set a 2030 federal target, five years "
         "earlier than the prior goal. Module validations for post-quantum signing are already appearing. "
-        "Six Level 3 HSM certificates in the December 2026 corpus list ML-DSA signature generation: "
+        "In the December 2026 corpus, I found ML-DSA signature generation on six Level 3 HSM certificates. They cover "
         "<a href='modules/5282.html'>Kryptus ASI-HSM (#5282)</a>, <a href='modules/5450.html'>Thales Luna T7 (#5450)</a>, "
         "<a href='modules/5497.html'>Crypto4A QASM (#5497)</a>, <a href='modules/5503.html'>Sansec HSM (#5503)</a>, "
         "<a href='modules/5567.html'>TASS Crypto Engine (#5567)</a>, and <a href='modules/5588.html'>Marvell LS2 (#5588)</a>.</p>"
 
         "<h2>Certified once, attacked continuously</h2>"
-        "<p>Validation is slow and static; the threat landscape is neither. For decades Patch Tuesday has delivered a "
+        "<p>The certificate can stay the same for years while the software around it changes. For decades Patch Tuesday has delivered a "
         "steady stream of fixes, and the pace only accelerates as automated and AI-assisted discovery lowers the cost "
         "of finding bugs. The number of vulnerabilities disclosed each year keeps "
         "<a href='https://www.cve.org/about/Metrics' target='_blank' rel='noopener'>climbing</a>, and attackers do not "
-        "care whether a module holds a FIPS certificate; they care whether the deployed system can be broken into. A "
+        "care whether a module holds a FIPS certificate. They care whether they can get into the system you deployed. A "
         "certificate frozen at a 2024 version says nothing about the patches that shipped after it.</p>"
         "<p>The public CVE count also understates the churn. A single CVE can cover many distinct issues, and many "
         "issues are fixed quietly, in a release or a firmware update, with no CVE ever assigned. So “no CVEs against "
         "the certified version” is not the same as “nothing changed that a reviewer should reconcile.”</p>"
         "<p>The code under that pressure is rarely memory-safe. These modules, including the parts that parse messages "
         "from the outside world, are typically written in C, so a single mistake in handling a malformed input can put "
-        "an attacker inside the security perimeter. Parsers are a classic way in; so are "
+        "an attacker inside the security perimeter. Parsers are a classic way in. So are "
         "<a href='https://blog.randomoracle.io/2015/08/13/safenet-hsm-key-extraction-vulnerability-part-i/' "
         "target='_blank' rel='noopener'>forgotten capabilities left enabled and never tightened down</a>. The larger "
         "and more complicated the module's inner workings, the more surface there is for one of these to hide in.</p>"
         "<p>The modules where this matters most are often the hardest to inspect. Much of the assurance around HSMs "
-        "rests on obscurity rather than transparency: firmware is obfuscated, binaries and documentation sit behind "
+        "is hard to check independently. Firmware is obfuscated, binaries and documentation sit behind "
         "paywalls and support licenses, and access to the devices is gated by cost. Independent review is difficult, "
         "which is part of why the public CMVP record, what this corpus reads, is often all an outsider has to work "
         "with.</p>"
-        "<p>And under the hood many of these devices are modest: a Linux server with a PCI-e cryptographic card, where "
+        "<p>Under the hood, many of these devices are Linux servers with PCIe cryptographic cards. In that setup, "
         "only a small surface of that card sits inside the validated envelope. The certificate covers that envelope. "
         "The operating system, the drivers, the management plane, and everything else around it are not what was "
         "validated, which is exactly the boundary shown above.</p>"
 
-        "<h2>What is actually being protected</h2>"
-        "<p>The cryptography is rarely what breaks. What gets attacked is how the keys are held and how they can be "
-        "used, and physical theft of a rack-mounted HSM is rarely the real vector. The datacenter around it, with its "
-        "own access, personnel, and monitoring controls, is usually the true physical protection. Physical theft "
-        "matters far more for the small devices you can pocket, such as smart cards and cryptocurrency wallets.</p>"
-        "<p>The objective security an HSM buys is getting the key material out of the application's process and into a "
-        "separate protection domain, so compromising the application does not directly hand over the key. Just as often, "
-        "the reason to introduce one is the <b>administrative boundary</b> it creates. The device runs its own identity "
-        "and authentication subsystem, frequently built on smart cards, with its own operators and roles, so using or "
-        "managing the keys means crossing into a separate domain of control. That is as much a defense against insider "
-        "misuse, and a way to enforce separation of duties, as it is a barrier to an outside attacker. But that only "
-        "helps if the device is not simply a signing oracle. If an attacker who reaches the application can ask the HSM "
-        "to sign arbitrary data, the key never has to leave. In the "
+        "<h2>What an HSM buys you</h2>"
+        "<p>When I’m looking at an HSM, I want to know who can get it to use a key and what they can ask it to do. "
+        "I’m usually more worried about a compromised caller than someone walking out of a datacenter with the HSM. "
+        "The datacenter’s access controls and monitoring matter. With a smart card or a hardware wallet, "
+        "someone can just put it in their pocket.</p>"
+        "<p>An HSM keeps the key out of the application’s process. It can also put a different set of operators in "
+        "charge of the keys, with their own roles and authentication. That buys you separation of duties. It still "
+        "leaves a practical question. Can a compromised application send the HSM anything it wants signed? If so, "
+        "an attacker can get what they came for while the key stays in the box. In the "
         "<a href='https://www.enisa.europa.eu/sites/default/files/all_files/Operation_Black_Tulip_v2.pdf' "
         "target='_blank' rel='noopener'>DigiNotar</a> compromise, reportedly the work of Iran-affiliated attackers "
         "targeting dissidents, the intruder used a certificate authority's signing capability to mint hundreds of "
         "fraudulent, publicly trusted certificates and, according to Fox-IT's investigation, intercept the encrypted "
         "traffic of Iranian internet users, simply by asking the device to sign.</p>"
-        "<p>Stronger designs move production of the signed object inside the device and constrain what it will do: a "
+        "<p>Stronger designs move production of the signed object inside the device and constrain what it will do. That gives you a "
         "single-purpose transaction model rather than a general oracle. Cryptocurrency hardware wallets are the "
         "clearest example. A sign-transaction API where the device enforces the amount, the destination address, and "
         "other parameters means an online attacker cannot pull out arbitrary signatures, which the oracle model cannot "
         "prevent. A FIPS certificate speaks to the module's cryptography and physical protection, not to which of these "
         "usage models it implements, and that choice is often where the real security lives.</p>"
 
-        "<h2>Where this corpus fits</h2>"
-        "<blockquote class='pull'><p>A FIPS certificate is an unexpectedly rich source of architectural intelligence.</p>"
-        "<p>If you read enough Security Policies, you can start to understand how the industry actually builds "
-        "cryptographic systems.</p></blockquote>"
-        "<p>This static site reads the public CMVP certificates and Security Policies for the FIPS 140-3 modules validated in a certificate-number "
-        "sweep of FIPS 140-3 modules. It turns the abstractions above into something you can inspect: what a given "
-        "module actually had validated, how long its certified state has stood, and where the public record stops and "
-        "vendor or deployment evidence would have to take over.</p>"
+        "<h2>Read the certificate before you buy</h2>"
+        "<p>Read enough Security Policies and you start to see where vendors put the boundary, "
+        "what they keep inside it, and what they leave to the customer. Start with an algorithm or a module "
+        "type, then open the policies for the certificates you’d actually consider.</p>"
         "<div class='cards'>"
-        "<a class='card' href='modules/index.html'><h3>Inspect</h3><div class='big'>Browse the "
-        f"{N} modules</div><p>Open any module to see its full Security Policy and the questions the public record "
-        "cannot resolve.</p></a>"
-        "<a class='card' href='report.html'><h3>Understand</h3><div class='big'>Read the corpus findings</div>"
-        "<p>How the certified state ages across the corpus, and the method behind it.</p></a>"
+        f"<a class='card' href='modules/index.html'><h3>Browse all {N} modules</h3>"
+        "<p>Find a certificate by module type, algorithm, or validation status.</p></a>"
+        "<a class='card' href='report.html'><h3>Read the corpus findings</h3>"
+        "<p>See how often certificates are updated and what the public record can tell you about the build.</p></a>"
         "</div>"
 
         "<div class='panel' style='padding:18px 22px'>"
@@ -427,7 +416,7 @@ def build_index():
         "jurisdiction and how long the data needs protection. Goodkey’s "
         "<a href='https://keylength.goodkey.co/'>Key Length and PQC Transition</a> guide links each "
         "recommendation to its source and covers cryptoperiods and migration deadlines.</li>"
-        "<li>Check how the vendor <b>maintains</b> the certificate: the patch cadence, and whether fixes ship as "
+        "<li>Ask how often the vendor ships patches and whether those fixes show up as "
         "revalidations or quietly outside the boundary. Absence of a listed successor does not prove the module is "
         "unmaintained, only that the public record is silent.</li>"
         "<li>For high-assurance use such as CAs and key management, prefer <b>Level 3 or above</b> hardware, "
@@ -436,7 +425,7 @@ def build_index():
         "<li>Treat <b>no known CVEs</b> against the certified version as necessary, not sufficient, and reconcile it "
         "against the vendor's full change and disclosure history.</li>"
         "</ul>"
-        "<p class='muted' style='font-size:13px;margin-top:6px'>Authoritative starting points: NIST's "
+        "<p class='muted' style='font-size:13px;margin-top:6px'>You can look up the public record through NIST’s "
         "<a href='https://csrc.nist.gov/projects/cryptographic-module-validation-program/validated-modules/search' "
         "target='_blank' rel='noopener'>Validated Modules</a> search, "
         "<a href='https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process' "
@@ -447,8 +436,8 @@ def build_index():
         "</div>"
 
         "<h2>What we observed across the corpus</h2>"
-        f"<p class='muted'>Findings across the FIPS 140-3 modules in certificate range {esc(S['coverage']['cert_number_span'])}, a near-census rather than the complete "
-        "FIPS 140-3 population. Absence of a successor or update entry does not prove none exists.</p>"
+        f"<p class='muted'>We looked at the public FIPS 140-3 records in certificate range {esc(S['coverage']['cert_number_span'])}. "
+        "That covers most of the corpus. If you don’t see an update or a successor, check with the vendor.</p>"
         f"<div class='obs'>{th}</div>"
         "<p class='muted' style='font-size:13px;margin-top:18px'>The timeline is estimated elapsed time, strongest for "
         "the post-submission phases and industry-estimate elsewhere. Corpus figures are deterministic extractions from "
@@ -463,23 +452,46 @@ MODULES_JS = """<script>
  var q=document.getElementById('q'),fa=document.getElementById('fa'),fl=document.getElementById('fl'),fe=document.getElementById('fe');
  var clr=document.getElementById('clearf');
  var shown=document.getElementById('shown'),none=document.getElementById('noresult'),N=rows.length,dir={};
+ var selects=['kind','status','algo','year'].map(function(key){return document.getElementById(key);});
+ var params=new URLSearchParams(location.hash.slice(1)||location.search);
+ selects.forEach(function(select){
+  var value=params.get(select.id);
+  if(Array.from(select.options).some(function(option){return option.value===value;}))select.value=value;
+  select.addEventListener('change',apply);
+ });
  function chosen(bar,attr){var s=new Set();bar.querySelectorAll('.chipf.on').forEach(function(c){s.add(c.dataset[attr]);});return s;}
  function apply(){
   var s=q.value.trim().toLowerCase(),aA=chosen(fa,'arch'),aL=chosen(fl,'level'),e=fe.value,n=0;
   rows.forEach(function(r){
-   var d=r.dataset, ok=(!s||d.search.indexOf(s)>=0)&&(aA.size===0||aA.has(d.arch))&&(aL.size===0||aL.has(d.level))&&(!e||d.full===e);
+   var d=r.dataset, ok=(!s||d.search.indexOf(s)>=0)&&(aA.size===0||aA.has(d.arch))&&(aL.size===0||aL.has(d.level))&&(!e||d.full===e)&&selects.every(function(select){
+    return !select.value||(select.id==='algo'
+      ?d.algo.split(' ').includes(select.value):d[select.id]===select.value);
+   });
    r.style.display=ok?'':'none'; if(ok)n++;
   });
   shown.textContent=(n===N?'All '+N:n+' of '+N);
   none.style.display=n?'none':'';
-  if(clr) clr.hidden=!(s||aA.size||aL.size||e);
+  if(clr) clr.hidden=!(s||aA.size||aL.size||e||selects.some(function(select){return select.value;}));
+  var filters=new URLSearchParams();
+  selects.forEach(function(select){if(select.value)filters.set(select.id,select.value);});
+  var url=new URL(location.href);
+  if(selects.some(function(select){return select.value;})) {
+   if(url.protocol==='file:')url.hash=filters.toString();
+   else url.search=filters.toString();
+  } else if(url.protocol==='file:') {
+   // A fragment can override query defaults without navigating away from a local preview.
+   url.hash='all';
+  } else {
+   url.search='';
+  }
+  if(url.href!==location.href)history.replaceState(null,'',url.href);
  }
  q.addEventListener('input',apply); fe.addEventListener('change',apply);
  [fa,fl].forEach(function(bar){bar.querySelectorAll('.chipf').forEach(function(c){
   c.addEventListener('click',function(){var on=c.classList.toggle('on');c.setAttribute('aria-pressed',on?'true':'false');apply();});
  });});
  if(clr) clr.addEventListener('click',function(){
-  q.value='';fe.value='';
+  q.value='';fe.value='';selects.forEach(function(select){select.value='';});
   document.querySelectorAll('.chipf.on').forEach(function(c){c.classList.remove('on');c.setAttribute('aria-pressed','false');});
   apply();
  });
@@ -497,15 +509,33 @@ MODULES_JS = """<script>
   th.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();sortBy(th);}});
  });
  rows.forEach(function(r){r.addEventListener('click',function(e){if(e.target.closest('a'))return;location.href=r.dataset.href;});});
+ apply();
 })();
 </script>"""
 
-def build_modules_index():
+def module_select(key, label, options):
+    choices = "".join(f"<option value='{esc(value)}'>{esc(title)}</option>"
+                      for value, title in options)
+    return (f"<select id='{key}' aria-label='{label}'>"
+            f"<option value=''>All {label.lower()}</option>{choices}</select>")
+
+
+def build_modules_index(entries):
     rows = sorted(RECS, key=lambda r: -(r.get("months_since_last_validation") or 0))
     archs = sorted({r.get("archetype") for r in RECS if r.get("archetype")})
     levels = sorted({str(r.get("level")) for r in RECS if r.get("level") not in (None, "")})
     tr = ""
     for r in rows:
+        entry = entries[r["cert"]]
+        year = r["last_validation"][0] if r["last_validation"] else ""
+        details = []
+        for key, family in (("mlkem", "ML-KEM"), ("mldsa", "ML-DSA")):
+            if key in entry["flags"]:
+                parameters = ", ".join(p for p in entry["params"] if p.startswith(family))
+                details.append(parameters or f"{family} · parameters not captured")
+        parameter_cell = "<br>".join(esc(detail) for detail in details) or ""
+        expires = entry["expiration"]
+        status = validation_charts.STATUS[entry["status"]]
         surfaces = len(r.get("motifs") or [])
         stale = r.get("months_since_last_validation")
         full = bool(r.get("full_extraction"))
@@ -516,16 +546,23 @@ def build_modules_index():
                f"data-module=\"{esc((r.get('module') or '').lower())}\" data-vendor=\"{esc((r.get('vendor') or '').lower())}\" "
                f"data-arch=\"{esc(r.get('archetype') or '')}\" data-level=\"{esc(str(r.get('level') or ''))}\" "
                f"data-surfaces='{surfaces}' data-stale='{stale if stale is not None else -1}' "
+               f"data-kind='{esc(entry['type'])}' data-status='{entry['status']}' data-year='{year}' "
+               f"data-algo='{' '.join(sorted(entry['flags']))}' "
                f"data-full='{'1' if full else '0'}' data-search=\"{esc(srch)}\">"
                f"<td><span class='cn'><a href='{r['cert']}.html'>#{r['cert']}</a></span></td>"
                f"<td>{esc(r['module'])}</td><td class='muted'>{esc(r['vendor'])}</td>"
-               f"<td>{esc(r['archetype'])}</td>"
+               f"<td>{esc(entry['type'])}</td><td>{esc(r['archetype'])}</td>"
+               f"<td title='{esc(status)}'>{esc(entry['cmvp'])}"
+               f"{'<br><small>Expired in snapshot</small>' if entry['status'] == 'past' else ''}"
+               f"{'<br><small>Ends ' + esc(expires) + '</small>' if expires else ''}</td>"
+               f"<td>{parameter_cell}</td>"
                f"<td>{surf_cell}</td>"
                f"<td>{esc(stale)}{' mo' if stale is not None else ''}</td></tr>")
     # Multi-select toggle chips: click several archetypes / levels to combine them
     # (empty = all). The extraction tier stays a simple two-way dropdown.
     arch_chips = "".join(f"<button type='button' class='chipf' data-arch=\"{esc(a)}\" aria-pressed='false'>{esc(a)}</button>" for a in archs)
     lvl_chips = "".join(f"<button type='button' class='chipf' data-level='{esc(l)}' aria-pressed='false'>Level {esc(l)}</button>" for l in levels)
+    years = sorted({str(r["last_validation"][0]) for r in RECS if r["last_validation"]}, reverse=True)
     controls = (
         "<div class='mbar'>"
         "<input id='q' type='search' placeholder='Search module, vendor, or cert #…' aria-label='Search modules'>"
@@ -533,17 +570,24 @@ def build_modules_index():
         "<option value='1'>Full SP extraction</option><option value='0'>Metadata + text</option></select>"
         "<button type='button' id='clearf' class='chipf clear' hidden>Clear filters</button>"
         "</div>"
+        "<div class='mbar'>"
+        + module_select("kind", "Module types", ((typ, typ) for typ in validation_charts.TYPES))
+        + module_select("status", "Certificate statuses", validation_charts.STATUS.items())
+        + module_select("algo", "Algorithms", validation_charts.ALGORITHMS.items())
+        + module_select("year", "Validation years", ((year, year) for year in years))
+        + "</div>"
         f"<div class='chipbar' id='fa'><span class='chip-lbl'>Archetype</span>{arch_chips}</div>"
         f"<div class='chipbar' id='fl'><span class='chip-lbl'>Level</span>{lvl_chips}</div>")
     body = ("<main>"
             "<p class='crumb'><a href='../index.html'>Overview</a> &nbsp;/&nbsp; Modules</p>"
             f"<h1><span id='shown'>All {N}</span> modules</h1>"
-            "<p class='dek'>Search, sort, and filter the corpus. Each row opens the module's full Security Policy, "
-            "with the analysis signals folded into the top.</p>"
+            "<p class='dek'>Looking for a software implementation of ML-DSA? Choose Software, ML-DSA, "
+            "and Active, with time left. Open a certificate to check the approved operations and versions.</p>"
             + controls +
             "<div class='tw'><table><thead><tr>"
             "<th data-k='cert'>cert</th><th data-k='module'>module</th><th data-k='vendor'>vendor</th>"
-            "<th data-k='arch'>archetype</th><th data-k='surfaces'>TCB surfaces</th>"
+            "<th data-k='kind'>module type</th><th data-k='arch'>archetype</th>"
+            "<th data-k='status'>CMVP status</th><th>PQ parameters</th><th data-k='surfaces'>TCB surfaces</th>"
             "<th data-k='stale'>since last val.</th></tr></thead>"
             f"<tbody>{tr}</tbody></table></div>"
             "<p class='muted' id='noresult' style='display:none;padding:16px 2px'>No modules match those filters.</p>"
@@ -649,9 +693,13 @@ def build_report():
 
 # ---- emit ------------------------------------------------------------------
 os.makedirs("docs/modules", exist_ok=True)
-open("docs/index.html", "w").write(build_index())
+entries = {}
+for record in RECS:
+    path = Path("corpus140_3/records") / f"{record['cert']}.json"
+    entries[record["cert"]] = validation_charts.evidence(json.loads(path.read_text(encoding="utf-8")))
+open("docs/index.html", "w").write(build_index(entries))
 open("docs/report.html", "w").write(build_report())
-open("docs/modules/index.html", "w").write(build_modules_index())
+open("docs/modules/index.html", "w").write(build_modules_index(entries))
 for r in RECS:
     open(f"docs/modules/{r['cert']}.html", "w").write(build_module(r))
 open("docs/.nojekyll", "w").write("")
