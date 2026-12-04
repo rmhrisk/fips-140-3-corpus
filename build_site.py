@@ -125,6 +125,28 @@ th[data-k]{cursor:pointer;user-select:none;white-space:nowrap} th[data-k]:hover{
 th[data-k]:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
 th[aria-sort=ascending]::after{content:' ▲';font-size:9px} th[aria-sort=descending]::after{content:' ▼';font-size:9px}
 
+/* Keep long product names and the last columns readable in a narrow preview. */
+.module-list table{table-layout:fixed}
+.module-list td,.module-list th{white-space:normal;overflow-wrap:anywhere}
+.module-list th:nth-child(1){width:7%}
+.module-list th:nth-child(2){width:17%}
+.module-list th:nth-child(7){width:15%}
+.module-list th:nth-child(8),.module-list th:nth-child(9){width:8%}
+.mbar select{max-width:100%}
+@media(max-width:860px){
+  .module-list table,.module-list thead,.module-list tbody{display:block}
+  .module-list thead tr{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:10px}
+  .module-list thead th[data-k]{width:auto;padding:6px 8px;border:1px solid var(--line);border-radius:5px}
+  .module-list thead th:not([data-k]){display:none}
+  .module-list tbody tr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 14px;
+    padding:12px;margin:0 0 8px;border:1px solid var(--line);border-radius:8px}
+  .module-list td{display:block;padding:0;border:0;min-width:0}
+  .module-list td:empty{display:none}
+  .module-list td[data-label]::before{content:attr(data-label);display:block;color:var(--ink-2);font-size:11px}
+  .module-list td:nth-child(1),.module-list td:nth-child(2){grid-column:1/-1}
+  .module-list td:nth-child(2){font-weight:600}
+}
+
 .crumb{font-size:13px;color:var(--ink-3);margin:0 0 6px} .crumb a{color:var(--ink-2)}
 .foot{border-top:1px solid var(--line);background:var(--surface);margin-top:44px}
 .foot-in{max-width:1120px;margin:0 auto;padding:22px 32px 40px;font-size:12.5px;color:var(--ink-3);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
@@ -550,14 +572,14 @@ def build_modules_index(entries):
                f"data-algo='{' '.join(sorted(entry['flags']))}' "
                f"data-full='{'1' if full else '0'}' data-search=\"{esc(srch)}\">"
                f"<td><span class='cn'><a href='{r['cert']}.html'>#{r['cert']}</a></span></td>"
-               f"<td>{esc(r['module'])}</td><td class='muted'>{esc(r['vendor'])}</td>"
-               f"<td>{esc(entry['type'])}</td><td>{esc(r['archetype'])}</td>"
-               f"<td title='{esc(status)}'>{esc(entry['cmvp'])}"
+               f"<td>{esc(r['module'])}</td><td class='muted' data-label='Vendor'>{esc(r['vendor'])}</td>"
+               f"<td data-label='Module type'>{esc(entry['type'])}</td><td data-label='Archetype'>{esc(r['archetype'])}</td>"
+               f"<td data-label='CMVP status' title='{esc(status)}'>{esc(entry['cmvp'])}"
                f"{'<br><small>Expired in snapshot</small>' if entry['status'] == 'past' else ''}"
                f"{'<br><small>Ends ' + esc(expires) + '</small>' if expires else ''}</td>"
-               f"<td>{parameter_cell}</td>"
-               f"<td>{surf_cell}</td>"
-               f"<td>{esc(stale)}{' mo' if stale is not None else ''}</td></tr>")
+               f"<td data-label='PQ parameters'>{parameter_cell}</td>"
+               f"<td data-label='TCB surfaces'>{surf_cell}</td>"
+               f"<td data-label='Since last validation'>{esc(stale)}{' mo' if stale is not None else ''}</td></tr>")
     # Multi-select toggle chips: click several archetypes / levels to combine them
     # (empty = all). The extraction tier stays a simple two-way dropdown.
     arch_chips = "".join(f"<button type='button' class='chipf' data-arch=\"{esc(a)}\" aria-pressed='false'>{esc(a)}</button>" for a in archs)
@@ -582,9 +604,9 @@ def build_modules_index(entries):
             "<p class='crumb'><a href='../index.html'>Overview</a> &nbsp;/&nbsp; Modules</p>"
             f"<h1><span id='shown'>All {N}</span> modules</h1>"
             "<p class='dek'>Looking for a software implementation of ML-DSA? Choose Software, ML-DSA, "
-            "and Active, with time left. Open a certificate to check the approved operations and versions.</p>"
+            "and Active and unexpired. Open a certificate to check the approved operations and versions.</p>"
             + controls +
-            "<div class='tw'><table><thead><tr>"
+            "<div class='tw module-list'><table><thead><tr>"
             "<th data-k='cert'>cert</th><th data-k='module'>module</th><th data-k='vendor'>vendor</th>"
             "<th data-k='kind'>module type</th><th data-k='arch'>archetype</th>"
             "<th data-k='status'>CMVP status</th><th>PQ parameters</th><th data-k='surfaces'>TCB surfaces</th>"
