@@ -161,27 +161,31 @@ def main():
         frows = "".join(f"<tr><td>{esc(x['family'])}</td>"
                         f"<td class='muted'>{', '.join('#'+str(c) for c in x['certs'])}</td></tr>"
                         for x in fam.get("largest", [])[:6])
-        P.append("<div class='card'><h3>Certificate families and successors <span class='muted'>(the “never updated” caveat)</span></h3>"
-                 "<p class='muted'>A per-certificate “never updated” can understate maintenance: a vendor often validates a "
-                 "<b>successor under a new certificate number</b> instead of updating the old one. Clustering the "
-                 f"{s['n']} certificates into <b>{fam['n_families']} product families</b> (normalized vendor + de-noised module "
-                 f"name; {fam['n_multi_cert_families']} span more than one certificate) shows "
+        P.append("<div class='card'><h3>New certificates for the same product family</h3>"
+                 "<p class='muted'>A vendor can validate a newer version under a new certificate number. "
+                 f"We grouped the {s['n']} certificates by vendor and module name into "
+                 f"<b>{fam['n_families']} product families</b>. "
+                 f"Of those, {fam['n_multi_cert_families']} have more than one certificate. "
+                 "Looking only at certificates with no recorded updates, "
                  f"<b>{fam['never_updated_with_successor']} of the {fam['never_updated']} never-updated modules "
-                 f"({fam['never_updated_with_successor_pct']:.0f}%)</b> have a later-validated family-mate — a likely successor "
-                 "rather than an abandoned certificate. It is a conservative, deterministic lower bound (no NIST “replaced-by” "
-                 "data), so the true successor share is at least this; the rest is the genuinely-frozen population.</p>"
+                 f"({fam['never_updated_with_successor_pct']:.0f}%)</b> have a newer certificate in the same product family. "
+                 "Those are possible successors. The public records do not say which products they replace or "
+                 "whether a vendor kept shipping fixes.</p>"
                  f"<table><thead><tr><th>largest product families</th><th>certificates</th></tr></thead><tbody>{frows}</tbody></table></div>")
 
     P.append("<div class='part'><div class='pk'>Part III</div><div class='pt'>Inside the validated boundary</div><div class='pd'>What cryptography the certificate actually covers, from the algorithms in use to the legacy still present to post-quantum readiness.</div></div>")
-    P.append("<h2>3 · Cryptographic posture — specific algorithms</h2>")
-    P.append(f"<p class='muted'>{al['distinct_algorithms_in_corpus']} distinct normalized approved-algorithm labels (operation-level, e.g. “RSA SigVer”, “ECDSA KeyGen”, not distinct primitives); median "
-             f"{al['median_distinct_per_module']:.0f} per module. <b>Presence ≠ insecure use</b> — legacy primitives are often retained "
-             f"for verify-only/legacy paths, and AES-ECB is a building block; the signal is breadth of the approved surface.</p>")
+    P.append("<h2>3 · Which algorithms do the certificates list?</h2>")
+    P.append(f"<p class='muted'>The corpus has {al['distinct_algorithms_in_corpus']} distinct approved algorithm "
+             f"labels, with a median of {al['median_distinct_per_module']:.0f} per module. The labels count operations "
+             "separately, so RSA signing and RSA signature verification are two entries. A module might keep an older "
+             "algorithm just to verify signatures on old files. It might use AES-ECB internally as part of a larger "
+             "operation. The list tells you what the module supports. Check the Security Policy to see which "
+             "services use each algorithm.</p>")
     P.append("<div class='cols'>")
     P.append(f"<div class='card'><h3>Most common algorithms</h3>{bars(dict(list(al['top_specific'].items())[:14]),' mod')}</div>")
     lm = {k:v for k,v in al['legacy_present_pct'].items()}; mm = {k:v for k,v in al['modern_present_pct'].items()}
-    P.append(f"<div class='card'><h3>Legacy present (% of modules)</h3>{bars(lm,'%',100)}"
-             f"<h3 style='margin-top:12px'>Modern present (%)</h3>{bars(mm,'%',100)}</div>")
+    P.append(f"<div class='card'><h3>Modules listing older algorithms (%)</h3>{bars(lm,'%',100)}"
+             f"<h3 style='margin-top:12px'>Modules listing newer algorithms (%)</h3>{bars(mm,'%',100)}</div>")
     P.append("</div>")
 
     P.append("<h2>4 · Post-quantum readiness</h2>")
@@ -369,9 +373,9 @@ def main():
     P.append("</div>")
 
     P.append("<h2>8 · Device classification</h2>")
-    P.append("<p class='muted'>Coarse taxonomy from name + vendor + type + embodiment. The classes behave very differently — "
-             "chips are frozen silicon (rarely re-validated), HSMs are actively maintained (100% re-validated), "
-             "network appliances are well-documented but re-validate less, and software carries the broadest crypto surface.</p>")
+    P.append("<p class='muted'>We group modules using the name, vendor, module type and physical design "
+             "listed on the certificate. The table shows how often each group has a recorded CMVP update. "
+             "Vendors can also ship fixes or validate a new version under a new certificate number.</p>")
     dc = s["by_device_class"]
     drows = ""
     for c, v in dc.items():
@@ -421,19 +425,13 @@ def main():
         ms_txt = f"{ms:g} mo" if ms is not None else "–"
         urows += (f"<tr><td>{esc(a)}</td><td>{v['n']}</td>"
                   f"<td>{v['pct_never_updated']:.0f}%</td><td>{ms_txt}</td></tr>")
-    P.append("<div class='card'><h3>Update behavior by archetype <span class='muted'>(which classes get patched, which stay frozen)</span></h3>"
-             f"<table><thead><tr><th>archetype</th><th>modules</th><th>never updated</th><th>median months since last validation</th></tr></thead><tbody>{urows}</tbody></table>"
-             "<p class='muted'>The classes that are hardest to reship are the ones that go unpatched. <b>Secure elements and SoCs</b>, "
-             "where the cryptography is baked into silicon and a change means a new part, are the least maintained "
-             f"({ba.get('Secure element/SoC',{}).get('pct_never_updated',0):.0f}% show no CMVP update). "
-             f"<b>HSM/accelerator</b> modules are the best maintained "
-             f"({ba.get('HSM/accelerator',{}).get('pct_never_updated',0):.0f}% never updated, n={ba.get('HSM/accelerator',{}).get('n',0)}), "
-             "consistent with serviceable devices carrying an ongoing vendor maintenance relationship, though that count is still "
-             "small. Two confounders keep this a heuristic, not a law: many <b>software libraries</b> ship a "
-             "<i>new certificate</i> per release rather than an update entry on the old one, so their no-update share overstates "
-             "how frozen any given deployment is; and a missing update entry is a maintenance-friction proxy, not proof a module "
-             "is insecure. Read it alongside the median-staleness column, which shows how long each class's certified state has "
-             "actually stood.</p></div>")
+    P.append("<div class='card'><h3>Recorded certificate updates by module category</h3>"
+             f"<table><thead><tr><th>archetype</th><th>modules</th><th>no recorded update</th>"
+             f"<th>median months since last validation</th></tr></thead><tbody>{urows}</tbody></table>"
+             "<p class='muted'>The table counts updates to existing certificates. A vendor can ship a patch "
+             "without a CMVP update or get a new certificate for the patched build. Use the last validation date "
+             "to see how old the public record is, then ask the vendor which fixes are in the build you run.</p></div>")
+
     prows = ""
     for r in rp["top"][:14]:
         c = r["confidence"]
